@@ -2239,12 +2239,12 @@
   "face": {
    "url": "/wp-content/uploads/robbottx-3d/rb01-s01-r5e/rb01-s01-face-phone.glb",
    "bytes": 5468068,
-   "sha256": "7a950b82990d7d9bc8ef8e8e1cccd562a325090aed866ee62fb5d2786c8386ab"
+   "sha256": "fcadbc521d3f4958e67b20800f1f8bff7c156d1bec765718e32ed92687716ea3"
   },
   "face_hq": {
    "url": "/wp-content/uploads/robbottx-3d/rb01-s01-r5e/rb01-s01-face-desktop.glb",
    "bytes": 22136340,
-   "sha256": "fc56ba67dd8334f25f5f8eea72b3d8a6f8a6d1c0a30f6dff41b7715f7ffe050d"
+   "sha256": "e4435680dade05b351bff3646668822b2d97212a5df5c8c6044e7b23e2bcef55"
   }
  },
  "neck": {
