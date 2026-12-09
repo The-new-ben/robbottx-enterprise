@@ -1,5 +1,5 @@
 {
-  "version": "0.1.9",
+  "version": "0.2.0",
   "assets": [
     {
       "path": "assets/flagship-concept-v1.png",
@@ -16,7 +16,119 @@
       "public_revision": "flagship-concept-v1-web",
       "bytes": 89865,
       "sha256": "eeef9ff3e922b811ae6754fb734f9db53c6f21ac6ba4214cf6dc09fddda5b5f1"
+    },
+    {
+      "path": "assets/catalog/img/elin-exploded-1100.webp",
+      "source": "Rendered exploded view of the original RobbottX Elin head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r1-elin-exploded-1100",
+      "bytes": 20880,
+      "sha256": "5315095b482775febfed4bfc40a49d5ffd297797e73245e34a1064814d47ffb7"
+    },
+    {
+      "path": "assets/catalog/img/elin-exploded-640.webp",
+      "source": "Rendered exploded view of the original RobbottX Elin head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r1-elin-exploded-640",
+      "bytes": 10124,
+      "sha256": "0f62ab011a388417f2446db1fa86c61068348ea655bafc97a8658de0047f5a2d"
+    },
+    {
+      "path": "assets/catalog/img/elin-head-1100.webp",
+      "source": "Rendered view of the original RobbottX Elin head model with skin, hair and neck cover (illustration)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r1-elin-head-1100",
+      "bytes": 32790,
+      "sha256": "d95ce7cec591e96831d48fca7193eb3507d31dd7c0e7436bd486310fc829639c"
+    },
+    {
+      "path": "assets/catalog/img/elin-head-640.webp",
+      "source": "Rendered view of the original RobbottX Elin head model with skin, hair and neck cover (illustration)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r1-elin-head-640",
+      "bytes": 12346,
+      "sha256": "2a395ad6b70aa122a47bc872a5d70630e0d409f5dcb34087b3b40e8bd51ca885"
+    },
+    {
+      "path": "assets/catalog/img/elin-xray-1100.webp",
+      "source": "Rendered x-ray view of the original RobbottX Elin head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r1-elin-xray-1100",
+      "bytes": 22496,
+      "sha256": "15c7cf7ed0afa9102410ba0e592bd417528058e194ea8ebebd4d398d020c7528"
+    },
+    {
+      "path": "assets/catalog/img/elin-xray-640.webp",
+      "source": "Rendered x-ray view of the original RobbottX Elin head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r1-elin-xray-640",
+      "bytes": 11414,
+      "sha256": "d513fbe04594c3d1ef85614e728ed1354f27569a6a843f8cb5408cbf599d3553"
+    },
+    {
+      "path": "assets/catalog/img/knit-800.webp",
+      "source": "Rendered close-up of the neck cover knit on the original RobbottX Elin head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r1-knit-800",
+      "bytes": 31966,
+      "sha256": "2b06ba872b1e2fd638da6c1943c1488b0e94c742d430bd3a95595f4c891ef737"
+    },
+    {
+      "path": "assets/catalog/img/og-elin-head-1200.jpg",
+      "source": "Social preview crop of the rendered Elin head view",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r1-og-elin-head-1200",
+      "bytes": 49545,
+      "sha256": "219f24997bb329473c0143665abe5fd06707f778c8305a9c54b5894f8403dc37"
+    },
+    {
+      "path": "assets/catalog/img/portrait-elin-480.webp",
+      "source": "Original RobbottX character portrait of Elin (generated illustration, not a real person)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r1-portrait-elin-480",
+      "bytes": 16670,
+      "sha256": "fdda794d44b0887ee6bf603591403dd50c1d0d5621d97bf276c619737ec1d9c1"
+    },
+    {
+      "path": "assets/catalog/img/portrait-elin-720.webp",
+      "source": "Original RobbottX character portrait of Elin (generated illustration, not a real person)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r1-portrait-elin-720",
+      "bytes": 40338,
+      "sha256": "afae1045a5ce6171259eb567df91badeff6d2230b55d9f2da824ce22a94d1cfe"
+    },
+    {
+      "path": "assets/catalog/img/portrait-kaia-480.webp",
+      "source": "Original RobbottX character portrait of Kaia (generated illustration, not a real person)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r1-portrait-kaia-480",
+      "bytes": 15220,
+      "sha256": "5aef93d7ff46421c385ce7d7942e80970a1beaacf5e0356fb0c951127722ceaf"
+    },
+    {
+      "path": "assets/catalog/img/portrait-kaia-720.webp",
+      "source": "Original RobbottX character portrait of Kaia (generated illustration, not a real person)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r1-portrait-kaia-720",
+      "bytes": 38396,
+      "sha256": "f8b1030682923db14be5a57c4daf5fa551c1830a1a2b21156f2b27ae6fc69705"
+    },
+    {
+      "path": "assets/catalog/img/portrait-tavor-480.webp",
+      "source": "Original RobbottX character portrait of Tavor (generated illustration, not a real person)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r1-portrait-tavor-480",
+      "bytes": 20046,
+      "sha256": "354e6948e586bd41469f3a92a72b185ed5e5b8e66e2e3defe905cdbd92c6e133"
+    },
+    {
+      "path": "assets/catalog/img/portrait-tavor-720.webp",
+      "source": "Original RobbottX character portrait of Tavor (generated illustration, not a real person)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r1-portrait-tavor-720",
+      "bytes": 47848,
+      "sha256": "285b0577f7645c04408ef96e65f8e2fe4c7c8093ac076441ed113b5eefabee3f"
     }
   ],
-  "note": "The interactive system geometry, interface code, and concept artwork are original RobbottX release assets. No third-party robot model, CAD file, external font, or runtime library is included."
+  "note": "The interactive system geometry, interface code, catalog pictures and concept artwork are original RobbottX release assets. No third-party robot model, CAD file, external font, or runtime library is included in the package. Catalog pages load IBM Plex fonts from Google Fonts and the three.js library from jsDelivr when they are viewed; the 3D model files are served from the site's uploads folder."
 }

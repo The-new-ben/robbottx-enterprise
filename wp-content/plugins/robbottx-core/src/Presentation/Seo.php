@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace RobbottX\Core\Presentation;
 
+use RobbottX\Core\Catalog\Catalog;
+
 final class Seo
 {
     private const HOME_DESCRIPTION = 'Explore the RobbottX flagship robotics concept through an interactive system view, BOM hierarchy, component classes, interfaces, and mission configuration.';
@@ -80,7 +82,7 @@ final class Seo
 
     public static function filterRankMathDescription(mixed $description): mixed
     {
-        if (! is_front_page()) {
+        if (! is_front_page() || Catalog::handles()) {
             return $description;
         }
 
@@ -97,7 +99,7 @@ final class Seo
         array $data,
         mixed $jsonLd
     ): array {
-        if (! is_front_page()) {
+        if (! is_front_page() || Catalog::handles()) {
             return $data;
         }
 
@@ -112,7 +114,7 @@ final class Seo
 
     public static function filterRankMathFacebookTitle(mixed $title): mixed
     {
-        if (! is_front_page()) {
+        if (! is_front_page() || Catalog::handles()) {
             return $title;
         }
 
@@ -124,32 +126,32 @@ final class Seo
     public static function filterRankMathFacebookDescription(
         mixed $description
     ): mixed {
-        return is_front_page() ? self::HOME_DESCRIPTION : $description;
+        return is_front_page() && ! Catalog::handles() ? self::HOME_DESCRIPTION : $description;
     }
 
     public static function filterRankMathFacebookType(mixed $type): mixed
     {
-        return is_front_page() ? 'website' : $type;
+        return is_front_page() && ! Catalog::handles() ? 'website' : $type;
     }
 
     public static function filterRankMathFacebookUrl(mixed $url): mixed
     {
-        return is_front_page() ? home_url('/') : $url;
+        return is_front_page() && ! Catalog::handles() ? home_url('/') : $url;
     }
 
     public static function filterRankMathFacebookSiteName(mixed $name): mixed
     {
-        return is_front_page() ? (string) get_bloginfo('name') : $name;
+        return is_front_page() && ! Catalog::handles() ? (string) get_bloginfo('name') : $name;
     }
 
     public static function filterRankMathFacebookLocale(mixed $locale): mixed
     {
-        return is_front_page() ? (string) get_locale() : $locale;
+        return is_front_page() && ! Catalog::handles() ? (string) get_locale() : $locale;
     }
 
     public static function filterRankMathTwitterTitle(mixed $title): mixed
     {
-        if (! is_front_page()) {
+        if (! is_front_page() || Catalog::handles()) {
             return $title;
         }
 
@@ -161,17 +163,17 @@ final class Seo
     public static function filterRankMathTwitterDescription(
         mixed $description
     ): mixed {
-        return is_front_page() ? self::HOME_DESCRIPTION : $description;
+        return is_front_page() && ! Catalog::handles() ? self::HOME_DESCRIPTION : $description;
     }
 
     public static function filterRankMathTwitterCard(mixed $card): mixed
     {
-        return is_front_page() ? 'summary' : $card;
+        return is_front_page() && ! Catalog::handles() ? 'summary' : $card;
     }
 
     public static function renderFallbackHead(): void
     {
-        if (! is_front_page()) {
+        if (! is_front_page() || Catalog::handles()) {
             return;
         }
 

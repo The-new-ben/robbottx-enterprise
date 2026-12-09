@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace RobbottX\Core\Presentation;
 
+use RobbottX\Core\Catalog\Catalog;
+
 final class Assets
 {
     /**
@@ -108,7 +110,7 @@ CSS;
 
     private static function isCatalogFrontPage(): bool
     {
-        if (is_admin() || ! is_front_page()) {
+        if (is_admin() || ! is_front_page() || (class_exists(Catalog::class, false) && Catalog::handles())) {
             return false;
         }
 

@@ -1,0 +1,2255 @@
+{
+ "schema": "robbottx-catalog/1",
+ "checked": "2026-12-07",
+ "summary": {
+  "objects": 521,
+  "tree_lines": 95,
+  "modelled_lines": 82,
+  "groups": 12,
+  "mass_g": 2314.8,
+  "motors": 24,
+  "truth": {
+   "maker": 192,
+   "design": 26,
+   "verify": 300,
+   "illustration": 3
+  }
+ },
+ "groups": [
+  {
+   "key": "A",
+   "anchor": "structure",
+   "name": "Structure and shells",
+   "lines": 6,
+   "objects": 61,
+   "mass_g": 697.28,
+   "note": ""
+  },
+  {
+   "key": "B",
+   "anchor": "skin",
+   "name": "Skin, hair and neck cover",
+   "lines": 10,
+   "objects": 65,
+   "mass_g": 295.87,
+   "note": "A 2 mm silicone skin held by magnets on the linkages, hair on a cap, and a rib-knit neck cover."
+  },
+  {
+   "key": "C",
+   "anchor": "face-motors",
+   "name": "Face motors",
+   "lines": 11,
+   "objects": 35,
+   "mass_g": 264.24,
+   "note": "Eleven small servos pull the face through Bowden cables, the way muscles pull skin."
+  },
+  {
+   "key": "D",
+   "anchor": "eyes",
+   "name": "Eyes",
+   "lines": 9,
+   "objects": 19,
+   "mass_g": 116.81,
+   "note": "Two eyeballs on a gimbal: one motor for each eye's yaw, one shared motor for pitch."
+  },
+  {
+   "key": "E",
+   "anchor": "eyelids",
+   "name": "Eyelids",
+   "lines": 5,
+   "objects": 16,
+   "mass_g": 77.31,
+   "note": ""
+  },
+  {
+   "key": "F",
+   "anchor": "jaw",
+   "name": "Jaw",
+   "lines": 6,
+   "objects": 7,
+   "mass_g": 204.17,
+   "note": ""
+  },
+  {
+   "key": "G",
+   "anchor": "neck",
+   "name": "Neck",
+   "lines": 8,
+   "objects": 19,
+   "mass_g": 465.25,
+   "note": "Three XM430 motors turn and tilt the head; the knit cover hides the mechanism."
+  },
+  {
+   "key": "H",
+   "anchor": "voice",
+   "name": "Voice and hearing",
+   "lines": 6,
+   "objects": 15,
+   "mass_g": 27.24,
+   "note": ""
+  },
+  {
+   "key": "J",
+   "anchor": "sensors",
+   "name": "Motion and heat sensors",
+   "lines": 4,
+   "objects": 3,
+   "mass_g": 0.03,
+   "note": ""
+  },
+  {
+   "key": "K",
+   "anchor": "electronics",
+   "name": "Electronics",
+   "lines": 11,
+   "objects": 13,
+   "mass_g": 20.46,
+   "note": "One controller board: the microcontroller, the power stage and the bus buffers."
+  },
+  {
+   "key": "L",
+   "anchor": "cables",
+   "name": "Cables",
+   "lines": 8,
+   "objects": 21,
+   "mass_g": 19.95,
+   "note": ""
+  },
+  {
+   "key": "M",
+   "anchor": "fasteners",
+   "name": "Fasteners",
+   "lines": 11,
+   "objects": 247,
+   "mass_g": 126.14,
+   "note": "Each screw is a standard part with its standard's number; sizes follow the standard's nominal values."
+  }
+ ],
+ "lines": [
+  {
+   "id": "S01.A1",
+   "group": "A",
+   "name": "Frame plates, 6061-T6 aluminium",
+   "pn": "Our design",
+   "qty": 3,
+   "mass_g": 430.61,
+   "truth": "design",
+   "dims": "110 x 120 x 6.0 (drawn size)",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.A2",
+   "group": "A",
+   "name": "Outer skull shell, back (PA12)",
+   "pn": "Our design",
+   "qty": 1,
+   "mass_g": 177.87,
+   "truth": "design",
+   "dims": "148 x 134 x 210, 2.5 wall, follows Elin's head",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.A3",
+   "group": "A",
+   "name": "Face carrier insert (PA12), 2 mm under the skin",
+   "pn": "Our design",
+   "qty": 1,
+   "mass_g": 68.45,
+   "truth": "design",
+   "dims": "143 x 96 x 171, 2.0 wall",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.A4",
+   "group": "A",
+   "name": "Heat-set insert, brass M3",
+   "pn": "Generic part",
+   "qty": 30,
+   "mass_g": 13.89,
+   "truth": "verify",
+   "dims": "OD 4.6 x 5.7",
+   "source": "under each shell screw",
+   "page": ""
+  },
+  {
+   "id": "S01.A5",
+   "group": "A",
+   "name": "Heat-set insert, brass M2.5",
+   "pn": "Generic part",
+   "qty": 20,
+   "mass_g": 3.2,
+   "truth": "verify",
+   "dims": "OD 3.5 x 4",
+   "source": "under each M2.5 screw",
+   "page": ""
+  },
+  {
+   "id": "S01.A6",
+   "group": "A",
+   "name": "Dowel pin ISO 8734, 3 m6 x 10",
+   "pn": "ISO 8734 3 m6 x 10",
+   "qty": 6,
+   "mass_g": 3.26,
+   "truth": "maker",
+   "dims": "D3 x 10",
+   "source": "ISO 8734",
+   "page": ""
+  },
+  {
+   "id": "S01.B1",
+   "group": "B",
+   "name": "Facial skin, Ecoflex 00-30 silicone",
+   "pn": "Smooth-On Ecoflex 00-30",
+   "qty": 1,
+   "mass_g": 142.66,
+   "truth": "illustration",
+   "dims": "2.0 average wall (B3)",
+   "source": "Shape and colour generated from three illustration images of Elin; the 2 mm silicone wall is our design.",
+   "page": ""
+  },
+  {
+   "id": "S01.B2",
+   "group": "B",
+   "name": "Silicone pigment",
+   "pn": "",
+   "qty": 0,
+   "mass_g": 0,
+   "truth": "none",
+   "dims": "",
+   "source": "a consumable mixed into the skin material, not a separate object",
+   "page": ""
+  },
+  {
+   "id": "S01.B3",
+   "group": "B",
+   "name": "Skin thickness specification",
+   "pn": "",
+   "qty": 0,
+   "mass_g": 0,
+   "truth": "none",
+   "dims": "",
+   "source": "a specification, applied as the 2.0 mm skin wall (3-5 mm at nose, chin, lip rims not yet modelled)",
+   "page": ""
+  },
+  {
+   "id": "S01.B4",
+   "group": "B",
+   "name": "Skin anchor magnet, N52",
+   "pn": "Generic part",
+   "qty": 20,
+   "mass_g": 2.12,
+   "truth": "verify",
+   "dims": "D3 x 2",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.B5",
+   "group": "B",
+   "name": "Steel disc on linkage",
+   "pn": "Generic part",
+   "qty": 20,
+   "mass_g": 1.12,
+   "truth": "verify",
+   "dims": "D3 x 1",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.B6",
+   "group": "B",
+   "name": "Polyester mesh tab",
+   "pn": "Generic part",
+   "qty": 20,
+   "mass_g": 0.3,
+   "truth": "verify",
+   "dims": "6 x 6 x 0.3",
+   "source": "cast into the skin from the back",
+   "page": ""
+  },
+  {
+   "id": "S01.B7",
+   "group": "B",
+   "name": "Edge clamp ring at the hairline (PA12)",
+   "pn": "Our design",
+   "qty": 2,
+   "mass_g": 7.67,
+   "truth": "design",
+   "dims": "OD 120, 4 radial, 4 high",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.B8",
+   "group": "B",
+   "name": "Skin mould set",
+   "pn": "",
+   "qty": 0,
+   "mass_g": 0,
+   "truth": "none",
+   "dims": "",
+   "source": "tooling, not part of the head (kept in the tree as tooling)",
+   "page": ""
+  },
+  {
+   "id": "S01.B9",
+   "group": "B",
+   "name": "Hair piece on a cap",
+   "pn": "Generic part",
+   "qty": 1,
+   "mass_g": 120.0,
+   "truth": "illustration",
+   "dims": "follows the skull",
+   "source": "Split from the generated head by colour; fibre and cap are not chosen.",
+   "page": ""
+  },
+  {
+   "id": "S01.B10",
+   "group": "B",
+   "name": "Neck cover, rib knit",
+   "pn": "Generic part",
+   "qty": 1,
+   "mass_g": 22.0,
+   "truth": "illustration",
+   "dims": "about 118 wide, 90 high, 2.5 wall, 96 ribs, 22 mm fold",
+   "source": "Colour taken from Elin's own sweater; knit pattern modelled at 1.3 mm a course.",
+   "page": ""
+  },
+  {
+   "id": "S01.C1",
+   "group": "C",
+   "name": "Brow motors, XL330",
+   "pn": "XL330-M288-T",
+   "qty": 4,
+   "mass_g": 72.0,
+   "truth": "maker",
+   "dims": "20.0x34.0x26.0",
+   "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
+   "page": ""
+  },
+  {
+   "id": "S01.C2",
+   "group": "C",
+   "name": "Cheek motors, XL330",
+   "pn": "XL330-M288-T",
+   "qty": 2,
+   "mass_g": 36.0,
+   "truth": "maker",
+   "dims": "20.0x34.0x26.0",
+   "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
+   "page": ""
+  },
+  {
+   "id": "S01.C3",
+   "group": "C",
+   "name": "Lip motors, XL330",
+   "pn": "XL330-M288-T",
+   "qty": 3,
+   "mass_g": 54.0,
+   "truth": "maker",
+   "dims": "20.0x34.0x26.0",
+   "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
+   "page": ""
+  },
+  {
+   "id": "S01.C4",
+   "group": "C",
+   "name": "Mouth corner motors, XC330",
+   "pn": "XC330-T288",
+   "qty": 4,
+   "mass_g": 92.0,
+   "truth": "verify",
+   "dims": "20.0x34.0x26.0",
+   "source": "XC330 body assumed equal to XL330 (20x34x26 mm): to verify on the XC330 e-manual",
+   "page": ""
+  },
+  {
+   "id": "S01.C5",
+   "group": "C",
+   "name": "Bowden inner cable, 0.5 mm stainless 7x7",
+   "pn": "Maker not chosen",
+   "qty": 4,
+   "mass_g": 0.4,
+   "truth": "verify",
+   "dims": "D0.5 x 72 shown (about 4 m in total)",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.C6",
+   "group": "C",
+   "name": "Bowden sleeve, PTFE",
+   "pn": "Generic part",
+   "qty": 4,
+   "mass_g": 1.85,
+   "truth": "verify",
+   "dims": "OD 2.0 x 70 shown",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.C7",
+   "group": "C",
+   "name": "Cable end stop ferrule",
+   "pn": "Generic part",
+   "qty": 4,
+   "mass_g": 0.38,
+   "truth": "verify",
+   "dims": "D2 x 4",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.C8",
+   "group": "C",
+   "name": "Ball link M2",
+   "pn": "Maker not chosen",
+   "qty": 4,
+   "mass_g": 5.6,
+   "truth": "verify",
+   "dims": "ball D5, M2 thread",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.C9",
+   "group": "C",
+   "name": "Threaded rod M2, stainless",
+   "pn": "Generic part",
+   "qty": 2,
+   "mass_g": 1.39,
+   "truth": "verify",
+   "dims": "M2 x 30 shown",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.C10",
+   "group": "C",
+   "name": "Servo horn and idler set",
+   "pn": "",
+   "qty": 0,
+   "mass_g": 0,
+   "truth": "none",
+   "dims": "",
+   "source": "modelled as the horn on each servo (tagged with the servo's line); idlers not modelled",
+   "page": ""
+  },
+  {
+   "id": "S01.C11",
+   "group": "C",
+   "name": "Bowden exit guide bushing, PTFE",
+   "pn": "Generic part",
+   "qty": 4,
+   "mass_g": 0.62,
+   "truth": "verify",
+   "dims": "OD 6, ID 2.5, 3 long",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.D1",
+   "group": "D",
+   "name": "Eyeball shell, 24 mm",
+   "pn": "Our design",
+   "qty": 2,
+   "mass_g": 24.3,
+   "truth": "design",
+   "dims": "D24",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.D2",
+   "group": "D",
+   "name": "Eye camera module",
+   "pn": "Arducam B0066 (to confirm)",
+   "qty": 2,
+   "mass_g": 1.18,
+   "truth": "verify",
+   "dims": "8.5 x 12 x 8.5 (not from data sheet)",
+   "source": "D2: fit inside a 24 mm eye not verified",
+   "page": ""
+  },
+  {
+   "id": "S01.D3",
+   "group": "D",
+   "name": "Lens",
+   "pn": "",
+   "qty": 0,
+   "mass_g": 0,
+   "truth": "none",
+   "dims": "",
+   "source": "built into the D2 camera module, no extra part",
+   "page": ""
+  },
+  {
+   "id": "S01.D4",
+   "group": "D",
+   "name": "Eye yaw motors, XL330",
+   "pn": "XL330-M288-T",
+   "qty": 2,
+   "mass_g": 36.0,
+   "truth": "maker",
+   "dims": "20.0x34.0x26.0",
+   "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
+   "page": ""
+  },
+  {
+   "id": "S01.D5",
+   "group": "D",
+   "name": "Shared eye pitch motor, XL330",
+   "pn": "XL330-M288-T",
+   "qty": 1,
+   "mass_g": 18.0,
+   "truth": "maker",
+   "dims": "20.0x34.0x26.0",
+   "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
+   "page": ""
+  },
+  {
+   "id": "S01.D6",
+   "group": "D",
+   "name": "Bearing 683ZZ",
+   "pn": "683ZZ (maker open)",
+   "qty": 4,
+   "mass_g": 2.14,
+   "truth": "maker",
+   "dims": "3 x 7 x 3",
+   "source": "683ZZ = 3 x 7 x 3 mm",
+   "page": ""
+  },
+  {
+   "id": "S01.D7",
+   "group": "D",
+   "name": "Eye ball link M2",
+   "pn": "Generic part",
+   "qty": 4,
+   "mass_g": 4.01,
+   "truth": "verify",
+   "dims": "ball D5",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.D8",
+   "group": "D",
+   "name": "Eye gimbal yoke",
+   "pn": "Our design",
+   "qty": 2,
+   "mass_g": 30.87,
+   "truth": "design",
+   "dims": "30 x 6 x 32",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.D9",
+   "group": "D",
+   "name": "Camera flat cable extension",
+   "pn": "Arducam or Raspberry Pi equivalent",
+   "qty": 2,
+   "mass_g": 0.31,
+   "truth": "verify",
+   "dims": "8 x 0.2 x 60 shown",
+   "source": "D9 (L5 is the same cable)",
+   "page": ""
+  },
+  {
+   "id": "S01.E1",
+   "group": "E",
+   "name": "Upper lid motors, XL330",
+   "pn": "XL330-M288-T",
+   "qty": 2,
+   "mass_g": 36.0,
+   "truth": "maker",
+   "dims": "20.0x34.0x26.0",
+   "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
+   "page": ""
+  },
+  {
+   "id": "S01.E2",
+   "group": "E",
+   "name": "Lower lid motors, XL330",
+   "pn": "XL330-M288-T",
+   "qty": 2,
+   "mass_g": 36.0,
+   "truth": "maker",
+   "dims": "20.0x34.0x26.0",
+   "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
+   "page": ""
+  },
+  {
+   "id": "S01.E3",
+   "group": "E",
+   "name": "Lid shells, PETG with a silicone edge",
+   "pn": "Our design",
+   "qty": 4,
+   "mass_g": 0.5,
+   "truth": "design",
+   "dims": "R12.9 shell, 0.6 wall",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.E4",
+   "group": "E",
+   "name": "Bearing MR52ZZ",
+   "pn": "MR52ZZ (maker open)",
+   "qty": 4,
+   "mass_g": 0.99,
+   "truth": "maker",
+   "dims": "2 x 5 x 2.5",
+   "source": "MR52ZZ = 2 x 5 x 2.5 mm",
+   "page": ""
+  },
+  {
+   "id": "S01.E5",
+   "group": "E",
+   "name": "Lid ball link M2",
+   "pn": "Generic part",
+   "qty": 4,
+   "mass_g": 3.82,
+   "truth": "verify",
+   "dims": "ball D5",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.F1",
+   "group": "F",
+   "name": "Jaw motor, XM430",
+   "pn": "XM430-W350-T",
+   "qty": 1,
+   "mass_g": 82.0,
+   "truth": "maker",
+   "dims": "28.5x46.5x34.0",
+   "source": "ROBOTIS e-manual (XM430-W350): 28.5x46.5x34 mm",
+   "page": ""
+  },
+  {
+   "id": "S01.F2",
+   "group": "F",
+   "name": "Jaw frame, aluminium",
+   "pn": "Our design",
+   "qty": 1,
+   "mass_g": 109.57,
+   "truth": "design",
+   "dims": "90 x 70 x 8.0 (drawn size)",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.F3",
+   "group": "F",
+   "name": "Bearing 684-2Z",
+   "pn": "684-2Z (SKF or equal)",
+   "qty": 2,
+   "mass_g": 2.21,
+   "truth": "maker",
+   "dims": "4 x 9 x 4",
+   "source": "684-2Z = 4 x 9 x 4 mm",
+   "page": ""
+  },
+  {
+   "id": "S01.F4",
+   "group": "F",
+   "name": "Shoulder screw ISO 7379, d4",
+   "pn": "ISO 7379 d4",
+   "qty": 2,
+   "mass_g": 3.66,
+   "truth": "verify",
+   "dims": "head D8 x 4.5, shank M4 x 10",
+   "source": "ISO 7379 d4: head and length to verify on the standard table",
+   "page": ""
+  },
+  {
+   "id": "S01.F5",
+   "group": "F",
+   "name": "Teeth and gum insert, cosmetic resin",
+   "pn": "Our design",
+   "qty": 1,
+   "mass_g": 6.73,
+   "truth": "design",
+   "dims": "arch R24, 8 thick",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.F6",
+   "group": "F",
+   "name": "Tongue",
+   "pn": "",
+   "qty": 0,
+   "mass_g": 0,
+   "truth": "none",
+   "dims": "",
+   "source": "not decided (empty in the tree on purpose)",
+   "page": ""
+  },
+  {
+   "id": "S01.G1",
+   "group": "G",
+   "name": "Neck yaw motor, XM430",
+   "pn": "XM430-W350-T",
+   "qty": 1,
+   "mass_g": 82.0,
+   "truth": "maker",
+   "dims": "28.5x46.5x34.0",
+   "source": "ROBOTIS e-manual (XM430-W350): 28.5x46.5x34 mm",
+   "page": ""
+  },
+  {
+   "id": "S01.G2",
+   "group": "G",
+   "name": "Neck pitch and roll motors, XM430",
+   "pn": "XM430-W350-T",
+   "qty": 2,
+   "mass_g": 164.0,
+   "truth": "maker",
+   "dims": "28.5x46.5x34.0",
+   "source": "ROBOTIS e-manual (XM430-W350): 28.5x46.5x34 mm",
+   "page": ""
+  },
+  {
+   "id": "S01.G3",
+   "group": "G",
+   "name": "Bearing 61804-2RS1",
+   "pn": "SKF 61804-2RS1",
+   "qty": 2,
+   "mass_g": 33.69,
+   "truth": "maker",
+   "dims": "20 x 32 x 7",
+   "source": "20 x 32 x 7 mm, distributor listing RS 285-0582",
+   "page": ""
+  },
+  {
+   "id": "S01.G4",
+   "group": "G",
+   "name": "Bearing 61800-2RS1",
+   "pn": "61800-2RS1 (SKF or equal)",
+   "qty": 2,
+   "mass_g": 10.39,
+   "truth": "maker",
+   "dims": "10 x 19 x 5",
+   "source": "61800 = 10 x 19 x 5 mm",
+   "page": ""
+  },
+  {
+   "id": "S01.G5",
+   "group": "G",
+   "name": "Bevel gear, module 1",
+   "pn": "Maker not chosen",
+   "qty": 3,
+   "mass_g": 40.72,
+   "truth": "verify",
+   "dims": "D24 pitch cone, 6 face",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.G6",
+   "group": "G",
+   "name": "Counterbalance compression spring",
+   "pn": "Maker not chosen",
+   "qty": 2,
+   "mass_g": 2.32,
+   "truth": "verify",
+   "dims": "D8 x 25 (wire shown as frame)",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.G7",
+   "group": "G",
+   "name": "Neck collar and torso flange, anodised graphite",
+   "pn": "Our design",
+   "qty": 1,
+   "mass_g": 131.16,
+   "truth": "design",
+   "dims": "OD 96, ID 80, H 22",
+   "source": "G7 + Elin identity cue",
+   "page": ""
+  },
+  {
+   "id": "S01.G8",
+   "group": "G",
+   "name": "Rubber-faced hard stop",
+   "pn": "Generic part",
+   "qty": 6,
+   "mass_g": 0.97,
+   "truth": "verify",
+   "dims": "6 x 6 x 4",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.H1",
+   "group": "H",
+   "name": "MEMS microphone ICS-43434",
+   "pn": "TDK ICS-43434",
+   "qty": 4,
+   "mass_g": 0.07,
+   "truth": "verify",
+   "dims": "3.5 x 2.65 x 0.98",
+   "source": "TDK lists the part as end of life; a current successor is needed before this line is final.",
+   "page": ""
+  },
+  {
+   "id": "S01.H2",
+   "group": "H",
+   "name": "Microphone carrier PCB",
+   "pn": "Our design",
+   "qty": 4,
+   "mass_g": 0.74,
+   "truth": "design",
+   "dims": "10 x 10 x 1.0",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.H3",
+   "group": "H",
+   "name": "Acoustic mesh and gasket",
+   "pn": "Generic part",
+   "qty": 4,
+   "mass_g": 0.08,
+   "truth": "verify",
+   "dims": "D6 x 0.5",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.H4",
+   "group": "H",
+   "name": "Class-D amplifier MAX98357A",
+   "pn": "ADI MAX98357A",
+   "qty": 1,
+   "mass_g": 0.01,
+   "truth": "verify",
+   "dims": "3.0 x 3.0 x 0.75",
+   "source": "Package size to verify on the maker's data sheet.",
+   "page": ""
+  },
+  {
+   "id": "S01.H5",
+   "group": "H",
+   "name": "Speaker, about 28 mm, 8 ohm",
+   "pn": "Maker not chosen",
+   "qty": 1,
+   "mass_g": 10.31,
+   "truth": "design",
+   "dims": "D28 x 12",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.H6",
+   "group": "H",
+   "name": "Speaker back-volume enclosure (PA12)",
+   "pn": "Our design",
+   "qty": 1,
+   "mass_g": 16.03,
+   "truth": "design",
+   "dims": "34 x 14 x 34",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.J1",
+   "group": "J",
+   "name": "Motion sensor (IMU) BMI270",
+   "pn": "Bosch BMI270",
+   "qty": 1,
+   "mass_g": 0.01,
+   "truth": "maker",
+   "dims": "2.5 x 3.0 x 0.83 (14-pin LGA)",
+   "source": "bosch-sensortec.com BMI270 page: 2.5 x 3.0 mm, 14-pin LGA, 0.83 mm high. Read 7 Dec 2026.",
+   "page": "bmi270"
+  },
+  {
+   "id": "S01.J2",
+   "group": "J",
+   "name": "Joint position sensing",
+   "pn": "",
+   "qty": 0,
+   "mass_g": 0,
+   "truth": "none",
+   "dims": "",
+   "source": "inside each ROBOTIS servo (manufacturer spec), no extra part",
+   "page": ""
+  },
+  {
+   "id": "S01.J3",
+   "group": "J",
+   "name": "Time-of-flight sensor VL53L1X, optional",
+   "pn": "ST VL53L1X",
+   "qty": 0,
+   "mass_g": 0,
+   "truth": "none",
+   "dims": "",
+   "source": "optional, 0-1, not fitted in this model",
+   "page": ""
+  },
+  {
+   "id": "S01.J4",
+   "group": "J",
+   "name": "NTC thermistor 10k, 0603",
+   "pn": "Generic part",
+   "qty": 2,
+   "mass_g": 0.02,
+   "truth": "verify",
+   "dims": "1.6 x 0.8 x 0.8",
+   "source": "0603 body nominal",
+   "page": ""
+  },
+  {
+   "id": "S01.K1",
+   "group": "K",
+   "name": "Head controller PCB",
+   "pn": "Our design",
+   "qty": 1,
+   "mass_g": 18.02,
+   "truth": "design",
+   "dims": "70 x 1.6 x 55",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.K2",
+   "group": "K",
+   "name": "Microcontroller STM32G474RET6",
+   "pn": "ST STM32G474RET6",
+   "qty": 1,
+   "mass_g": 0.26,
+   "truth": "maker",
+   "dims": "LQFP64 body 10 x 10 x 1.4 (leads about 12 x 12, not read)",
+   "source": "st.com STM32G474RE product page, ordering table: LQFP64 10 x 10 x 1.4 mm. Read 7 Dec 2026.",
+   "page": "stm32g474ret6"
+  },
+  {
+   "id": "S01.K3",
+   "group": "K",
+   "name": "Bus buffer SN74LVC2G241",
+   "pn": "TI SN74LVC2G241",
+   "qty": 2,
+   "mass_g": 0.02,
+   "truth": "verify",
+   "dims": "2.3 x 2.0 x 0.9",
+   "source": "package not chosen; size to verify on the TI data sheet",
+   "page": ""
+  },
+  {
+   "id": "S01.K4",
+   "group": "K",
+   "name": "Buck converter 12 V to 5 V, TPS56C215",
+   "pn": "TI TPS56C215",
+   "qty": 1,
+   "mass_g": 0.02,
+   "truth": "maker",
+   "dims": "3.5 x 3.5 (RNN QFN-18)",
+   "source": "ti.com TPS56C215 data sheet (HTML), rev H: 3.5 x 3.5 mm HotRod QFN, 18 pins. Read 7 Dec 2026.",
+   "page": "tps56c215"
+  },
+  {
+   "id": "S01.K5",
+   "group": "K",
+   "name": "Buck converter 5 V to 3.3 V",
+   "pn": "Maker not chosen",
+   "qty": 1,
+   "mass_g": 0.01,
+   "truth": "verify",
+   "dims": "2.0 x 2.0 x 0.8",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.K6",
+   "group": "K",
+   "name": "Power MOSFET CSD18540Q5B",
+   "pn": "TI CSD18540Q5B",
+   "qty": 2,
+   "mass_g": 0.12,
+   "truth": "maker",
+   "dims": "5 x 6 (SON)",
+   "source": "ti.com CSD18540Q5B page: 60 V N-channel, SON 5 x 6 mm. Read 7 Dec 2026.",
+   "page": "csd18540q5b"
+  },
+  {
+   "id": "S01.K7",
+   "group": "K",
+   "name": "SMD fuse, about 15 A",
+   "pn": "Generic part",
+   "qty": 1,
+   "mass_g": 0.15,
+   "truth": "verify",
+   "dims": "6.1 x 2.6 x 2.6",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.K8",
+   "group": "K",
+   "name": "Bulk capacitor 470 µF 25 V",
+   "pn": "Generic part",
+   "qty": 4,
+   "mass_g": 1.86,
+   "truth": "verify",
+   "dims": "D6.3 x 7.7",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.K9",
+   "group": "K",
+   "name": "Head compute",
+   "pn": "",
+   "qty": 0,
+   "mass_g": 0,
+   "truth": "none",
+   "dims": "",
+   "source": "open question 0-1: compute in the head or cameras streamed down the neck",
+   "page": ""
+  },
+  {
+   "id": "S01.K10",
+   "group": "K",
+   "name": "Power transistors for the face motors",
+   "pn": "",
+   "qty": 0,
+   "mass_g": 0,
+   "truth": "none",
+   "dims": "",
+   "source": "inside each servo, not sourced separately",
+   "page": ""
+  },
+  {
+   "id": "S01.K11",
+   "group": "K",
+   "name": "DC motor driver DRV8833, optional",
+   "pn": "TI DRV8833",
+   "qty": 0,
+   "mass_g": 0,
+   "truth": "none",
+   "dims": "",
+   "source": "quantity 0 in this design",
+   "page": ""
+  },
+  {
+   "id": "S01.L1",
+   "group": "L",
+   "name": "Servo daisy-chain cable, 3-pin TTL",
+   "pn": "ROBOTIS X-series cable",
+   "qty": 6,
+   "mass_g": 6.98,
+   "truth": "verify",
+   "dims": "D3 x 80 shown",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.L2",
+   "group": "L",
+   "name": "Power input connector, Micro-Fit 3.0",
+   "pn": "Molex Micro-Fit 3.0 family",
+   "qty": 1,
+   "mass_g": 1.09,
+   "truth": "verify",
+   "dims": "10 x 9.6 x 9.9",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.L3",
+   "group": "L",
+   "name": "Signal connector to the torso",
+   "pn": "Maker not chosen",
+   "qty": 1,
+   "mass_g": 0.65,
+   "truth": "verify",
+   "dims": "12 x 8 x 6",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.L4",
+   "group": "L",
+   "name": "Microphone I2S harness, JST GH",
+   "pn": "JST GH family",
+   "qty": 4,
+   "mass_g": 2.42,
+   "truth": "verify",
+   "dims": "D2.5 x 60 shown",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.L5",
+   "group": "L",
+   "name": "Camera flat cable",
+   "pn": "",
+   "qty": 0,
+   "mass_g": 0,
+   "truth": "none",
+   "dims": "",
+   "source": "the same cable as D9, counted once there",
+   "page": ""
+  },
+  {
+   "id": "S01.L6",
+   "group": "L",
+   "name": "Hook-up wire, silicone 20 AWG",
+   "pn": "Generic part",
+   "qty": 2,
+   "mass_g": 0.59,
+   "truth": "verify",
+   "dims": "D1.8 x 90 shown",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.L7",
+   "group": "L",
+   "name": "Neck service loop and cable guide",
+   "pn": "Our design",
+   "qty": 1,
+   "mass_g": 7.75,
+   "truth": "design",
+   "dims": "loop R30, cable bundle D5",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.L8",
+   "group": "L",
+   "name": "Adhesive cable clip mount",
+   "pn": "Generic part",
+   "qty": 6,
+   "mass_g": 0.47,
+   "truth": "verify",
+   "dims": "6 x 3 x 4",
+   "source": "",
+   "page": ""
+  },
+  {
+   "id": "S01.M1",
+   "group": "M",
+   "name": "Servo screw M2 x 6",
+   "pn": "ROBOTIS bolt set",
+   "qty": 96,
+   "mass_g": 26.11,
+   "truth": "verify",
+   "dims": "head D3.8 x 2, M2 x 6",
+   "source": "4 per servo on the side holes; size per ROBOTIS drawing to confirm",
+   "page": ""
+  },
+  {
+   "id": "S01.M2",
+   "group": "M",
+   "name": "Socket head screw ISO 4762 M3 x 8",
+   "pn": "ISO 4762 M3 x 8",
+   "qty": 40,
+   "mass_g": 33.44,
+   "truth": "maker",
+   "dims": "head D5.5 x 3, M3 x 8",
+   "source": "ISO 4762 nominal; placed by our design rule (; part per ISO standard",
+   "page": ""
+  },
+  {
+   "id": "S01.M3",
+   "group": "M",
+   "name": "Socket head screw ISO 4762 M3 x 12",
+   "pn": "ISO 4762 M3 x 12",
+   "qty": 20,
+   "mass_g": 20.5,
+   "truth": "maker",
+   "dims": "head D5.5 x 3, M3 x 12",
+   "source": "ISO 4762 nominal; placed by our design rule (; part per ISO standard",
+   "page": ""
+  },
+  {
+   "id": "S01.M4",
+   "group": "M",
+   "name": "Socket head screw ISO 4762 M4 x 10",
+   "pn": "ISO 4762 M4 x 10",
+   "qty": 8,
+   "mass_g": 14.63,
+   "truth": "maker",
+   "dims": "head D7 x 4, M4 x 10",
+   "source": "ISO 4762 nominal; placed by our design rule (; part per ISO standard",
+   "page": ""
+  },
+  {
+   "id": "S01.M5",
+   "group": "M",
+   "name": "Button head screw ISO 7380-1 M3 x 6",
+   "pn": "ISO 7380-1 M3 x 6",
+   "qty": 21,
+   "mass_g": 9.76,
+   "truth": "maker",
+   "dims": "head D5.7 x 1.65, M3 x 6",
+   "source": "ISO 7380-1 nominal; placed by our design rule (; part per ISO standard",
+   "page": ""
+  },
+  {
+   "id": "S01.M6",
+   "group": "M",
+   "name": "Countersunk screw ISO 10642 M3 x 8",
+   "pn": "ISO 10642 M3 x 8",
+   "qty": 9,
+   "mass_g": 5.95,
+   "truth": "maker",
+   "dims": "head D6.72, M3 x 8",
+   "source": "ISO 10642 nominal; placed by our design rule (; part per ISO standard",
+   "page": ""
+  },
+  {
+   "id": "S01.M7",
+   "group": "M",
+   "name": "Socket head screw ISO 4762 M2.5 x 6",
+   "pn": "ISO 4762 M2.5 x 6",
+   "qty": 20,
+   "mass_g": 9.04,
+   "truth": "maker",
+   "dims": "head D4.5 x 2.5, M2.5 x 6",
+   "source": "ISO 4762 nominal; placed by our design rule (; part per ISO standard",
+   "page": ""
+  },
+  {
+   "id": "S01.M8",
+   "group": "M",
+   "name": "Washer ISO 7089 M3",
+   "pn": "ISO 7089 M3",
+   "qty": 20,
+   "mass_g": 2.38,
+   "truth": "maker",
+   "dims": "ID 3.2, OD 7, 0.5",
+   "source": "ISO 7089 nominal; placed by our design rule (; part per ISO standard",
+   "page": ""
+  },
+  {
+   "id": "S01.M9",
+   "group": "M",
+   "name": "Hex nut ISO 4032 M3",
+   "pn": "ISO 4032 M3",
+   "qty": 9,
+   "mass_g": 3.24,
+   "truth": "maker",
+   "dims": "s5.5 x m2.4",
+   "source": "ISO 4032 nominal; placed by our design rule (; part per ISO standard",
+   "page": ""
+  },
+  {
+   "id": "S01.M10",
+   "group": "M",
+   "name": "Thin nyloc nut ISO 10511 M2",
+   "pn": "ISO 10511 M2",
+   "qty": 4,
+   "mass_g": 1.09,
+   "truth": "verify",
+   "dims": "s4.0 x m2.5",
+   "source": "ISO 10511 M2 sizes to verify",
+   "page": ""
+  },
+  {
+   "id": "S01.M11",
+   "group": "M",
+   "name": "Thread-locking adhesive, medium",
+   "pn": "",
+   "qty": 0,
+   "mass_g": 0,
+   "truth": "none",
+   "dims": "",
+   "source": "consumable",
+   "page": ""
+  }
+ ],
+ "parts": [
+  {
+   "slug": "stm32g474ret6",
+   "mpn": "STM32G474RET6",
+   "maker": "STMicroelectronics",
+   "maker_short": "ST",
+   "kind": "Microcontroller",
+   "family": "STM32G4, Arm Cortex-M4",
+   "title": "STM32G474RET6: specs, LQFP64 size and where it sits in a humanoid robot",
+   "description": "STM32G474RET6 specs from ST: Cortex-M4 at 170 MHz, 512 KB flash, 128 KB SRAM, 3 FDCAN, LQFP64 10 x 10 x 1.4 mm. Where it sits in Elin's humanoid robot head.",
+   "lede": "Arm Cortex-M4 microcontroller at 170 MHz with 512 KB flash, in an LQFP64 package 10 x 10 x 1.4 mm. In Elin's head it runs the two servo buses and the link to the torso.",
+   "kpis": [
+    [
+     "170 MHz",
+     "Cortex-M4 core"
+    ],
+    [
+     "512 KB",
+     "flash"
+    ],
+    [
+     "10 x 10 mm",
+     "LQFP64 body"
+    ]
+   ],
+   "source_name": "st.com, STM32G474RE product page",
+   "source_url": "https://www.st.com/en/microcontrollers-microprocessors/stm32g474re.html",
+   "checked": "2026-12-07",
+   "facts": [
+    [
+     "Core",
+     "Arm Cortex-M4, up to 170 MHz",
+     "maker"
+    ],
+    [
+     "Flash memory",
+     "512 KB",
+     "maker"
+    ],
+    [
+     "SRAM",
+     "96 KB + 32 KB CCM SRAM",
+     "maker"
+    ],
+    [
+     "Supply voltage",
+     "1.71 to 3.6 V",
+     "maker"
+    ],
+    [
+     "Serial ports",
+     "3 USART, 2 UART, 1 LPUART",
+     "maker"
+    ],
+    [
+     "CAN",
+     "3 FDCAN",
+     "maker"
+    ],
+    [
+     "Other interfaces",
+     "USB device, 4 I2C, 4 SPI",
+     "maker"
+    ],
+    [
+     "Package",
+     "LQFP64, body 10 x 10 x 1.4 mm",
+     "maker"
+    ],
+    [
+     "Ordering code read",
+     "STM32G474RET6TR (tape and reel), status Active",
+     "maker"
+    ],
+    [
+     "Temperature range",
+     "-40 to 85 °C",
+     "maker"
+    ],
+    [
+     "Lead span",
+     "about 12 x 12 mm",
+     "verify"
+    ]
+   ],
+   "drawing": {
+    "w": 10,
+    "d": 10,
+    "h": 1.4,
+    "pins": 64,
+    "label": "LQFP64"
+   },
+   "codes": [
+    [
+     "STM32G474RET6TR",
+     "tape and reel packing of the same part: stays on this page"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.K2",
+     "Microcontroller on the head controller board",
+     1,
+     "/robots/elin/head/#electronics"
+    ]
+   ],
+   "job": "Two UARTs drive the two servo buses of the face and neck motors; FDCAN or USB links the head to the torso. The part has enough serial ports for both, with room to spare.",
+   "url": "/parts/stm32g474ret6/"
+  },
+  {
+   "slug": "bmi270",
+   "mpn": "BMI270",
+   "maker": "Bosch Sensortec",
+   "maker_short": "Bosch Sensortec",
+   "kind": "6-axis IMU",
+   "family": "Inertial measurement unit, accelerometer and gyroscope",
+   "title": "BMI270 IMU: specs, 2.5 x 3.0 mm LGA size and where it is used",
+   "description": "BMI270 specs from Bosch Sensortec: 6-axis IMU, accelerometer up to ±16 g, gyroscope up to ±2000 dps, 14-pin LGA 2.5 x 3.0 x 0.83 mm. Where it sits in Elin's robot head.",
+   "lede": "Six-axis motion sensor, accelerometer and gyroscope, in a 14-pin LGA package 2.5 x 3.0 x 0.83 mm. In Elin's head it reports how the head moves and tilts.",
+   "kpis": [
+    [
+     "±16 g",
+     "accelerometer range"
+    ],
+    [
+     "±2000 dps",
+     "gyroscope range"
+    ],
+    [
+     "2.5 x 3.0 mm",
+     "LGA-14 body"
+    ]
+   ],
+   "source_name": "bosch-sensortec.com, BMI270 product page",
+   "source_url": "https://www.bosch-sensortec.com/en/products/motion-sensors/imus/bmi270",
+   "checked": "2026-12-07",
+   "facts": [
+    [
+     "Package",
+     "LGA, 14 pins, 2.5 x 3.0 x 0.83 mm",
+     "maker"
+    ],
+    [
+     "Supply voltage VDD",
+     "1.71 to 3.6 V",
+     "maker"
+    ],
+    [
+     "Interface voltage VDDIO",
+     "1.2 to 3.6 V",
+     "maker"
+    ],
+    [
+     "Accelerometer range",
+     "±2, ±4, ±8, ±16 g",
+     "maker"
+    ],
+    [
+     "Gyroscope range",
+     "±125 to ±2000 dps",
+     "maker"
+    ],
+    [
+     "Output data rate, accelerometer",
+     "12.5 Hz to 1.6 kHz",
+     "maker"
+    ],
+    [
+     "Output data rate, gyroscope",
+     "25 Hz to 6.4 kHz",
+     "maker"
+    ],
+    [
+     "Current",
+     "685 µA at full output data rate",
+     "maker"
+    ],
+    [
+     "Interfaces",
+     "SPI, I2C",
+     "maker"
+    ],
+    [
+     "Temperature range",
+     "-40 to 85 °C",
+     "maker"
+    ],
+    [
+     "Data sheet",
+     "BST-BMI270-DS000 (named on the maker's page)",
+     "verify"
+    ]
+   ],
+   "drawing": {
+    "w": 3.0,
+    "d": 2.5,
+    "h": 0.83,
+    "pins": 14,
+    "label": "LGA-14"
+   },
+   "codes": [],
+   "used": [
+    [
+     "Elin",
+     "S01.J1",
+     "Motion sensor on the head controller board",
+     1,
+     "/robots/elin/head/#sensors"
+    ]
+   ],
+   "job": "The IMU tells the controller how the head is moving, so the neck motors can hold the head steady and the eyes can counter-rotate.",
+   "url": "/parts/bmi270/"
+  },
+  {
+   "slug": "tps56c215",
+   "mpn": "TPS56C215",
+   "maker": "Texas Instruments",
+   "maker_short": "TI",
+   "kind": "Buck converter",
+   "family": "Synchronous step-down converter, D-CAP3",
+   "title": "TPS56C215 12 A buck converter: specs and the 5 V servo rail it feeds",
+   "description": "TPS56C215 specs from Texas Instruments: 3.8 to 17 V in, 0.6 to 5.5 V out, 12 A continuous, 3.5 x 3.5 mm HotRod QFN. How it feeds the 5 V servo rail in Elin's robot head.",
+   "lede": "Synchronous buck converter, 3.8 to 17 V in, 0.6 to 5.5 V out, 12 A continuous, in a 3.5 x 3.5 mm HotRod QFN. In Elin's head it turns 12 V into the 5 V rail for the face motors.",
+   "kpis": [
+    [
+     "12 A",
+     "continuous output"
+    ],
+    [
+     "3.8 to 17 V",
+     "input"
+    ],
+    [
+     "3.5 x 3.5 mm",
+     "QFN body"
+    ]
+   ],
+   "source_name": "ti.com, TPS56C215 product page and data sheet SLVSD05H (HTML)",
+   "source_url": "https://www.ti.com/product/TPS56C215",
+   "checked": "2026-12-07",
+   "facts": [
+    [
+     "Input voltage",
+     "3.8 to 17 V",
+     "maker"
+    ],
+    [
+     "Output voltage",
+     "0.6 to 5.5 V",
+     "maker"
+    ],
+    [
+     "Output current",
+     "12 A continuous",
+     "maker"
+    ],
+    [
+     "Control mode",
+     "D-CAP3",
+     "maker"
+    ],
+    [
+     "Integrated FETs",
+     "7.8 mΩ high side, 3.2 mΩ low side",
+     "maker"
+    ],
+    [
+     "Switching frequency",
+     "400 kHz, 800 kHz or 1.2 MHz",
+     "maker"
+    ],
+    [
+     "Junction temperature",
+     "-40 to 150 °C",
+     "maker"
+    ],
+    [
+     "Package",
+     "HotRod QFN (RNN), 18 pins, 3.5 x 3.5 mm",
+     "maker"
+    ],
+    [
+     "Pin-compatible part",
+     "TPS568215, 8 A",
+     "maker"
+    ],
+    [
+     "Package height",
+     "not read",
+     "verify"
+    ]
+   ],
+   "drawing": {
+    "w": 3.5,
+    "d": 3.5,
+    "h": null,
+    "pins": 18,
+    "label": "RNN QFN-18"
+   },
+   "codes": [
+    [
+     "TPS568215",
+     "8 A part in the same footprint: its own part number, its own page when used"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.K4",
+     "12 V to 5 V converter for the face motors",
+     1,
+     "/robots/elin/head/#electronics"
+    ]
+   ],
+   "job": "The head takes 12 V from the torso. The XM430 neck and jaw motors run on 12 V directly; the eighteen small face and eye motors run on 5 V from this converter.",
+   "url": "/parts/tps56c215/"
+  },
+  {
+   "slug": "csd18540q5b",
+   "mpn": "CSD18540Q5B",
+   "maker": "Texas Instruments",
+   "maker_short": "TI",
+   "kind": "Power MOSFET",
+   "family": "60 V N-channel NexFET",
+   "title": "CSD18540Q5B 60 V MOSFET: specs and its job in a robot's power input",
+   "description": "CSD18540Q5B specs from Texas Instruments: 60 V N-channel NexFET, 2.2 mΩ at 10 V, 100 A package limit, SON 5 x 6 mm. Its job in the 12 V power input of Elin's robot head.",
+   "lede": "60 V N-channel power MOSFET with 2.2 mΩ on-resistance at 10 V, in a SON package 5 x 6 mm. In Elin's head two of them guard the 12 V input and switch the motor power.",
+   "kpis": [
+    [
+     "60 V",
+     "drain to source"
+    ],
+    [
+     "2.2 mΩ",
+     "max at VGS 10 V"
+    ],
+    [
+     "5 x 6 mm",
+     "SON body"
+    ]
+   ],
+   "source_name": "ti.com, CSD18540Q5B product page",
+   "source_url": "https://www.ti.com/product/CSD18540Q5B",
+   "checked": "2026-12-07",
+   "facts": [
+    [
+     "Type",
+     "N-channel NexFET power MOSFET",
+     "maker"
+    ],
+    [
+     "Drain to source voltage",
+     "60 V",
+     "maker"
+    ],
+    [
+     "On-resistance, max",
+     "2.2 mΩ at VGS 10 V; 3.3 mΩ at VGS 4.5 V",
+     "maker"
+    ],
+    [
+     "Gate to source voltage",
+     "±20 V",
+     "maker"
+    ],
+    [
+     "Gate threshold, typical",
+     "1.9 V (logic level)",
+     "maker"
+    ],
+    [
+     "Gate charge",
+     "41 nC",
+     "maker"
+    ],
+    [
+     "Drain current",
+     "221 A silicon limited, 100 A package limited",
+     "maker"
+    ],
+    [
+     "Temperature range",
+     "-55 to 175 °C",
+     "maker"
+    ],
+    [
+     "Package",
+     "SON 5 x 6 mm",
+     "maker"
+    ],
+    [
+     "Package height",
+     "not read",
+     "verify"
+    ],
+    [
+     "Data sheet",
+     "SLPS488B (named on the maker's page)",
+     "verify"
+    ]
+   ],
+   "drawing": {
+    "w": 6.0,
+    "d": 5.0,
+    "h": null,
+    "pins": 8,
+    "label": "SON 5 x 6"
+   },
+   "codes": [],
+   "used": [
+    [
+     "Elin",
+     "S01.K6",
+     "Reverse-polarity guard and motor power switch on the 12 V input",
+     2,
+     "/robots/elin/head/#electronics"
+    ]
+   ],
+   "job": "One MOSFET blocks a reversed 12 V supply; the other lets the controller cut power to the motors. At a few amperes the loss in each is a few hundredths of a watt.",
+   "url": "/parts/csd18540q5b/"
+  }
+ ],
+ "robots": [
+  {
+   "slug": "elin",
+   "name": "Elin",
+   "code": "RB-01",
+   "purpose": "Home humanoid",
+   "status": "Head modelled, 521 parts",
+   "img": "portrait-elin",
+   "url": "/robots/elin/",
+   "summary": "Elin is our home humanoid. Her head is modelled part by part: 521 objects, each with its part number, size, mass and source."
+  },
+  {
+   "slug": "tavor",
+   "name": "Tavor",
+   "code": "",
+   "purpose": "Character",
+   "status": "Character study",
+   "img": "portrait-tavor",
+   "url": "",
+   "summary": "An adult male character for a later robot. Shown as an illustration; no parts record is published."
+  },
+  {
+   "slug": "kaia",
+   "name": "Kaia",
+   "code": "",
+   "purpose": "Character",
+   "status": "Character study",
+   "img": "portrait-kaia",
+   "url": "",
+   "summary": "An adult female character for a later robot. Shown as an illustration; no parts record is published."
+  }
+ ],
+ "hub": [
+  {
+   "pn": "ISO 8734 3 m6 x 10",
+   "what": "Dowel pin",
+   "lines": [
+    "S01.A6"
+   ],
+   "qty": 6,
+   "truth": "maker",
+   "page": "",
+   "group": "A",
+   "anchor": "structure"
+  },
+  {
+   "pn": "Smooth-On Ecoflex 00-30",
+   "what": "Facial skin, Ecoflex 00-30 silicone",
+   "lines": [
+    "S01.B1"
+   ],
+   "qty": 1,
+   "truth": "illustration",
+   "page": "",
+   "group": "B",
+   "anchor": "skin"
+  },
+  {
+   "pn": "ROBOTIS XL330-M288-T",
+   "what": "Smart servo, face and eyes",
+   "lines": [
+    "S01.C1",
+    "S01.C2",
+    "S01.C3",
+    "S01.D4",
+    "S01.D5",
+    "S01.E1",
+    "S01.E2"
+   ],
+   "qty": 16,
+   "truth": "maker",
+   "page": "",
+   "group": "C",
+   "anchor": "face-motors"
+  },
+  {
+   "pn": "ROBOTIS XC330-T288",
+   "what": "Smart servo, mouth corners",
+   "lines": [
+    "S01.C4"
+   ],
+   "qty": 4,
+   "truth": "verify",
+   "page": "",
+   "group": "C",
+   "anchor": "face-motors"
+  },
+  {
+   "pn": "Arducam B0066",
+   "what": "Eye camera module",
+   "lines": [
+    "S01.D2"
+   ],
+   "qty": 2,
+   "truth": "verify",
+   "page": "",
+   "group": "D",
+   "anchor": "eyes"
+  },
+  {
+   "pn": "683ZZ",
+   "what": "Bearing",
+   "lines": [
+    "S01.D6"
+   ],
+   "qty": 4,
+   "truth": "maker",
+   "page": "",
+   "group": "D",
+   "anchor": "eyes"
+  },
+  {
+   "pn": "Arducam or Raspberry Pi equivalent",
+   "what": "Camera flat cable extension",
+   "lines": [
+    "S01.D9"
+   ],
+   "qty": 2,
+   "truth": "verify",
+   "page": "",
+   "group": "D",
+   "anchor": "eyes"
+  },
+  {
+   "pn": "MR52ZZ",
+   "what": "Bearing",
+   "lines": [
+    "S01.E4"
+   ],
+   "qty": 4,
+   "truth": "maker",
+   "page": "",
+   "group": "E",
+   "anchor": "eyelids"
+  },
+  {
+   "pn": "ROBOTIS XM430-W350-T",
+   "what": "Smart servo, jaw and neck",
+   "lines": [
+    "S01.F1",
+    "S01.G1",
+    "S01.G2"
+   ],
+   "qty": 4,
+   "truth": "maker",
+   "page": "",
+   "group": "F",
+   "anchor": "jaw"
+  },
+  {
+   "pn": "684-2Z",
+   "what": "Bearing",
+   "lines": [
+    "S01.F3"
+   ],
+   "qty": 2,
+   "truth": "maker",
+   "page": "",
+   "group": "F",
+   "anchor": "jaw"
+  },
+  {
+   "pn": "ISO 7379 d4",
+   "what": "Shoulder screw",
+   "lines": [
+    "S01.F4"
+   ],
+   "qty": 2,
+   "truth": "verify",
+   "page": "",
+   "group": "F",
+   "anchor": "jaw"
+  },
+  {
+   "pn": "SKF 61804-2RS1",
+   "what": "Bearing",
+   "lines": [
+    "S01.G3"
+   ],
+   "qty": 2,
+   "truth": "maker",
+   "page": "",
+   "group": "G",
+   "anchor": "neck"
+  },
+  {
+   "pn": "61800-2RS1",
+   "what": "Bearing",
+   "lines": [
+    "S01.G4"
+   ],
+   "qty": 2,
+   "truth": "maker",
+   "page": "",
+   "group": "G",
+   "anchor": "neck"
+  },
+  {
+   "pn": "TDK ICS-43434",
+   "what": "MEMS microphone",
+   "lines": [
+    "S01.H1"
+   ],
+   "qty": 4,
+   "truth": "verify",
+   "page": "",
+   "group": "H",
+   "anchor": "voice"
+  },
+  {
+   "pn": "ADI MAX98357A",
+   "what": "Class-D amplifier",
+   "lines": [
+    "S01.H4"
+   ],
+   "qty": 1,
+   "truth": "verify",
+   "page": "",
+   "group": "H",
+   "anchor": "voice"
+  },
+  {
+   "pn": "Bosch BMI270",
+   "what": "Motion sensor (IMU)",
+   "lines": [
+    "S01.J1"
+   ],
+   "qty": 1,
+   "truth": "maker",
+   "page": "bmi270",
+   "group": "J",
+   "anchor": "sensors"
+  },
+  {
+   "pn": "ST STM32G474RET6",
+   "what": "Microcontroller",
+   "lines": [
+    "S01.K2"
+   ],
+   "qty": 1,
+   "truth": "maker",
+   "page": "stm32g474ret6",
+   "group": "K",
+   "anchor": "electronics"
+  },
+  {
+   "pn": "TI SN74LVC2G241",
+   "what": "Bus buffer",
+   "lines": [
+    "S01.K3"
+   ],
+   "qty": 2,
+   "truth": "verify",
+   "page": "",
+   "group": "K",
+   "anchor": "electronics"
+  },
+  {
+   "pn": "TI TPS56C215",
+   "what": "Buck converter 12 V to 5 V",
+   "lines": [
+    "S01.K4"
+   ],
+   "qty": 1,
+   "truth": "maker",
+   "page": "tps56c215",
+   "group": "K",
+   "anchor": "electronics"
+  },
+  {
+   "pn": "TI CSD18540Q5B",
+   "what": "Power MOSFET",
+   "lines": [
+    "S01.K6"
+   ],
+   "qty": 2,
+   "truth": "maker",
+   "page": "csd18540q5b",
+   "group": "K",
+   "anchor": "electronics"
+  },
+  {
+   "pn": "ROBOTIS X-series cable",
+   "what": "Servo daisy-chain cable, 3-pin TTL",
+   "lines": [
+    "S01.L1"
+   ],
+   "qty": 6,
+   "truth": "verify",
+   "page": "",
+   "group": "L",
+   "anchor": "cables"
+  },
+  {
+   "pn": "Molex Micro-Fit 3.0 family",
+   "what": "Power input connector, Micro-Fit 3.0",
+   "lines": [
+    "S01.L2"
+   ],
+   "qty": 1,
+   "truth": "verify",
+   "page": "",
+   "group": "L",
+   "anchor": "cables"
+  },
+  {
+   "pn": "JST GH family",
+   "what": "Microphone I2S harness, JST GH",
+   "lines": [
+    "S01.L4"
+   ],
+   "qty": 4,
+   "truth": "verify",
+   "page": "",
+   "group": "L",
+   "anchor": "cables"
+  },
+  {
+   "pn": "ROBOTIS bolt set",
+   "what": "Servo screw M2 x 6",
+   "lines": [
+    "S01.M1"
+   ],
+   "qty": 96,
+   "truth": "verify",
+   "page": "",
+   "group": "M",
+   "anchor": "fasteners"
+  },
+  {
+   "pn": "ISO 4762 M3 x 8",
+   "what": "Socket head screw",
+   "lines": [
+    "S01.M2"
+   ],
+   "qty": 40,
+   "truth": "maker",
+   "page": "",
+   "group": "M",
+   "anchor": "fasteners"
+  },
+  {
+   "pn": "ISO 4762 M3 x 12",
+   "what": "Socket head screw",
+   "lines": [
+    "S01.M3"
+   ],
+   "qty": 20,
+   "truth": "maker",
+   "page": "",
+   "group": "M",
+   "anchor": "fasteners"
+  },
+  {
+   "pn": "ISO 4762 M4 x 10",
+   "what": "Socket head screw",
+   "lines": [
+    "S01.M4"
+   ],
+   "qty": 8,
+   "truth": "maker",
+   "page": "",
+   "group": "M",
+   "anchor": "fasteners"
+  },
+  {
+   "pn": "ISO 7380-1 M3 x 6",
+   "what": "Button head screw",
+   "lines": [
+    "S01.M5"
+   ],
+   "qty": 21,
+   "truth": "maker",
+   "page": "",
+   "group": "M",
+   "anchor": "fasteners"
+  },
+  {
+   "pn": "ISO 10642 M3 x 8",
+   "what": "Countersunk screw",
+   "lines": [
+    "S01.M6"
+   ],
+   "qty": 9,
+   "truth": "maker",
+   "page": "",
+   "group": "M",
+   "anchor": "fasteners"
+  },
+  {
+   "pn": "ISO 4762 M2.5 x 6",
+   "what": "Socket head screw",
+   "lines": [
+    "S01.M7"
+   ],
+   "qty": 20,
+   "truth": "maker",
+   "page": "",
+   "group": "M",
+   "anchor": "fasteners"
+  },
+  {
+   "pn": "ISO 7089 M3",
+   "what": "Washer",
+   "lines": [
+    "S01.M8"
+   ],
+   "qty": 20,
+   "truth": "maker",
+   "page": "",
+   "group": "M",
+   "anchor": "fasteners"
+  },
+  {
+   "pn": "ISO 4032 M3",
+   "what": "Hex nut",
+   "lines": [
+    "S01.M9"
+   ],
+   "qty": 9,
+   "truth": "maker",
+   "page": "",
+   "group": "M",
+   "anchor": "fasteners"
+  },
+  {
+   "pn": "ISO 10511 M2",
+   "what": "Thin nyloc nut",
+   "lines": [
+    "S01.M10"
+   ],
+   "qty": 4,
+   "truth": "verify",
+   "page": "",
+   "group": "M",
+   "anchor": "fasteners"
+  }
+ ],
+ "pictures": {
+  "elin-head": {
+   "name": "elin-head",
+   "files": [
+    {
+     "file": "elin-head-640.webp",
+     "w": 640,
+     "h": 640
+    },
+    {
+     "file": "elin-head-1100.webp",
+     "w": 1100,
+     "h": 1100
+    }
+   ]
+  },
+  "elin-xray": {
+   "name": "elin-xray",
+   "files": [
+    {
+     "file": "elin-xray-640.webp",
+     "w": 640,
+     "h": 640
+    },
+    {
+     "file": "elin-xray-1100.webp",
+     "w": 1100,
+     "h": 1100
+    }
+   ]
+  },
+  "elin-exploded": {
+   "name": "elin-exploded",
+   "files": [
+    {
+     "file": "elin-exploded-640.webp",
+     "w": 640,
+     "h": 640
+    },
+    {
+     "file": "elin-exploded-1100.webp",
+     "w": 1100,
+     "h": 1100
+    }
+   ]
+  },
+  "knit": {
+   "name": "knit",
+   "files": [
+    {
+     "file": "knit-800.webp",
+     "w": 800,
+     "h": 300
+    }
+   ]
+  },
+  "portrait-elin": {
+   "name": "portrait-elin",
+   "files": [
+    {
+     "file": "portrait-elin-480.webp",
+     "w": 480,
+     "h": 428
+    },
+    {
+     "file": "portrait-elin-720.webp",
+     "w": 720,
+     "h": 642
+    }
+   ]
+  },
+  "portrait-tavor": {
+   "name": "portrait-tavor",
+   "files": [
+    {
+     "file": "portrait-tavor-480.webp",
+     "w": 480,
+     "h": 428
+    },
+    {
+     "file": "portrait-tavor-720.webp",
+     "w": 720,
+     "h": 642
+    }
+   ]
+  },
+  "portrait-kaia": {
+   "name": "portrait-kaia",
+   "files": [
+    {
+     "file": "portrait-kaia-480.webp",
+     "w": 480,
+     "h": 428
+    },
+    {
+     "file": "portrait-kaia-720.webp",
+     "w": 720,
+     "h": 642
+    }
+   ]
+  }
+ },
+ "glb": {
+  "parts": {
+   "url": "/wp-content/uploads/robbottx-3d/rb01-s01-r5e/rb01-s01-parts.glb",
+   "bytes": 8993224,
+   "sha256": "af5c2032d21a1875c190f28e7275a0f7a90ccc638ec6be33c3ebca62fe67bc8b"
+  },
+  "face": {
+   "url": "/wp-content/uploads/robbottx-3d/rb01-s01-r5e/rb01-s01-face-phone.glb",
+   "bytes": 5468068,
+   "sha256": "7a950b82990d7d9bc8ef8e8e1cccd562a325090aed866ee62fb5d2786c8386ab"
+  },
+  "face_hq": {
+   "url": "/wp-content/uploads/robbottx-3d/rb01-s01-r5e/rb01-s01-face-desktop.glb",
+   "bytes": 22136340,
+   "sha256": "fc56ba67dd8334f25f5f8eea72b3d8a6f8a6d1c0a30f6dff41b7715f7ffe050d"
+  }
+ },
+ "neck": {
+  "needed_nm": 1.84,
+  "continuous_nm": 1.64,
+  "ratio": 0.89
+ }
+}

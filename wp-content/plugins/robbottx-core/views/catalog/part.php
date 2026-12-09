@@ -1,0 +1,158 @@
+<?php
+/**
+ * Part page: robbottx.com/parts/<part-number>/
+ *
+ * @package RobbottX
+ */
+
+declare(strict_types=1);
+
+use RobbottX\Core\Catalog\Catalog;
+use RobbottX\Core\Catalog\View;
+
+if (! defined('ABSPATH')) {
+    exit;
+}
+
+$rbtxRoute = Catalog::route() ?? array('type' => 'part', 'slug' => '');
+$rbtxPart = Catalog::part($rbtxRoute['slug']) ?? array();
+if ($rbtxPart === array()) {
+    return;
+}
+$rbtxChecked = View::date((string) $rbtxPart['checked']);
+$rbtxDraw = (array) $rbtxPart['drawing'];
+
+// Package drawing, to scale: top view with the maker's body size.
+$rbtxW = (float) $rbtxDraw['w'];
+$rbtxD = (float) $rbtxDraw['d'];
+$rbtxScale = 300 / max($rbtxW, $rbtxD);
+$rbtxPw = $rbtxW * $rbtxScale;
+$rbtxPh = $rbtxD * $rbtxScale;
+$rbtxX0 = 60 + (300 - $rbtxPw) / 2;
+$rbtxY0 = 40 + (300 - $rbtxPh) / 2;
+$rbtxPins = (int) $rbtxDraw['pins'];
+$rbtxTicks = '';
+if (str_starts_with((string) $rbtxDraw['label'], 'LQFP')) {
+    $rbtxPerSide = intdiv($rbtxPins, 4);
+    for ($rbtxI = 0; $rbtxI < $rbtxPerSide; $rbtxI++) {
+        $rbtxT = ($rbtxI + 0.5) / $rbtxPerSide;
+        $rbtxXs = $rbtxX0 + 12 + $rbtxT * ($rbtxPw - 24);
+        $rbtxYs = $rbtxY0 + 12 + $rbtxT * ($rbtxPh - 24);
+        $rbtxTicks .= sprintf('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f"/>', $rbtxXs, $rbtxY0, $rbtxXs, $rbtxY0 - 14);
+        $rbtxTicks .= sprintf('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f"/>', $rbtxXs, $rbtxY0 + $rbtxPh, $rbtxXs, $rbtxY0 + $rbtxPh + 14);
+        $rbtxTicks .= sprintf('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f"/>', $rbtxX0, $rbtxYs, $rbtxX0 - 14, $rbtxYs);
+        $rbtxTicks .= sprintf('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f"/>', $rbtxX0 + $rbtxPw, $rbtxYs, $rbtxX0 + $rbtxPw + 14, $rbtxYs);
+    }
+}
+$rbtxFmt = static fn (float $value): string => rtrim(rtrim(number_format($value, 2), '0'), '.');
+?>
+<section class="rbtx-wrap rbtx-hero is-part">
+  <div class="rbtx-hero-text">
+    <?php echo View::breadcrumbs(array(array('robbottx', '/'), array('Parts', '/parts/'), array((string) $rbtxPart['mpn'], (string) $rbtxPart['url']))); // phpcs:ignore ?>
+    <p class="rbtx-eyebrow"><?php echo View::e($rbtxPart['maker'] . ' · ' . $rbtxPart['kind']); ?></p>
+    <h1 class="is-mpn"><?php echo View::e($rbtxPart['mpn']); ?></h1>
+    <p class="rbtx-lede"><?php echo View::e($rbtxPart['lede']); ?></p>
+    <p class="rbtx-chips"><?php echo View::chip('maker', 'Manufacturer specification'); ?><span class="rbtx-chip is-plain">Checked <?php echo View::e($rbtxChecked); ?></span></p>
+    <p class="rbtx-actions">
+      <a class="rbtx-btn is-dark" href="<?php echo esc_url((string) $rbtxPart['source_url']); ?>" rel="noopener" target="_blank">Maker's page <span aria-hidden="true">↗</span><span class="rbtx-sr"> (opens in a new tab)</span></a>
+      <a class="rbtx-btn" href="#used">Where it is used</a>
+      <a class="rbtx-btn" href="#specs">Specifications</a>
+    </p>
+    <?php
+    $rbtxNumbers = array();
+    foreach ((array) $rbtxPart['kpis'] as $rbtxKpi) {
+        $rbtxNumbers[] = array((string) $rbtxKpi[0], (string) $rbtxKpi[1]);
+    }
+    echo View::numbers($rbtxNumbers); // phpcs:ignore
+    ?>
+  </div>
+  <figure class="rbtx-drawing">
+    <svg viewBox="0 0 420 420" role="img" aria-labelledby="rbtx-draw-t">
+      <title id="rbtx-draw-t"><?php echo View::e($rbtxPart['mpn'] . ' package, top view to scale: ' . $rbtxFmt($rbtxW) . ' by ' . $rbtxFmt($rbtxD) . ' mm'); ?></title>
+      <defs>
+        <pattern id="rbtx-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#DCE1E3" stroke-width="1"/></pattern>
+        <marker id="rbtx-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#22272B"/></marker>
+      </defs>
+      <rect width="420" height="420" fill="url(#rbtx-grid)"/>
+      <text x="16" y="24" class="rbtx-svg-label">TOP</text>
+      <g stroke="#4A5257" stroke-width="2"><?php echo $rbtxTicks; // phpcs:ignore ?></g>
+      <rect x="<?php echo esc_attr($rbtxFmt($rbtxX0)); ?>" y="<?php echo esc_attr($rbtxFmt($rbtxY0)); ?>" width="<?php echo esc_attr($rbtxFmt($rbtxPw)); ?>" height="<?php echo esc_attr($rbtxFmt($rbtxPh)); ?>" fill="#22272B" stroke="#22272B" stroke-width="2"/>
+      <circle cx="<?php echo esc_attr($rbtxFmt($rbtxX0 + 22)); ?>" cy="<?php echo esc_attr($rbtxFmt($rbtxY0 + 22)); ?>" r="6" fill="#4A5257"/>
+      <text x="<?php echo esc_attr($rbtxFmt($rbtxX0 + $rbtxPw / 2)); ?>" y="<?php echo esc_attr($rbtxFmt($rbtxY0 + $rbtxPh / 2 + 6)); ?>" text-anchor="middle" class="rbtx-svg-mark"><?php echo View::e($rbtxPart['mpn']); ?></text>
+      <line x1="<?php echo esc_attr($rbtxFmt($rbtxX0)); ?>" y1="378" x2="<?php echo esc_attr($rbtxFmt($rbtxX0 + $rbtxPw)); ?>" y2="378" stroke="#22272B" marker-start="url(#rbtx-arrow)" marker-end="url(#rbtx-arrow)"/>
+      <text x="<?php echo esc_attr($rbtxFmt($rbtxX0 + $rbtxPw / 2)); ?>" y="400" text-anchor="middle" class="rbtx-svg-dim"><?php echo View::e($rbtxFmt($rbtxW)); ?> mm</text>
+      <line x1="392" y1="<?php echo esc_attr($rbtxFmt($rbtxY0)); ?>" x2="392" y2="<?php echo esc_attr($rbtxFmt($rbtxY0 + $rbtxPh)); ?>" stroke="#22272B" marker-start="url(#rbtx-arrow)" marker-end="url(#rbtx-arrow)"/>
+      <text x="404" y="<?php echo esc_attr($rbtxFmt($rbtxY0 + $rbtxPh / 2)); ?>" text-anchor="middle" class="rbtx-svg-dim" transform="rotate(-90 404 <?php echo esc_attr($rbtxFmt($rbtxY0 + $rbtxPh / 2)); ?>)"><?php echo View::e($rbtxFmt($rbtxD)); ?> mm</text>
+    </svg>
+    <table class="rbtx-titleblock" aria-label="Drawing title block"><tbody>
+      <tr><th scope="row">Part</th><td><?php echo View::e($rbtxPart['mpn']); ?></td></tr>
+      <tr><th scope="row">Package</th><td><?php echo View::e($rbtxDraw['label']); ?><?php echo $rbtxDraw['h'] !== null ? ', ' . View::e($rbtxFmt((float) $rbtxDraw['h'])) . ' mm high' : ''; ?></td></tr>
+      <tr><th scope="row">Source</th><td>Maker's page · <?php echo View::e($rbtxChecked); ?></td></tr>
+    </tbody></table>
+    <figcaption class="rbtx-fine">Our drawing of the body size stated by the maker, to scale. Leads and pads are indicative.</figcaption>
+  </figure>
+</section>
+
+<section class="rbtx-wrap rbtx-block" id="specs" aria-labelledby="rbtx-specs">
+  <h2 id="rbtx-specs"><?php echo View::e($rbtxPart['mpn']); ?> specifications</h2>
+  <p class="rbtx-sub">Each value with its source and the day it was read. A field we have not read stays amber, never guessed.</p>
+  <table class="rbtx-table is-specs">
+    <thead><tr><th scope="col">Fact</th><th scope="col">Value</th><th scope="col">Source</th><th scope="col">Checked</th><th scope="col">Truth</th></tr></thead>
+    <tbody>
+      <?php foreach ((array) $rbtxPart['facts'] as $rbtxFact) : ?>
+        <tr>
+          <td data-label="Fact"><?php echo View::e($rbtxFact[0]); ?></td>
+          <td class="rbtx-mono<?php echo $rbtxFact[2] === 'verify' ? ' is-verify' : ''; ?>" data-label="Value"><?php echo View::e($rbtxFact[1]); ?></td>
+          <td class="rbtx-small" data-label="Source"><?php echo View::e($rbtxPart['source_name']); ?></td>
+          <td class="rbtx-mono" data-label="Checked"><?php echo $rbtxFact[2] === 'maker' ? View::e($rbtxChecked) : ''; ?></td>
+          <td data-label="Truth"><?php echo $rbtxFact[2] === 'maker' ? View::chip('maker') : View::chip('verify', 'To read'); // phpcs:ignore ?></td>
+        </tr>
+      <?php endforeach; ?>
+    </tbody>
+  </table>
+</section>
+
+<section class="rbtx-wrap rbtx-block rbtx-two" id="used">
+  <div>
+    <h2>Where <?php echo View::e($rbtxPart['mpn']); ?> is used</h2>
+    <p class="rbtx-sub">One page for the part; each robot that uses it points here.</p>
+    <table class="rbtx-table">
+      <thead><tr><th scope="col">Robot</th><th scope="col">Tree ID</th><th scope="col">Job</th><th scope="col">Qty</th></tr></thead>
+      <tbody>
+        <?php foreach ((array) $rbtxPart['used'] as $rbtxUse) : ?>
+          <tr>
+            <td data-label="Robot"><a href="<?php echo esc_url(home_url('/robots/elin/')); ?>"><?php echo View::e($rbtxUse[0]); ?></a></td>
+            <td class="rbtx-mono" data-label="Tree ID"><a href="<?php echo esc_url(home_url('/robots/elin/head/#' . strtolower(str_replace('.', '-', (string) $rbtxUse[1])))); ?>"><?php echo View::e($rbtxUse[1]); ?></a></td>
+            <td data-label="Job"><?php echo View::e($rbtxUse[2]); ?></td>
+            <td class="rbtx-mono" data-label="Qty"><?php echo (int) $rbtxUse[3]; ?></td>
+          </tr>
+        <?php endforeach; ?>
+      </tbody>
+    </table>
+    <h3>Its job in the head</h3>
+    <p><?php echo View::e($rbtxPart['job']); ?></p>
+    <p class="rbtx-chips"><?php echo View::chip('design', 'The job is our design'); ?></p>
+  </div>
+  <figure class="rbtx-panel-pic is-dark">
+    <a href="<?php echo esc_url(home_url('/robots/elin/head/#' . strtolower(str_replace('.', '-', (string) ($rbtxPart['used'][0][1] ?? ''))))); ?>">
+      <?php echo View::img(View::picture('elin-xray'), 'X-ray view of Elin\'s head: motors, eyes, jaw and neck inside a see-through skin', '(max-width: 900px) 100vw, 520px'); // phpcs:ignore ?>
+    </a>
+    <figcaption>In the 3D model: Elin's head, see-through. The picture links to this part's line on the head page.</figcaption>
+  </figure>
+</section>
+
+<?php if ((array) $rbtxPart['codes'] !== array()) : ?>
+<section class="rbtx-wrap rbtx-block" aria-labelledby="rbtx-codes">
+  <h2 id="rbtx-codes">Ordering codes and related parts</h2>
+  <p class="rbtx-sub">A different part number gets its own page; a packing suffix stays on this page.</p>
+  <ul class="rbtx-codes">
+    <?php foreach ((array) $rbtxPart['codes'] as $rbtxCode) : ?>
+      <li><span class="rbtx-mono"><?php echo View::e($rbtxCode[0]); ?></span> <?php echo View::e($rbtxCode[1]); ?></li>
+    <?php endforeach; ?>
+  </ul>
+</section>
+<?php endif; ?>
+
+<section class="rbtx-wrap rbtx-block rbtx-note">
+  <p>RobbottX is not the maker of <?php echo View::e($rbtxPart['mpn']); ?>. The numbers on this page are copied from <?php echo View::e($rbtxPart['maker']); ?>'s own page with the date we read them; check the maker's data sheet before you design or buy.</p>
+</section>

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace RobbottX\Core;
 
+use RobbottX\Core\Catalog\Catalog;
 use RobbottX\Core\Discovery\PublicDiscovery;
 use RobbottX\Core\Presentation\Assets;
 use RobbottX\Core\Presentation\Blocks;
@@ -19,6 +20,7 @@ final class Plugin
 {
     public function boot(): void
     {
+        Catalog::boot();
         PublicDiscovery::boot();
         Seo::boot();
         add_action('wp_enqueue_scripts', array(Assets::class, 'enqueue'));

@@ -1,0 +1,469 @@
+<?php
+
+declare(strict_types=1);
+
+namespace RobbottX\Core\Catalog;
+
+/**
+ * Public catalog pages: the gate, the robots, Elin's head and the part pages.
+ *
+ * Pages are rendered from a versioned JSON record shipped with the plugin, so the
+ * same bytes produce the same pages on every install. Nothing is stored in posts.
+ */
+final class Catalog
+{
+    private const DATA_FILE = 'resources/catalog/catalog.json';
+    private const QUERY_VAR = 'rbtx_route';
+
+    /** @var array<string, mixed>|null */
+    private static ?array $data = null;
+
+    /** @var array{type: string, slug: string}|null */
+    private static ?array $route = null;
+
+    public static function boot(): void
+    {
+        add_filter('do_parse_request', array(self::class, 'parseRequest'), 1, 3);
+        add_filter('query_vars', array(self::class, 'queryVars'));
+        add_action('parse_query', array(self::class, 'parseQuery'));
+        add_filter('posts_pre_query', array(self::class, 'skipPostsQuery'), 10, 2);
+        add_filter('pre_handle_404', array(self::class, 'preHandle404'), 10, 2);
+        add_filter('redirect_canonical', array(self::class, 'redirectCanonical'), PHP_INT_MAX - 1, 2);
+        add_action('wp', array(self::class, 'detectFrontPage'), 1);
+        add_filter('template_include', array(self::class, 'templateInclude'), PHP_INT_MAX);
+        add_filter('pre_get_document_title', array(self::class, 'documentTitle'), PHP_INT_MAX);
+        add_filter('body_class', array(self::class, 'bodyClass'));
+        add_action('wp_head', array(self::class, 'renderHead'), 2);
+        add_action('wp_enqueue_scripts', array(self::class, 'enqueue'), 30);
+        add_action('wp_enqueue_scripts', array(self::class, 'dequeueTheme'), PHP_INT_MAX);
+        add_action('init', array(self::class, 'registerSitemap'));
+    }
+
+    /**
+     * @return array<string, mixed>
+     */
+    public static function data(): array
+    {
+        if (self::$data !== null) {
+            return self::$data;
+        }
+
+        $raw = file_get_contents(ROBBOTTX_CORE_DIR . self::DATA_FILE);
+        $decoded = is_string($raw) ? json_decode($raw, true) : null;
+        self::$data = is_array($decoded) ? $decoded : array();
+
+        return self::$data;
+    }
+
+    /**
+     * @return array{type: string, slug: string}|null
+     */
+    public static function route(): ?array
+    {
+        return self::$route;
+    }
+
+    public static function handles(): bool
+    {
+        return self::$route !== null;
+    }
+
+    /**
+     * @return array<string, mixed>|null
+     */
+    public static function part(string $slug): ?array
+    {
+        foreach ((array) (self::data()['parts'] ?? array()) as $part) {
+            if (is_array($part) && ($part['slug'] ?? '') === $slug) {
+                return $part;
+            }
+        }
+
+        return null;
+    }
+
+    public static function parseRequest(bool $parse, object $wp, mixed $extra = ''): bool
+    {
+        if (is_admin() || wp_doing_ajax() || (defined('REST_REQUEST') && REST_REQUEST)) {
+            return $parse;
+        }
+
+        $path = self::requestPath();
+
+        if ($path === 'llms.txt') {
+            self::sendLlms();
+        }
+
+        $route = self::matchPath($path);
+        if ($route === null) {
+            return $parse;
+        }
+
+        self::$route = $route;
+        $wp->query_vars = array(self::QUERY_VAR => $route['type']);
+        $wp->matched_rule = 'robbottx-catalog';
+        $wp->matched_query = self::QUERY_VAR . '=' . $route['type'];
+
+        return false;
+    }
+
+    /**
+     * @return array{type: string, slug: string}|null
+     */
+    public static function matchPath(string $path): ?array
+    {
+        $map = array(
+            'robots/'            => array('type' => 'robots', 'slug' => ''),
+            'robots/elin/'       => array('type' => 'robot', 'slug' => 'elin'),
+            'robots/elin/head/'  => array('type' => 'system', 'slug' => 'head'),
+            'parts/'             => array('type' => 'parts', 'slug' => ''),
+        );
+
+        if (isset($map[$path])) {
+            return $map[$path];
+        }
+
+        if (preg_match('#^parts/([a-z0-9-]{2,64})/$#', $path, $match) === 1 && self::part($match[1]) !== null) {
+            return array('type' => 'part', 'slug' => $match[1]);
+        }
+
+        return null;
+    }
+
+    private static function requestPath(): string
+    {
+        $uri = isset($_SERVER['REQUEST_URI']) ? (string) wp_unslash($_SERVER['REQUEST_URI']) : '';
+        $path = (string) wp_parse_url($uri, PHP_URL_PATH);
+        $home = (string) wp_parse_url(home_url('/'), PHP_URL_PATH);
+
+        if ($home !== '' && $home !== '/' && str_starts_with($path, $home)) {
+            $path = substr($path, strlen($home));
+        }
+
+        return ltrim(rawurldecode($path), '/');
+    }
+
+    /**
+     * @param list<string> $vars
+     * @return list<string>
+     */
+    public static function queryVars(array $vars): array
+    {
+        $vars[] = self::QUERY_VAR;
+
+        return $vars;
+    }
+
+    public static function parseQuery(object $query): void
+    {
+        if (self::$route === null || ! method_exists($query, 'is_main_query') || ! $query->is_main_query()) {
+            return;
+        }
+
+        foreach (array('is_home', 'is_archive', 'is_404', 'is_singular', 'is_page', 'is_single', 'is_front_page') as $flag) {
+            if (property_exists($query, $flag)) {
+                $query->{$flag} = false;
+            }
+        }
+    }
+
+    public static function skipPostsQuery(mixed $posts, object $query): mixed
+    {
+        if (self::$route !== null && method_exists($query, 'is_main_query') && $query->is_main_query()) {
+            return array();
+        }
+
+        return $posts;
+    }
+
+    public static function preHandle404(bool $preempt, object $query): bool
+    {
+        return self::$route !== null ? true : $preempt;
+    }
+
+    public static function redirectCanonical(mixed $redirectUrl, mixed $requestedUrl): mixed
+    {
+        return self::$route !== null ? false : $redirectUrl;
+    }
+
+    public static function detectFrontPage(): void
+    {
+        if (self::$route !== null || is_admin() || ! is_front_page() || is_paged() || is_search()) {
+            return;
+        }
+
+        foreach (array('is_woocommerce', 'is_shop', 'is_cart', 'is_checkout', 'is_account_page') as $conditional) {
+            if (function_exists($conditional) && $conditional()) {
+                return;
+            }
+        }
+
+        self::$route = array('type' => 'gate', 'slug' => '');
+    }
+
+    public static function templateInclude(string $template): string
+    {
+        if (self::$route === null) {
+            return $template;
+        }
+
+        status_header(200);
+
+        return ROBBOTTX_CORE_DIR . 'views/catalog/layout.php';
+    }
+
+    /**
+     * @return array{title: string, description: string, path: string, image: string}
+     */
+    public static function meta(): array
+    {
+        $route = self::$route ?? array('type' => '', 'slug' => '');
+        $og = 'og-elin-head-1200.jpg';
+
+        switch ($route['type']) {
+            case 'gate':
+                return array(
+                    'title' => 'RobbottX: humanoid robot parts, mapped part by part',
+                    'description' => 'RobbottX maps humanoid robot parts one by one: Elin\'s head in 3D, 521 parts with part numbers, sizes, masses and sources, and a spec page for key chips.',
+                    'path' => '/',
+                    'image' => $og,
+                );
+            case 'robots':
+                return array(
+                    'title' => 'RobbottX humanoid robots: Elin, Tavor and Kaia',
+                    'description' => 'Three original humanoid robot characters: Elin, the home humanoid with a 521-part head in 3D, and Tavor and Kaia as character studies.',
+                    'path' => '/robots/',
+                    'image' => $og,
+                );
+            case 'robot':
+                return array(
+                    'title' => 'Elin RB-01 humanoid robot: parts list, diagram and bill of materials',
+                    'description' => 'Elin RB-01 humanoid robot: a parts list with part numbers, an exploded 3D diagram, mass by group and a bill of materials with a source on each line.',
+                    'path' => '/robots/elin/',
+                    'image' => $og,
+                );
+            case 'system':
+                return array(
+                    'title' => 'Humanoid robot head, part by part: Elin\'s 521 parts in 3D',
+                    'description' => 'Elin\'s humanoid robot head in 3D, part by part: 521 objects in 12 groups, 24 motors, 2.31 kg, each part with its number, size, mass and source.',
+                    'path' => '/robots/elin/head/',
+                    'image' => $og,
+                );
+            case 'parts':
+                return array(
+                    'title' => 'Humanoid robot parts list: specs and where each part is used',
+                    'description' => 'Humanoid robot parts list from Elin\'s head: 33 part numbers with what each part does, the maker, how many are used and where, and spec pages for key chips.',
+                    'path' => '/parts/',
+                    'image' => $og,
+                );
+            case 'part':
+                $part = self::part($route['slug']) ?? array();
+                return array(
+                    'title' => (string) ($part['title'] ?? ''),
+                    'description' => (string) ($part['description'] ?? ''),
+                    'path' => (string) ($part['url'] ?? '/parts/'),
+                    'image' => $og,
+                );
+        }
+
+        return array('title' => '', 'description' => '', 'path' => '/', 'image' => $og);
+    }
+
+    public static function documentTitle(mixed $title): mixed
+    {
+        if (self::$route === null) {
+            return $title;
+        }
+
+        $meta = self::meta();
+
+        return $meta['title'] !== '' ? $meta['title'] : $title;
+    }
+
+    /**
+     * @param list<string> $classes
+     * @return list<string>
+     */
+    public static function bodyClass(array $classes): array
+    {
+        if (self::$route === null) {
+            return $classes;
+        }
+
+        $classes = array_values(array_diff($classes, array('home', 'blog', 'page', 'page-template-default', 'error404')));
+        $classes[] = 'rbtx-cat';
+        $classes[] = 'rbtx-cat-' . self::$route['type'];
+
+        return $classes;
+    }
+
+    public static function url(string $path): string
+    {
+        return home_url($path);
+    }
+
+    public static function asset(string $relative): string
+    {
+        return ROBBOTTX_CORE_URL . 'assets/catalog/' . ltrim($relative, '/');
+    }
+
+    public static function renderHead(): void
+    {
+        if (self::$route === null) {
+            return;
+        }
+
+        remove_action('wp_head', 'rel_canonical');
+        $meta = self::meta();
+        $canonical = self::url($meta['path']);
+        $image = self::asset('img/' . $meta['image']);
+
+        echo '<meta name="description" content="' . esc_attr($meta['description']) . '">' . "\n";
+        echo '<link rel="canonical" href="' . esc_url($canonical) . '">' . "\n";
+        $og = array(
+            'og:title' => $meta['title'],
+            'og:description' => $meta['description'],
+            'og:url' => $canonical,
+            'og:type' => 'website',
+            'og:site_name' => 'RobbottX',
+            'og:locale' => 'en_US',
+            'og:image' => $image,
+            'og:image:width' => '1200',
+            'og:image:height' => '630',
+        );
+        foreach ($og as $property => $content) {
+            echo '<meta property="' . esc_attr($property) . '" content="' . esc_attr($content) . '">' . "\n";
+        }
+        echo '<meta name="twitter:card" content="summary_large_image">' . "\n";
+        echo '<meta name="twitter:title" content="' . esc_attr($meta['title']) . '">' . "\n";
+        echo '<meta name="twitter:description" content="' . esc_attr($meta['description']) . '">' . "\n";
+        echo '<meta name="twitter:image" content="' . esc_url($image) . '">' . "\n";
+        echo '<link rel="preconnect" href="https://fonts.googleapis.com">' . "\n";
+        echo '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>' . "\n";
+
+        if (in_array(self::$route['type'], array('robot', 'system'), true)) {
+            $map = array(
+                'imports' => array(
+                    'three' => 'https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js',
+                    'three/addons/' => 'https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/',
+                ),
+            );
+            echo '<script type="importmap">' . wp_json_encode($map, JSON_UNESCAPED_SLASHES) . '</script>' . "\n";
+        }
+
+        $schema = Schema::graph(self::$route, $meta, $canonical, $image);
+        $encoded = wp_json_encode($schema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        if (is_string($encoded)) {
+            echo '<script type="application/ld+json">' . $encoded . '</script>' . "\n";
+        }
+    }
+
+    public static function enqueue(): void
+    {
+        if (self::$route === null) {
+            return;
+        }
+
+        wp_enqueue_style(
+            'robbottx-catalog-fonts',
+            'https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap',
+            array(),
+            null
+        );
+        wp_enqueue_style(
+            'robbottx-catalog',
+            self::asset('catalog.css'),
+            array(),
+            ROBBOTTX_CORE_VERSION
+        );
+        wp_enqueue_script(
+            'robbottx-catalog',
+            self::asset('catalog.js'),
+            array(),
+            ROBBOTTX_CORE_VERSION,
+            array('strategy' => 'defer', 'in_footer' => true)
+        );
+
+        remove_action('wp_head', 'print_emoji_detection_script', 7);
+        remove_action('wp_print_styles', 'print_emoji_styles');
+        remove_action('wp_enqueue_scripts', 'wp_enqueue_emoji_styles');
+    }
+
+    public static function dequeueTheme(): void
+    {
+        if (self::$route === null) {
+            return;
+        }
+
+        foreach (
+            array(
+                'robbottx', 'global-styles', 'wp-block-library', 'wp-block-library-theme', 'classic-theme-styles',
+                'core-block-supports', 'robbottx-flagship-system', 'searchandfilter', 'woocommerce-layout',
+                'woocommerce-smallscreen', 'woocommerce-general', 'woocommerce-blocktheme', 'woocommerce-inline',
+                'brands-styles', 'wc-blocks-style', 'site-reviews',
+            ) as $handle
+        ) {
+            wp_dequeue_style($handle);
+        }
+
+        foreach (
+            array('robbottx-flagship-system', 'wc-add-to-cart', 'woocommerce', 'sourcebuster-js', 'wc-order-attribution', 'site-reviews') as $handle
+        ) {
+            wp_dequeue_script($handle);
+        }
+    }
+
+    public static function registerSitemap(): void
+    {
+        if (! function_exists('wp_register_sitemap_provider') || ! class_exists('WP_Sitemaps_Provider')) {
+            return;
+        }
+
+        wp_register_sitemap_provider('catalog', new SitemapProvider());
+    }
+
+    /**
+     * @return list<string>
+     */
+    public static function publicPaths(): array
+    {
+        $paths = array('/robots/', '/robots/elin/', '/robots/elin/head/', '/parts/');
+        foreach ((array) (self::data()['parts'] ?? array()) as $part) {
+            if (is_array($part) && isset($part['url'])) {
+                $paths[] = (string) $part['url'];
+            }
+        }
+
+        return $paths;
+    }
+
+    private static function sendLlms(): void
+    {
+        $lines = array(
+            '# RobbottX',
+            '',
+            '> Humanoid robot parts, mapped part by part. Each robot is a tree of parts; each part carries its maker\'s part number, size, mass and the source of each number, with one of three labels: manufacturer specification, our design, or illustration.',
+            '',
+            '## Pages',
+            '',
+            '- [Gate](' . home_url('/') . '): the robots, the five levels of the tree, and how to read a number.',
+            '- [Robots](' . home_url('/robots/') . '): Elin, Tavor and Kaia. Elin is the modelled robot; Tavor and Kaia are character studies.',
+            '- [Elin RB-01](' . home_url('/robots/elin/') . '): parts list, exploded 3D diagram, mass by group.',
+            '- [Elin\'s head](' . home_url('/robots/elin/head/') . '): 521 objects in 12 groups and 95 tree lines, with a source on each line.',
+            '- [Parts list](' . home_url('/parts/') . '): 33 part numbers used in the head, with where each is used.',
+        );
+        foreach ((array) (self::data()['parts'] ?? array()) as $part) {
+            if (is_array($part)) {
+                $lines[] = '- [' . $part['mpn'] . '](' . home_url((string) $part['url']) . '): ' . $part['lede'];
+            }
+        }
+        $lines[] = '';
+        $lines[] = 'Robots on this site are original designs and characters, not products of another company. Real parts belong to their makers; numbers are copied from the makers\' own pages with the date they were read.';
+
+        status_header(200);
+        header('Content-Type: text/plain; charset=utf-8');
+        header('Cache-Control: public, max-age=3600');
+        echo implode("\n", $lines) . "\n";
+        exit;
+    }
+}

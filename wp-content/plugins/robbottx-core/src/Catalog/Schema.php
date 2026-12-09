@@ -1,0 +1,180 @@
+<?php
+
+declare(strict_types=1);
+
+namespace RobbottX\Core\Catalog;
+
+/**
+ * Structured data for the catalog pages.
+ *
+ * Parts and robots are described as things with a stable identifier rather than as
+ * products for sale: nothing on these pages is offered for sale.
+ */
+final class Schema
+{
+    /**
+     * @param array{type: string, slug: string} $route
+     * @param array{title: string, description: string, path: string, image: string} $meta
+     * @return array<string, mixed>
+     */
+    public static function graph(array $route, array $meta, string $canonical, string $image): array
+    {
+        $home = home_url('/');
+        $graph = array(
+            array(
+                '@type' => 'Organization',
+                '@id' => $home . '#organization',
+                'name' => 'RobbottX',
+                'url' => $home,
+                'description' => 'A catalogue of original humanoid robot designs, broken down part by part with the source of each number.',
+            ),
+            array(
+                '@type' => 'WebSite',
+                '@id' => $home . '#website',
+                'url' => $home,
+                'name' => 'RobbottX',
+                'inLanguage' => 'en',
+                'publisher' => array('@id' => $home . '#organization'),
+            ),
+        );
+
+        $page = array(
+            '@type' => in_array($route['type'], array('robots', 'parts'), true) ? 'CollectionPage' : 'WebPage',
+            '@id' => $canonical . '#webpage',
+            'url' => $canonical,
+            'name' => $meta['title'],
+            'description' => $meta['description'],
+            'inLanguage' => 'en',
+            'isPartOf' => array('@id' => $home . '#website'),
+            'primaryImageOfPage' => array('@type' => 'ImageObject', 'url' => $image, 'width' => 1200, 'height' => 630),
+            'dateModified' => '2026-12-09',
+        );
+
+        $data = Catalog::data();
+        $crumbs = array(array('RobbottX', $home));
+
+        switch ($route['type']) {
+            case 'robots':
+                $crumbs[] = array('Robots', home_url('/robots/'));
+                $page['mainEntity'] = array(
+                    '@type' => 'ItemList',
+                    'itemListElement' => array(
+                        array('@type' => 'ListItem', 'position' => 1, 'name' => 'Elin RB-01', 'url' => home_url('/robots/elin/')),
+                    ),
+                );
+                break;
+            case 'robot':
+                $crumbs[] = array('Robots', home_url('/robots/'));
+                $crumbs[] = array('Elin', home_url('/robots/elin/'));
+                $page['about'] = self::elin($data);
+                break;
+            case 'system':
+                $crumbs[] = array('Robots', home_url('/robots/'));
+                $crumbs[] = array('Elin', home_url('/robots/elin/'));
+                $crumbs[] = array('Head', home_url('/robots/elin/head/'));
+                $page['mainEntity'] = self::head($data);
+                break;
+            case 'parts':
+                $crumbs[] = array('Parts', home_url('/parts/'));
+                $items = array();
+                $position = 1;
+                foreach ((array) ($data['parts'] ?? array()) as $part) {
+                    $items[] = array('@type' => 'ListItem', 'position' => $position++, 'name' => $part['mpn'], 'url' => home_url($part['url']));
+                }
+                $page['mainEntity'] = array('@type' => 'ItemList', 'itemListElement' => $items);
+                break;
+            case 'part':
+                $part = Catalog::part($route['slug']) ?? array();
+                $crumbs[] = array('Parts', home_url('/parts/'));
+                $crumbs[] = array((string) ($part['mpn'] ?? ''), $canonical);
+                $page['about'] = self::part($part, $canonical);
+                break;
+        }
+
+        $graph[] = $page;
+
+        if (count($crumbs) > 1) {
+            $list = array();
+            foreach ($crumbs as $index => $crumb) {
+                $list[] = array('@type' => 'ListItem', 'position' => $index + 1, 'name' => $crumb[0], 'item' => $crumb[1]);
+            }
+            $graph[] = array('@type' => 'BreadcrumbList', '@id' => $canonical . '#breadcrumb', 'itemListElement' => $list);
+            $graph[count($graph) - 2]['breadcrumb'] = array('@id' => $canonical . '#breadcrumb');
+        }
+
+        return array('@context' => 'https://schema.org', '@graph' => $graph);
+    }
+
+    /**
+     * @param array<string, mixed> $data
+     * @return array<string, mixed>
+     */
+    private static function elin(array $data): array
+    {
+        $summary = (array) ($data['summary'] ?? array());
+
+        return array(
+            '@type' => 'Thing',
+            '@id' => home_url('/robots/elin/') . '#robot',
+            'additionalType' => 'https://schema.org/Product',
+            'name' => 'Elin RB-01',
+            'description' => 'Original home humanoid robot design by RobbottX. The head is modelled as ' . (int) ($summary['objects'] ?? 0) . ' parts.',
+            'url' => home_url('/robots/elin/'),
+            'subjectOf' => array('@id' => home_url('/robots/elin/head/') . '#model'),
+        );
+    }
+
+    /**
+     * @param array<string, mixed> $data
+     * @return array<string, mixed>
+     */
+    private static function head(array $data): array
+    {
+        $summary = (array) ($data['summary'] ?? array());
+        $glb = (array) ($data['glb']['parts'] ?? array());
+        $parts = array();
+        foreach ((array) ($data['groups'] ?? array()) as $group) {
+            $parts[] = array(
+                '@type' => 'CreativeWork',
+                '@id' => home_url('/robots/elin/head/') . '#' . $group['anchor'],
+                'name' => $group['name'],
+                'description' => $group['objects'] . ' objects, ' . $group['mass_g'] . ' g',
+            );
+        }
+
+        return array(
+            '@type' => '3DModel',
+            '@id' => home_url('/robots/elin/head/') . '#model',
+            'name' => 'Elin RB-01 head, system S01',
+            'description' => (int) ($summary['objects'] ?? 0) . ' objects in ' . (int) ($summary['groups'] ?? 0) . ' groups, ' . (int) ($summary['tree_lines'] ?? 0) . ' tree lines, about ' . round(((float) ($summary['mass_g'] ?? 0)) / 1000, 2) . ' kg (our estimate).',
+            'creator' => array('@id' => home_url('/') . '#organization'),
+            'about' => array('@id' => home_url('/robots/elin/') . '#robot'),
+            'encoding' => array(
+                '@type' => 'MediaObject',
+                'contentUrl' => home_url((string) ($glb['url'] ?? '')),
+                'encodingFormat' => 'model/gltf-binary',
+                'contentSize' => (string) ($glb['bytes'] ?? ''),
+            ),
+            'hasPart' => $parts,
+        );
+    }
+
+    /**
+     * @param array<string, mixed> $part
+     * @return array<string, mixed>
+     */
+    private static function part(array $part, string $canonical): array
+    {
+        return array(
+            '@type' => 'Thing',
+            '@id' => $canonical . '#part',
+            'additionalType' => 'https://schema.org/Product',
+            'name' => (string) ($part['mpn'] ?? ''),
+            'description' => (string) ($part['lede'] ?? ''),
+            'identifier' => array('@type' => 'PropertyValue', 'propertyID' => 'MPN', 'value' => (string) ($part['mpn'] ?? '')),
+            'sameAs' => (string) ($part['source_url'] ?? ''),
+            'url' => $canonical,
+            'subjectOf' => array('@type' => 'CreativeWork', 'name' => (string) ($part['source_name'] ?? ''), 'url' => (string) ($part['source_url'] ?? '')),
+        );
+    }
+}
