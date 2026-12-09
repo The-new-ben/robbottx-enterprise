@@ -58,7 +58,7 @@ export function mount(box) {
       <div class="rbtx-3d-grp" role="group" aria-label="Layers">
         <label><input type="checkbox" data-layer="skin" checked>Skin</label><label><input type="checkbox" data-layer="hair" checked>Hair</label>
         <label><input type="checkbox" data-layer="shell" checked>Shells</label><label><input type="checkbox" data-layer="fast" checked>Screws</label>
-        <button type="button" data-xray aria-pressed="false">X-ray</button><button type="button" data-truth aria-pressed="false">Truth colours</button><button type="button" data-hq>Full detail skin</button>
+        <button type="button" data-xray aria-pressed="false">X-ray</button><button type="button" data-truth aria-pressed="false">Truth colours</button><button type="button" data-hq hidden>Full detail skin</button>
       </div>
     </div>
   </div>
@@ -68,6 +68,9 @@ export function mount(box) {
     <div class="rbtx-3d-pane" data-pane="list" hidden><input type="search" placeholder="Motor, bearing, S01.K2, XM430" aria-label="Find a part" data-q><div class="rbtx-3d-list" data-list></div></div>
   </div>`);
   const $ = (s) => box.querySelector(s);
+  if (urls.faceHq) {
+    fetch(urls.faceHq, { method: 'HEAD' }).then((r) => { $('[data-hq]').hidden = !r.ok; }).catch(() => {});
+  }
   const stage = $('.rbtx-3d-stage'), canvas = $('canvas');
 
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
