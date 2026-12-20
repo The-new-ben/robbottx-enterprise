@@ -58,7 +58,7 @@ export function mount(box) {
       <div class="rbtx-3d-grp" role="group" aria-label="Layers">
         <label><input type="checkbox" data-layer="skin" checked>Skin</label><label><input type="checkbox" data-layer="hair" checked>Hair</label>
         <label><input type="checkbox" data-layer="shell" checked>Shells</label><label><input type="checkbox" data-layer="fast" checked>Screws</label>
-        <button type="button" data-xray aria-pressed="false">X-ray</button><button type="button" data-truth aria-pressed="false">Truth colours</button><button type="button" data-hq hidden>Full detail skin</button>
+        <button type="button" data-xray aria-pressed="false">X-ray</button><button type="button" data-truth aria-pressed="false">Truth colours</button><button type="button" data-hq hidden disabled>Full detail skin</button>
       </div>
     </div>
   </div>
@@ -242,7 +242,7 @@ export function mount(box) {
   $('[data-truth]').onclick = (e) => { S.truth = !S.truth; e.currentTarget.setAttribute('aria-pressed', S.truth); applyAll(); };
   $('[data-hq]').onclick = async (e) => {
     const b = e.currentTarget; b.disabled = true; $('.rbtx-3d-load').style.display = 'block';
-    try { await loadFace(urls.faceHq); b.textContent = 'Full detail skin on'; } catch (err) { b.disabled = false; }
+    try { await loadFace(urls.faceHq); b.textContent = 'Full detail skin on'; } catch (err) { b.disabled = false; b.textContent = 'Full detail skin: try again'; }
     $('.rbtx-3d-load').style.display = 'none';
   };
   canvas.addEventListener('keydown', (e) => { if (e.key === 'Escape') select(null); });
@@ -261,6 +261,7 @@ export function mount(box) {
     try {
       await Promise.all([load(urls.parts, 'Parts'), loadFace(urls.face)]);
       $('.rbtx-3d-load').style.display = 'none'; applyAll(); buildList();
+      $('[data-hq]').disabled = false;
       box.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
     } catch (err) {
       $('[data-t]').innerHTML = '<span class="rbtx-3d-err">The 3D model could not load. Reload the page and try again.</span>';

@@ -88,7 +88,7 @@ $rbtxNeck = (array) ($rbtxData['neck'] ?? array());
         </tr>
       </tbody>
     </table>
-    <p class="rbtx-callout">Neck torque check: holding the head needs up to <?php echo View::e($rbtxNeck['needed_nm'] ?? ''); ?> N·m within ±45°, and the two neck motors give about <?php echo View::e($rbtxNeck['continuous_nm'] ?? ''); ?> N·m continuous (×<?php echo View::e($rbtxNeck['ratio'] ?? ''); ?>). <span class="is-verify">Below 1: the tilt pivot moves higher, inside the head.</span></p>
+    <p class="rbtx-callout">Neck torque check: holding the head needs up to <?php echo View::e($rbtxNeck['needed_nm'] ?? ''); ?> N·m within ±45° (our model). The maker rates each neck motor at <?php echo View::e($rbtxNeck['stall_nm'] ?? ''); ?> N·m stall at 12 V and says continuous output is lower; we count 20% of stall, <?php echo View::e(rtrim(rtrim(number_format((float) ($rbtxNeck['stall_nm'] ?? 0) * (float) ($rbtxNeck['share'] ?? 0), 2), '0'), '.')); ?> N·m each, about <?php echo View::e($rbtxNeck['continuous_nm'] ?? ''); ?> N·m for the two (×<?php echo View::e($rbtxNeck['ratio'] ?? ''); ?>). That is our estimate, not a measurement. <span class="is-verify">Below 1: the tilt pivot moves higher, inside the head.</span></p>
   </div>
 </section>
 

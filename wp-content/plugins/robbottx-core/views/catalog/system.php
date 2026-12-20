@@ -93,7 +93,7 @@ foreach ((array) ($rbtxData['lines'] ?? array()) as $rbtxLine) {
           </tbody>
         </table>
         <?php if ($rbtxGroup['key'] === 'G') : ?>
-          <p class="rbtx-callout"><b>Torque check.</b> Holding the head needs up to <?php echo View::e($rbtxNeck['needed_nm'] ?? ''); ?> N·m within ±45°; the two motors give <?php echo View::e($rbtxNeck['continuous_nm'] ?? ''); ?> N·m continuous (×<?php echo View::e($rbtxNeck['ratio'] ?? ''); ?>). <span class="is-verify">Below 1: the tilt pivot moves higher, inside the head, which shortens the lever.</span></p>
+          <p class="rbtx-callout"><b>Torque check.</b> Holding the head needs up to <?php echo View::e($rbtxNeck['needed_nm'] ?? ''); ?> N·m within ±45° (our model). The maker rates each motor at <?php echo View::e($rbtxNeck['stall_nm'] ?? ''); ?> N·m stall at 12 V and says continuous output is lower; at 20% of stall, <?php echo View::e(rtrim(rtrim(number_format((float) ($rbtxNeck['stall_nm'] ?? 0) * (float) ($rbtxNeck['share'] ?? 0), 2), '0'), '.')); ?> N·m each, the two give about <?php echo View::e($rbtxNeck['continuous_nm'] ?? ''); ?> N·m (×<?php echo View::e($rbtxNeck['ratio'] ?? ''); ?>), our estimate, not a measurement. <span class="is-verify">Below 1: the tilt pivot moves higher, inside the head, which shortens the lever.</span></p>
         <?php endif; ?>
         <?php if ($rbtxGroup['key'] === 'B') : ?>
           <figure class="rbtx-knit">

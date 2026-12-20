@@ -9,9 +9,9 @@
   "mass_g": 2314.8,
   "motors": 24,
   "truth": {
-   "maker": 192,
+   "maker": 193,
    "design": 26,
-   "verify": 300,
+   "verify": 299,
    "illustration": 3
   }
  },
@@ -829,10 +829,10 @@
    "pn": "ADI MAX98357A",
    "qty": 1,
    "mass_g": 0.01,
-   "truth": "verify",
+   "truth": "maker",
    "dims": "3.0 x 3.0 x 0.75",
-   "source": "Package size to verify on the maker's data sheet.",
-   "page": ""
+   "source": "analog.com MAX98357A product page: 16-lead TQFN 3 x 3 x 0.75 mm, ordering code MAX98357AETE+T. Read 21 Dec 2026.",
+   "page": "max98357a"
   },
   {
    "id": "S01.H5",
@@ -1688,6 +1688,152 @@
    ],
    "job": "One MOSFET blocks a reversed 12 V supply; the other lets the controller cut power to the motors. At a few amperes the loss in each is a few hundredths of a watt.",
    "url": "/parts/csd18540q5b/"
+  },
+  {
+   "slug": "max98357a",
+   "mpn": "MAX98357A",
+   "maker": "Analog Devices",
+   "maker_short": "ADI",
+   "kind": "Class D audio amplifier",
+   "family": "Digital-input mono amplifier, I2S and TDM",
+   "title": "MAX98357A I2S amplifier: specs, 3 x 3 mm TQFN and where it is used",
+   "description": "MAX98357A specs from Analog Devices: I2S and TDM input, no MCLK, 2.5 to 5.5 V, 3.2 W into 4 Ω at 5 V, 16-pin TQFN 3 x 3 x 0.75 mm. Where it sits in Elin's robot head.",
+   "lede": "Digital-input class D amplifier: it takes I2S audio straight from the controller, needs no master clock and drives a small speaker, 3.2 W into 4 Ω at 5 V. In Elin's head it gives her a voice.",
+   "kpis": [
+    [
+     "3.2 W",
+     "into 4 Ω at 5 V"
+    ],
+    [
+     "2.5 to 5.5 V",
+     "single supply"
+    ],
+    [
+     "3 x 3 mm",
+     "TQFN-16 body"
+    ]
+   ],
+   "source_name": "analog.com, MAX98357A product page",
+   "source_url": "https://www.analog.com/en/products/max98357a.html",
+   "checked": "2026-12-21",
+   "facts": [
+    [
+     "Digital input",
+     "I2S and 8-channel TDM",
+     "maker"
+    ],
+    [
+     "Master clock",
+     "Not needed (no MCLK)",
+     "maker"
+    ],
+    [
+     "Sample rates",
+     "8 to 96 kHz",
+     "maker"
+    ],
+    [
+     "Supply voltage",
+     "2.5 to 5.5 V, single supply",
+     "maker"
+    ],
+    [
+     "Output power",
+     "3.2 W into 4 Ω at 5 V",
+     "maker"
+    ],
+    [
+     "Efficiency",
+     "92% (8 Ω, 1 W out)",
+     "maker"
+    ],
+    [
+     "Quiescent current",
+     "2.4 mA",
+     "maker"
+    ],
+    [
+     "THD+N",
+     "0.013% at 1 kHz",
+     "maker"
+    ],
+    [
+     "Output noise",
+     "22.8 µVRMS at 15 dB gain",
+     "maker"
+    ],
+    [
+     "Power supply rejection",
+     "77 dB at 1 kHz",
+     "maker"
+    ],
+    [
+     "Output channel",
+     "Left, right, or left/2 + right/2",
+     "maker"
+    ],
+    [
+     "Packages",
+     "16-pin TQFN 3 x 3 x 0.75 mm; 9-bump WLP 1.345 x 1.435 mm, 0.4 mm pitch",
+     "maker"
+    ],
+    [
+     "Status",
+     "In production; the maker points new designs to MAX98365",
+     "maker"
+    ],
+    [
+     "List price shown by the maker",
+     "From $1.45 at 1,000 units (21 Dec 2026)",
+     "maker"
+    ],
+    [
+     "Data sheet",
+     "Rev. 16, 29 Jul 2019 (named on the maker's page)",
+     "maker"
+    ],
+    [
+     "Pinout, gain settings, temperature range",
+     "In the data sheet, not read yet",
+     "verify"
+    ]
+   ],
+   "drawing": {
+    "w": 3.0,
+    "d": 3.0,
+    "h": 0.75,
+    "pins": 16,
+    "label": "TQFN-16"
+   },
+   "codes": [
+    [
+     "MAX98357AETE+T",
+     "16-pin TQFN on tape and reel: the code in Elin's design"
+    ],
+    [
+     "MAX98357AETE+",
+     "the same TQFN part in other packing"
+    ],
+    [
+     "MAX98357AEWL+T",
+     "9-bump WLP, 1.345 x 1.435 mm: the same chip in a smaller package, stays on this page"
+    ],
+    [
+     "MAX98357AGTE/V+T",
+     "TQFN, the /V version in the maker's list"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.H4",
+     "Speaker amplifier on the head audio board",
+     1,
+     "/robots/elin/head/#voice"
+    ]
+   ],
+   "job": "The controller sends speech as an I2S stream; the amplifier turns it into speaker drive with no separate clock line and no audio codec in between. One part, one bypass capacitor.",
+   "url": "/parts/max98357a/"
   }
  ],
  "robots": [
@@ -1906,8 +2052,8 @@
     "S01.H4"
    ],
    "qty": 1,
-   "truth": "verify",
-   "page": "",
+   "truth": "maker",
+   "page": "max98357a",
    "group": "H",
    "anchor": "voice"
   },
@@ -2250,6 +2396,8 @@
  "neck": {
   "needed_nm": 1.84,
   "continuous_nm": 1.64,
-  "ratio": 0.89
+  "ratio": 0.89,
+  "stall_nm": 4.1,
+  "share": 0.2
  }
 }
