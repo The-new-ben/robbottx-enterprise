@@ -328,7 +328,7 @@
    "truth": "maker",
    "dims": "20.0x34.0x26.0",
    "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
-   "page": ""
+   "page": "xl330-m288-t"
   },
   {
    "id": "S01.C2",
@@ -340,7 +340,7 @@
    "truth": "maker",
    "dims": "20.0x34.0x26.0",
    "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
-   "page": ""
+   "page": "xl330-m288-t"
   },
   {
    "id": "S01.C3",
@@ -352,19 +352,19 @@
    "truth": "maker",
    "dims": "20.0x34.0x26.0",
    "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
-   "page": ""
+   "page": "xl330-m288-t"
   },
   {
    "id": "S01.C4",
    "group": "C",
-   "name": "Mouth corner motors, XC330",
+   "name": "Mouth corner motors, XC330-M288",
    "pn": "XC330-T288",
    "qty": 4,
    "mass_g": 92.0,
    "truth": "verify",
    "dims": "20.0x34.0x26.0",
    "source": "XC330 body assumed equal to XL330 (20x34x26 mm): to verify on the XC330 e-manual",
-   "page": ""
+   "page": "xc330-m288-t"
   },
   {
    "id": "S01.C5",
@@ -496,7 +496,7 @@
    "truth": "maker",
    "dims": "20.0x34.0x26.0",
    "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
-   "page": ""
+   "page": "xl330-m288-t"
   },
   {
    "id": "S01.D5",
@@ -508,7 +508,7 @@
    "truth": "maker",
    "dims": "20.0x34.0x26.0",
    "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
-   "page": ""
+   "page": "xl330-m288-t"
   },
   {
    "id": "S01.D6",
@@ -568,7 +568,7 @@
    "truth": "maker",
    "dims": "20.0x34.0x26.0",
    "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
-   "page": ""
+   "page": "xl330-m288-t"
   },
   {
    "id": "S01.E2",
@@ -580,7 +580,7 @@
    "truth": "maker",
    "dims": "20.0x34.0x26.0",
    "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
-   "page": ""
+   "page": "xl330-m288-t"
   },
   {
    "id": "S01.E3",
@@ -628,7 +628,7 @@
    "truth": "maker",
    "dims": "28.5x46.5x34.0",
    "source": "ROBOTIS e-manual (XM430-W350): 28.5x46.5x34 mm",
-   "page": ""
+   "page": "xm430-w350-t"
   },
   {
    "id": "S01.F2",
@@ -700,7 +700,7 @@
    "truth": "maker",
    "dims": "28.5x46.5x34.0",
    "source": "ROBOTIS e-manual (XM430-W350): 28.5x46.5x34 mm",
-   "page": ""
+   "page": "xm430-w350-t"
   },
   {
    "id": "S01.G2",
@@ -712,7 +712,7 @@
    "truth": "maker",
    "dims": "28.5x46.5x34.0",
    "source": "ROBOTIS e-manual (XM430-W350): 28.5x46.5x34 mm",
-   "page": ""
+   "page": "xm430-w350-t"
   },
   {
    "id": "S01.G3",
@@ -1582,7 +1582,7 @@
      "/robots/elin/head/#electronics"
     ]
    ],
-   "job": "The head takes 12 V from the torso. The XM430 neck and jaw motors run on 12 V directly; the eighteen small face and eye motors run on 5 V from this converter.",
+   "job": "The head takes 12 V from the torso. The XM430 neck and jaw motors run on 12 V directly; the twenty small face, eye and mouth motors (sixteen XL330-M288-T and four XC330-M288-T) run on 5 V from this converter.",
    "url": "/parts/tps56c215/"
   },
   {
@@ -1834,6 +1834,434 @@
    ],
    "job": "The controller sends speech as an I2S stream; the amplifier turns it into speaker drive with no separate clock line and no audio codec in between. One part, one bypass capacitor.",
    "url": "/parts/max98357a/"
+  },
+  {
+   "slug": "xm430-w350-t",
+   "mpn": "XM430-W350-T",
+   "maker": "ROBOTIS",
+   "maker_short": "ROBOTIS",
+   "kind": "Smart servo (DYNAMIXEL)",
+   "family": "DYNAMIXEL X series, XM430",
+   "title": "XM430-W350-T servo: specs, 4.1 N·m stall at 12 V, size and where it is used",
+   "description": "XM430-W350-T specs from ROBOTIS: 4.1 N·m stall torque at 12 V, 46 rpm, 82 g, 28.5 x 46.5 x 34 mm, TTL bus. Where four of them move the jaw and neck of Elin's robot head.",
+   "lede": "Smart servo with its own controller, 12-bit absolute encoder and metal gears: 4.1 N·m stall torque at 12 V in an 82 g case. In Elin's head four of them open the jaw and turn the neck.",
+   "kpis": [
+    [
+     "4.1 N·m",
+     "stall torque at 12 V"
+    ],
+    [
+     "82 g",
+     "weight"
+    ],
+    [
+     "28.5 x 46.5 x 34",
+     "mm, W x H x D"
+    ]
+   ],
+   "source_name": "docs.robotis.com, XM430-W350-T reference page",
+   "source_url": "https://docs.robotis.com/docs/dxl/model_reference/x_series/xm_series/xm430-w350/",
+   "checked": "2026-12-21",
+   "facts": [
+    [
+     "Stall torque",
+     "3.8 N·m at 11.1 V (2.1 A); 4.1 N·m at 12.0 V (2.3 A); 4.8 N·m at 14.8 V (2.7 A)",
+     "maker"
+    ],
+    [
+     "No-load speed",
+     "43 rpm at 11.1 V; 46 rpm at 12.0 V; 57 rpm at 14.8 V",
+     "maker"
+    ],
+    [
+     "Input voltage",
+     "10.0 to 14.8 V, 12.0 V recommended",
+     "maker"
+    ],
+    [
+     "Weight",
+     "82 g",
+     "maker"
+    ],
+    [
+     "Size (W x H x D)",
+     "28.5 x 46.5 x 34 mm",
+     "maker"
+    ],
+    [
+     "Gear ratio",
+     "353.5 : 1",
+     "maker"
+    ],
+    [
+     "Gears and case",
+     "Full metal gears; metal front and middle case, plastic back",
+     "maker"
+    ],
+    [
+     "Position sensor",
+     "Contactless absolute encoder, 12 bit (ams AS5045)",
+     "maker"
+    ],
+    [
+     "Controller",
+     "Arm Cortex-M3 at 72 MHz",
+     "maker"
+    ],
+    [
+     "Backlash",
+     "15 arcmin (0.25 degrees)",
+     "maker"
+    ],
+    [
+     "Load on the output",
+     "Radial 40 N (10 mm from the horn), axial 20 N",
+     "maker"
+    ],
+    [
+     "Bus",
+     "TTL multidrop on the -T version; RS-485 on the -R version; 9,600 bps to 4.5 Mbps",
+     "maker"
+    ],
+    [
+     "Operating temperature",
+     "-5 to +80 °C",
+     "maker"
+    ],
+    [
+     "Standby current",
+     "40 mA",
+     "maker"
+    ],
+    [
+     "Stall torque and continuous output",
+     "The maker states stall torque and notes that continuous output is lower; real use sits closer to its performance graph",
+     "maker"
+    ]
+   ],
+   "drawing": {
+    "w": 28.5,
+    "d": 46.5,
+    "h": 34.0,
+    "pins": 0,
+    "label": "Servo case",
+    "type": "servo"
+   },
+   "codes": [
+    [
+     "XM430-W350-T",
+     "TTL bus: the version in Elin's design"
+    ],
+    [
+     "XM430-W350-R",
+     "the same servo with an RS-485 bus, stays on this page"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.F1",
+     "Jaw motor",
+     1,
+     "/robots/elin/head/#jaw"
+    ],
+    [
+     "Elin",
+     "S01.G1",
+     "Neck yaw motor",
+     1,
+     "/robots/elin/head/#neck"
+    ],
+    [
+     "Elin",
+     "S01.G2",
+     "Neck pitch and roll motors",
+     2,
+     "/robots/elin/head/#neck"
+    ]
+   ],
+   "job": "The jaw and neck carry the weight of the head, so they get the 4 N·m class of servo, fed straight from the 12 V input. Our model asks up to 1.84 N·m of the neck; how that compares with continuous output is shown on Elin's page as our estimate.",
+   "url": "/parts/xm430-w350-t/"
+  },
+  {
+   "slug": "xl330-m288-t",
+   "mpn": "XL330-M288-T",
+   "maker": "ROBOTIS",
+   "maker_short": "ROBOTIS",
+   "kind": "Smart servo (DYNAMIXEL)",
+   "family": "DYNAMIXEL X series, XL330",
+   "title": "XL330-M288-T servo: specs, 5 V, 18 g, size and where it is used",
+   "description": "XL330-M288-T specs from ROBOTIS: 0.52 N·m stall torque at 5 V, 103 rpm, 18 g, 20 x 34 x 26 mm, 3.3 V TTL bus. Where sixteen of them move the face, eyes and eyelids of Elin's robot head.",
+   "lede": "Small 5 V smart servo with a 12-bit absolute encoder in an 18 g plastic case: 0.52 N·m stall torque at 5 V. In Elin's head sixteen of them move the brows, cheeks, lips, eyes and eyelids.",
+   "kpis": [
+    [
+     "0.52 N·m",
+     "stall torque at 5 V"
+    ],
+    [
+     "18 g",
+     "weight"
+    ],
+    [
+     "20 x 34 x 26",
+     "mm, W x H x D"
+    ]
+   ],
+   "source_name": "docs.robotis.com, XL330-M288-T reference page",
+   "source_url": "https://docs.robotis.com/docs/dxl/model_reference/x_series/xl_series/xl330-m288/",
+   "checked": "2026-12-21",
+   "facts": [
+    [
+     "Stall torque",
+     "0.42 N·m at 3.7 V (1.11 A); 0.52 N·m at 5.0 V (1.47 A); 0.60 N·m at 6.0 V (1.74 A)",
+     "maker"
+    ],
+    [
+     "No-load speed",
+     "76 rpm at 3.7 V; 103 rpm at 5.0 V; 123 rpm at 6.0 V",
+     "maker"
+    ],
+    [
+     "Input voltage",
+     "3.7 to 6.0 V, 5.0 V recommended",
+     "maker"
+    ],
+    [
+     "Weight",
+     "18 g",
+     "maker"
+    ],
+    [
+     "Size (W x H x D)",
+     "20.0 x 34.0 x 26.0 mm",
+     "maker"
+    ],
+    [
+     "Gear ratio",
+     "288.4 : 1",
+     "maker"
+    ],
+    [
+     "Gears and case",
+     "Engineering plastic gears and case; cored motor",
+     "maker"
+    ],
+    [
+     "Position sensor",
+     "Contactless absolute encoder, 12 bit (ams AS5601)",
+     "maker"
+    ],
+    [
+     "Controller",
+     "Arm Cortex-M0+ at 64 MHz",
+     "maker"
+    ],
+    [
+     "Bus",
+     "TTL multidrop, 3.3 V logic, 5 V compatible; 9,600 bps to 4 Mbps",
+     "maker"
+    ],
+    [
+     "Operating temperature",
+     "-5 to +70 °C",
+     "maker"
+    ],
+    [
+     "Standby current",
+     "17 mA",
+     "maker"
+    ],
+    [
+     "Stall torque and continuous output",
+     "The maker states stall torque and notes that continuous output is lower; real use sits closer to its performance graph",
+     "maker"
+    ]
+   ],
+   "drawing": {
+    "w": 20.0,
+    "d": 34.0,
+    "h": 26.0,
+    "pins": 0,
+    "label": "Servo case",
+    "type": "servo"
+   },
+   "codes": [
+    [
+     "XL330-M288-T",
+     "the version in Elin's design"
+    ],
+    [
+     "XL330-M077-T",
+     "lower gear ratio in the same case: a different part, not on this page"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.C1",
+     "Brow motors",
+     4,
+     "/robots/elin/head/#face-motors"
+    ],
+    [
+     "Elin",
+     "S01.C2",
+     "Cheek motors",
+     2,
+     "/robots/elin/head/#face-motors"
+    ],
+    [
+     "Elin",
+     "S01.C3",
+     "Lip motors",
+     3,
+     "/robots/elin/head/#face-motors"
+    ],
+    [
+     "Elin",
+     "S01.D4",
+     "Eye yaw motors",
+     2,
+     "/robots/elin/head/#eyes"
+    ],
+    [
+     "Elin",
+     "S01.D5",
+     "Shared eye pitch motor",
+     1,
+     "/robots/elin/head/#eyes"
+    ],
+    [
+     "Elin",
+     "S01.E1",
+     "Upper lid motors",
+     2,
+     "/robots/elin/head/#eyelids"
+    ],
+    [
+     "Elin",
+     "S01.E2",
+     "Lower lid motors",
+     2,
+     "/robots/elin/head/#eyelids"
+    ]
+   ],
+   "job": "A face needs many light, quiet movements rather than force. Sixteen of these share one 5 V bus with the controller, each with its own address, so a smile is one command to many motors.",
+   "url": "/parts/xl330-m288-t/"
+  },
+  {
+   "slug": "xc330-m288-t",
+   "mpn": "XC330-M288-T",
+   "maker": "ROBOTIS",
+   "maker_short": "ROBOTIS",
+   "kind": "Smart servo (DYNAMIXEL)",
+   "family": "DYNAMIXEL X series, XC330",
+   "title": "XC330-M288-T servo: specs, 0.93 N·m at 5 V, metal gears and where it is used",
+   "description": "XC330-M288-T specs from ROBOTIS: 0.93 N·m stall torque at 5 V, 81 rpm, 23 g, metal gears, 20 x 34 x 26 mm. Where four of them pull the mouth corners in Elin's robot head.",
+   "lede": "The XL330's metal-geared twin: same 20 x 34 x 26 mm case, 23 g, 0.93 N·m stall torque at 5 V. In Elin's head four of them pull the corners of the mouth, where the skin pulls back hardest.",
+   "kpis": [
+    [
+     "0.93 N·m",
+     "stall torque at 5 V"
+    ],
+    [
+     "23 g",
+     "weight"
+    ],
+    [
+     "20 x 34 x 26",
+     "mm, W x H x D"
+    ]
+   ],
+   "source_name": "docs.robotis.com, XC330-M288-T reference page",
+   "source_url": "https://docs.robotis.com/docs/dxl/model_reference/x_series/xc_series/xc330-m288/",
+   "checked": "2026-12-21",
+   "facts": [
+    [
+     "Stall torque",
+     "0.69 N·m at 3.7 V (1.34 A); 0.93 N·m at 5.0 V (1.80 A); 1.10 N·m at 6.0 V (2.15 A)",
+     "maker"
+    ],
+    [
+     "No-load speed",
+     "59 rpm at 3.7 V; 81 rpm at 5.0 V; 97 rpm at 6.0 V",
+     "maker"
+    ],
+    [
+     "Input voltage",
+     "3.7 to 6.0 V, 5.0 V recommended",
+     "maker"
+    ],
+    [
+     "Weight",
+     "23 g",
+     "maker"
+    ],
+    [
+     "Size (W x H x D)",
+     "20.0 x 34.0 x 26.0 mm",
+     "maker"
+    ],
+    [
+     "Gear ratio",
+     "288.35 : 1",
+     "maker"
+    ],
+    [
+     "Gears",
+     "Full metal gears, 2 bearings",
+     "maker"
+    ],
+    [
+     "Bus",
+     "TTL multidrop, 3.3 V logic, 5 V compatible",
+     "maker"
+    ],
+    [
+     "Operating temperature",
+     "-5 to +70 °C",
+     "maker"
+    ],
+    [
+     "Standby current",
+     "17 mA",
+     "maker"
+    ],
+    [
+     "Stall torque and continuous output",
+     "The maker states stall torque and notes that continuous output is lower; real use sits closer to its performance graph",
+     "maker"
+    ]
+   ],
+   "drawing": {
+    "w": 20.0,
+    "d": 34.0,
+    "h": 26.0,
+    "pins": 0,
+    "label": "Servo case",
+    "type": "servo"
+   },
+   "codes": [
+    [
+     "XC330-M288-T",
+     "5 V version: the one in Elin's design"
+    ],
+    [
+     "XC330-T288-T",
+     "the 12 V version (6.5 to 12.0 V in the maker's table): a different part, not on this page"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.C4",
+     "Mouth corner motors",
+     4,
+     "/robots/elin/head/#face-motors"
+    ]
+   ],
+   "job": "Our first design named the XC330-T288-T here. When we read the maker's table on 21 Dec 2026 it needs 6.5 to 12.0 V, and these motors sit on the 5 V rail, so we changed the design to this 5 V twin. Same case, same mounting.",
+   "url": "/parts/xc330-m288-t/"
   }
  ],
  "robots": [
@@ -1907,19 +2335,19 @@
    ],
    "qty": 16,
    "truth": "maker",
-   "page": "",
+   "page": "xl330-m288-t",
    "group": "C",
    "anchor": "face-motors"
   },
   {
-   "pn": "ROBOTIS XC330-T288",
+   "pn": "ROBOTIS XC330-M288-T",
    "what": "Smart servo, mouth corners",
    "lines": [
     "S01.C4"
    ],
    "qty": 4,
    "truth": "verify",
-   "page": "",
+   "page": "xc330-m288-t",
    "group": "C",
    "anchor": "face-motors"
   },
@@ -1981,7 +2409,7 @@
    ],
    "qty": 4,
    "truth": "maker",
-   "page": "",
+   "page": "xm430-w350-t",
    "group": "F",
    "anchor": "jaw"
   },
