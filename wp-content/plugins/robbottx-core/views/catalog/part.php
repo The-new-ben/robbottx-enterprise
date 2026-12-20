@@ -22,6 +22,8 @@ if ($rbtxPart === array()) {
 $rbtxChecked = View::date((string) $rbtxPart['checked']);
 $rbtxDraw = (array) $rbtxPart['drawing'];
 $rbtxServo = ($rbtxDraw['type'] ?? '') === 'servo';
+$rbtxBearing = ($rbtxDraw['type'] ?? '') === 'bearing';
+$rbtxBore = (float) ($rbtxDraw['bore'] ?? 0);
 
 // Drawing to scale: chips in top view (body size), servos in front view (case W x H; depth in the title block).
 $rbtxW = (float) $rbtxDraw['w'];
@@ -69,16 +71,24 @@ $rbtxFmt = static fn (float $value): string => rtrim(rtrim(number_format($value,
   </div>
   <figure class="rbtx-drawing">
     <svg viewBox="0 0 420 420" role="img" aria-labelledby="rbtx-draw-t">
-      <title id="rbtx-draw-t"><?php echo View::e($rbtxPart['mpn'] . ($rbtxServo ? ' case, front view to scale: ' : ' package, top view to scale: ') . $rbtxFmt($rbtxW) . ' by ' . $rbtxFmt($rbtxD) . ' mm'); ?></title>
+      <title id="rbtx-draw-t"><?php echo View::e($rbtxBearing ? $rbtxPart['mpn'] . ' bearing, front view to scale: outside diameter ' . $rbtxFmt($rbtxW) . ' mm, bore ' . $rbtxFmt($rbtxBore) . ' mm' : $rbtxPart['mpn'] . ($rbtxServo ? ' case, front view to scale: ' : ' package, top view to scale: ') . $rbtxFmt($rbtxW) . ' by ' . $rbtxFmt($rbtxD) . ' mm'); ?></title>
       <defs>
         <pattern id="rbtx-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#DCE1E3" stroke-width="1"/></pattern>
         <marker id="rbtx-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#22272B"/></marker>
       </defs>
       <rect width="420" height="420" fill="url(#rbtx-grid)"/>
-      <text x="16" y="24" class="rbtx-svg-label"><?php echo $rbtxServo ? 'FRONT' : 'TOP'; ?></text>
+      <text x="16" y="24" class="rbtx-svg-label"><?php echo ($rbtxServo || $rbtxBearing) ? 'FRONT' : 'TOP'; ?></text>
       <g stroke="#4A5257" stroke-width="2"><?php echo $rbtxTicks; // phpcs:ignore ?></g>
+      <?php if ($rbtxBearing) : ?>
+      <?php $rbtxCx = $rbtxX0 + $rbtxPw / 2; $rbtxCy = $rbtxY0 + $rbtxPh / 2; $rbtxRo = $rbtxPw / 2; $rbtxRi = $rbtxRo * ($rbtxBore / max($rbtxW, 0.001)); ?>
+      <circle cx="<?php echo esc_attr($rbtxFmt($rbtxCx)); ?>" cy="<?php echo esc_attr($rbtxFmt($rbtxCy)); ?>" r="<?php echo esc_attr($rbtxFmt($rbtxRo)); ?>" fill="#22272B"/>
+      <circle cx="<?php echo esc_attr($rbtxFmt($rbtxCx)); ?>" cy="<?php echo esc_attr($rbtxFmt($rbtxCy)); ?>" r="<?php echo esc_attr($rbtxFmt(($rbtxRo + $rbtxRi) / 2)); ?>" fill="none" stroke="#C9D0D3" stroke-width="<?php echo esc_attr($rbtxFmt(($rbtxRo - $rbtxRi) * 0.45)); ?>"/>
+      <circle cx="<?php echo esc_attr($rbtxFmt($rbtxCx)); ?>" cy="<?php echo esc_attr($rbtxFmt($rbtxCy)); ?>" r="<?php echo esc_attr($rbtxFmt($rbtxRi)); ?>" fill="#F2F3F3" stroke="#22272B" stroke-width="2"/>
+      <?php else : ?>
       <rect x="<?php echo esc_attr($rbtxFmt($rbtxX0)); ?>" y="<?php echo esc_attr($rbtxFmt($rbtxY0)); ?>" width="<?php echo esc_attr($rbtxFmt($rbtxPw)); ?>" height="<?php echo esc_attr($rbtxFmt($rbtxPh)); ?>" fill="#22272B" stroke="#22272B" stroke-width="2"/>
-      <?php if ($rbtxServo) : ?>
+      <?php endif; ?>
+      <?php if ($rbtxBearing) : ?>
+      <?php elseif ($rbtxServo) : ?>
       <circle cx="<?php echo esc_attr($rbtxFmt($rbtxX0 + $rbtxPw / 2)); ?>" cy="<?php echo esc_attr($rbtxFmt($rbtxY0 + $rbtxPw * 0.5)); ?>" r="<?php echo esc_attr($rbtxFmt($rbtxPw * 0.32)); ?>" fill="none" stroke="#C9D0D3" stroke-width="2"/>
       <circle cx="<?php echo esc_attr($rbtxFmt($rbtxX0 + $rbtxPw / 2)); ?>" cy="<?php echo esc_attr($rbtxFmt($rbtxY0 + $rbtxPw * 0.5)); ?>" r="<?php echo esc_attr($rbtxFmt($rbtxPw * 0.08)); ?>" fill="#C9D0D3"/>
       <text x="<?php echo esc_attr($rbtxFmt($rbtxX0 + $rbtxPw / 2)); ?>" y="<?php echo esc_attr($rbtxFmt($rbtxY0 + $rbtxPh * 0.82)); ?>" text-anchor="middle" class="rbtx-svg-mark"><?php echo View::e($rbtxPart['mpn']); ?></text>
@@ -87,16 +97,17 @@ $rbtxFmt = static fn (float $value): string => rtrim(rtrim(number_format($value,
       <text x="<?php echo esc_attr($rbtxFmt($rbtxX0 + $rbtxPw / 2)); ?>" y="<?php echo esc_attr($rbtxFmt($rbtxY0 + $rbtxPh / 2 + 6)); ?>" text-anchor="middle" class="rbtx-svg-mark"><?php echo View::e($rbtxPart['mpn']); ?></text>
       <?php endif; ?>
       <line x1="<?php echo esc_attr($rbtxFmt($rbtxX0)); ?>" y1="378" x2="<?php echo esc_attr($rbtxFmt($rbtxX0 + $rbtxPw)); ?>" y2="378" stroke="#22272B" marker-start="url(#rbtx-arrow)" marker-end="url(#rbtx-arrow)"/>
-      <text x="<?php echo esc_attr($rbtxFmt($rbtxX0 + $rbtxPw / 2)); ?>" y="400" text-anchor="middle" class="rbtx-svg-dim"><?php echo View::e($rbtxFmt($rbtxW)); ?> mm</text>
-      <line x1="392" y1="<?php echo esc_attr($rbtxFmt($rbtxY0)); ?>" x2="392" y2="<?php echo esc_attr($rbtxFmt($rbtxY0 + $rbtxPh)); ?>" stroke="#22272B" marker-start="url(#rbtx-arrow)" marker-end="url(#rbtx-arrow)"/>
-      <text x="404" y="<?php echo esc_attr($rbtxFmt($rbtxY0 + $rbtxPh / 2)); ?>" text-anchor="middle" class="rbtx-svg-dim" transform="rotate(-90 404 <?php echo esc_attr($rbtxFmt($rbtxY0 + $rbtxPh / 2)); ?>)"><?php echo View::e($rbtxFmt($rbtxD)); ?> mm</text>
+      <text x="<?php echo esc_attr($rbtxFmt($rbtxX0 + $rbtxPw / 2)); ?>" y="400" text-anchor="middle" class="rbtx-svg-dim"><?php echo View::e(($rbtxBearing ? 'ø' : '') . $rbtxFmt($rbtxW)); ?> mm</text>
+      <?php $rbtxVy1 = $rbtxBearing ? $rbtxCy - $rbtxRi : $rbtxY0; $rbtxVy2 = $rbtxBearing ? $rbtxCy + $rbtxRi : $rbtxY0 + $rbtxPh; $rbtxVlabel = $rbtxBearing ? 'bore ø' . $rbtxFmt($rbtxBore) . ' mm' : $rbtxFmt($rbtxD) . ' mm'; ?>
+      <line x1="392" y1="<?php echo esc_attr($rbtxFmt($rbtxVy1)); ?>" x2="392" y2="<?php echo esc_attr($rbtxFmt($rbtxVy2)); ?>" stroke="#22272B" marker-start="url(#rbtx-arrow)" marker-end="url(#rbtx-arrow)"/>
+      <text x="404" y="<?php echo esc_attr($rbtxFmt(($rbtxVy1 + $rbtxVy2) / 2)); ?>" text-anchor="middle" class="rbtx-svg-dim" transform="rotate(-90 404 <?php echo esc_attr($rbtxFmt(($rbtxVy1 + $rbtxVy2) / 2)); ?>)"><?php echo View::e($rbtxVlabel); ?></text>
     </svg>
     <table class="rbtx-titleblock" aria-label="Drawing title block"><tbody>
       <tr><th scope="row">Part</th><td><?php echo View::e($rbtxPart['mpn']); ?></td></tr>
-      <tr><th scope="row"><?php echo $rbtxServo ? 'Case' : 'Package'; ?></th><td><?php echo View::e($rbtxDraw['label']); ?><?php echo $rbtxDraw['h'] !== null ? ', ' . View::e($rbtxFmt((float) $rbtxDraw['h'])) . ($rbtxServo ? ' mm deep' : ' mm high') : ''; ?></td></tr>
+      <tr><th scope="row"><?php echo $rbtxBearing ? 'Bearing' : ($rbtxServo ? 'Case' : 'Package'); ?></th><td><?php echo View::e($rbtxDraw['label']); ?><?php echo $rbtxDraw['h'] !== null ? ', ' . View::e($rbtxFmt((float) $rbtxDraw['h'])) . ($rbtxBearing ? ' mm wide' : ($rbtxServo ? ' mm deep' : ' mm high')) : ''; ?></td></tr>
       <tr><th scope="row">Source</th><td>Maker's page · <?php echo View::e($rbtxChecked); ?></td></tr>
     </tbody></table>
-    <figcaption class="rbtx-fine"><?php echo $rbtxServo ? 'Our drawing of the case size stated by the maker, to scale. The horn is indicative.' : 'Our drawing of the body size stated by the maker, to scale. Leads and pads are indicative.'; ?></figcaption>
+    <figcaption class="rbtx-fine"><?php echo $rbtxBearing ? 'Our drawing of the bearing size stated by the maker, to scale. Seal and balls are indicative.' : ($rbtxServo ? 'Our drawing of the case size stated by the maker, to scale. The horn is indicative.' : 'Our drawing of the body size stated by the maker, to scale. Leads and pads are indicative.'); ?></figcaption>
   </figure>
 </section>
 

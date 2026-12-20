@@ -723,20 +723,20 @@
    "mass_g": 33.69,
    "truth": "maker",
    "dims": "20 x 32 x 7",
-   "source": "20 x 32 x 7 mm, distributor listing RS 285-0582",
-   "page": ""
+   "source": "skf.com 61804-2RS1 product page: 20 x 32 x 7 mm, contact seals both sides. Read 21 Dec 2026.",
+   "page": "61804-2rs1"
   },
   {
    "id": "S01.G4",
    "group": "G",
    "name": "Bearing 61800-2RS1",
-   "pn": "61800-2RS1 (SKF or equal)",
+   "pn": "SKF 61800-2RS1",
    "qty": 2,
    "mass_g": 10.39,
    "truth": "maker",
    "dims": "10 x 19 x 5",
-   "source": "61800 = 10 x 19 x 5 mm",
-   "page": ""
+   "source": "skf.com 61800-2RS1 product page: 10 x 19 x 5 mm, contact seals both sides. Read 21 Dec 2026.",
+   "page": "61800-2rs1"
   },
   {
    "id": "S01.G5",
@@ -934,13 +934,13 @@
    "id": "S01.K3",
    "group": "K",
    "name": "Bus buffer SN74LVC2G241",
-   "pn": "TI SN74LVC2G241",
+   "pn": "TI SN74LVC2G241DCUR",
    "qty": 2,
    "mass_g": 0.02,
    "truth": "verify",
    "dims": "2.3 x 2.0 x 0.9",
-   "source": "package not chosen; size to verify on the TI data sheet",
-   "page": ""
+   "source": "Package chosen 21 Dec 2026: VSSOP (DCU), SN74LVC2G241DCUR. ti.com lists the package as 2 x 3.1 mm; the model body (2.3 x 2.0 mm) is still to check against the data sheet drawing.",
+   "page": "sn74lvc2g241"
   },
   {
    "id": "S01.K4",
@@ -2262,6 +2262,350 @@
    ],
    "job": "Our first design named the XC330-T288-T here. When we read the maker's table on 21 Dec 2026 it needs 6.5 to 12.0 V, and these motors sit on the 5 V rail, so we changed the design to this 5 V twin. Same case, same mounting.",
    "url": "/parts/xc330-m288-t/"
+  },
+  {
+   "slug": "61804-2rs1",
+   "mpn": "61804-2RS1",
+   "maker": "SKF",
+   "maker_short": "SKF",
+   "kind": "Deep groove ball bearing",
+   "family": "Single row deep groove ball bearing, sealed both sides",
+   "title": "61804-2RS1 bearing: SKF specs, 20 x 32 x 7 mm and where it is used",
+   "description": "61804-2RS1 specs from SKF: 20 mm bore, 32 mm outside, 7 mm wide, 4.03 kN dynamic load rating, 13,000 r/min, contact seals on both sides, 18 g. Where two of them carry the neck of Elin's robot head.",
+   "lede": "Thin sealed ball bearing with a large 20 mm bore: 32 mm outside, 7 mm wide, 18 g. In Elin's neck two of them carry the turning head while the cables pass through the middle.",
+   "kpis": [
+    [
+     "20 x 32 x 7",
+     "mm, bore x outside x width"
+    ],
+    [
+     "4.03 kN",
+     "basic dynamic load rating"
+    ],
+    [
+     "13,000",
+     "r/min limiting speed"
+    ]
+   ],
+   "source_name": "skf.com, 61804-2RS1 product page",
+   "source_url": "https://www.skf.com/group/products/rolling-bearings/ball-bearings/deep-groove-ball-bearings/productid-61804-2RS1",
+   "checked": "2026-12-21",
+   "facts": [
+    [
+     "Bore diameter",
+     "20 mm",
+     "maker"
+    ],
+    [
+     "Outside diameter",
+     "32 mm",
+     "maker"
+    ],
+    [
+     "Width",
+     "7 mm",
+     "maker"
+    ],
+    [
+     "Basic dynamic load rating",
+     "4.03 kN",
+     "maker"
+    ],
+    [
+     "Basic static load rating",
+     "2.32 kN",
+     "maker"
+    ],
+    [
+     "Limiting speed",
+     "13,000 r/min",
+     "maker"
+    ],
+    [
+     "Sealing",
+     "Contact seal on both sides, filled with grease",
+     "maker"
+    ],
+    [
+     "Cage",
+     "Sheet metal",
+     "maker"
+    ],
+    [
+     "Radial internal clearance",
+     "CN (normal)",
+     "maker"
+    ],
+    [
+     "Material",
+     "Bearing steel, no coating",
+     "maker"
+    ],
+    [
+     "Net weight",
+     "18 g",
+     "maker"
+    ],
+    [
+     "Indicative carbon footprint",
+     "0.07 kg CO2e for a new bearing",
+     "maker"
+    ]
+   ],
+   "drawing": {
+    "w": 32.0,
+    "d": 32.0,
+    "h": 7.0,
+    "bore": 20.0,
+    "pins": 0,
+    "label": "Deep groove ball bearing",
+    "type": "bearing"
+   },
+   "codes": [
+    [
+     "61804-2RS1",
+     "contact seals on both sides: the code in Elin's design"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.G3",
+     "Neck yaw bearing, an upper and a lower one",
+     2,
+     "/robots/elin/head/#neck"
+    ]
+   ],
+   "job": "The neck turns on two of these, one above the other, so the head can be pushed sideways without loading the motor. The 20 mm bore is our reason for this size: the head's cables run through it.",
+   "url": "/parts/61804-2rs1/"
+  },
+  {
+   "slug": "61800-2rs1",
+   "mpn": "61800-2RS1",
+   "maker": "SKF",
+   "maker_short": "SKF",
+   "kind": "Deep groove ball bearing",
+   "family": "Single row deep groove ball bearing, sealed both sides",
+   "title": "61800-2RS1 bearing: SKF specs, 10 x 19 x 5 mm and where it is used",
+   "description": "61800-2RS1 specs from SKF: 10 mm bore, 19 mm outside, 5 mm wide, 1.72 kN dynamic load rating, 22,000 r/min, contact seals on both sides, 5.4 g. Where two of them carry the cross shaft of the neck differential in Elin's robot head.",
+   "lede": "Small sealed ball bearing: 10 mm bore, 19 mm outside, 5 mm wide, 5.4 g. In Elin's neck two of them carry the cross shaft of the differential that tilts and rolls the head.",
+   "kpis": [
+    [
+     "10 x 19 x 5",
+     "mm, bore x outside x width"
+    ],
+    [
+     "1.72 kN",
+     "basic dynamic load rating"
+    ],
+    [
+     "22,000",
+     "r/min limiting speed"
+    ]
+   ],
+   "source_name": "skf.com, 61800-2RS1 product page",
+   "source_url": "https://www.skf.com/group/products/rolling-bearings/ball-bearings/deep-groove-ball-bearings/productid-61800-2RS1",
+   "checked": "2026-12-21",
+   "facts": [
+    [
+     "Bore diameter",
+     "10 mm",
+     "maker"
+    ],
+    [
+     "Outside diameter",
+     "19 mm",
+     "maker"
+    ],
+    [
+     "Width",
+     "5 mm",
+     "maker"
+    ],
+    [
+     "Basic dynamic load rating",
+     "1.72 kN",
+     "maker"
+    ],
+    [
+     "Basic static load rating",
+     "0.83 kN",
+     "maker"
+    ],
+    [
+     "Limiting speed",
+     "22,000 r/min",
+     "maker"
+    ],
+    [
+     "Sealing",
+     "Contact seal on both sides, filled with grease",
+     "maker"
+    ],
+    [
+     "Cage",
+     "Sheet metal",
+     "maker"
+    ],
+    [
+     "Radial internal clearance",
+     "CN (normal)",
+     "maker"
+    ],
+    [
+     "Material",
+     "Bearing steel, no coating",
+     "maker"
+    ],
+    [
+     "Net weight",
+     "5.4 g",
+     "maker"
+    ],
+    [
+     "Indicative carbon footprint",
+     "0.02 kg CO2e for a new bearing",
+     "maker"
+    ]
+   ],
+   "drawing": {
+    "w": 19.0,
+    "d": 19.0,
+    "h": 5.0,
+    "bore": 10.0,
+    "pins": 0,
+    "label": "Deep groove ball bearing",
+    "type": "bearing"
+   },
+   "codes": [
+    [
+     "61800-2RS1",
+     "contact seals on both sides: the code in Elin's design"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.G4",
+     "Cross shaft bearings of the neck differential",
+     2,
+     "/robots/elin/head/#neck"
+    ]
+   ],
+   "job": "Two XM430 motors tilt and roll the head together through a small differential. Its cross shaft turns on a pair of these, one on each side, so the motors drive and the bearings take the load.",
+   "url": "/parts/61800-2rs1/"
+  },
+  {
+   "slug": "sn74lvc2g241",
+   "mpn": "SN74LVC2G241",
+   "maker": "Texas Instruments",
+   "maker_short": "TI",
+   "kind": "Dual buffer with 3-state outputs",
+   "family": "LVC logic, 2 channels, 1.65 to 5.5 V",
+   "title": "SN74LVC2G241 dual buffer: specs, VSSOP-8 package and where it is used",
+   "description": "SN74LVC2G241 specs from Texas Instruments: two buffers with 3-state outputs, 1.65 to 5.5 V, 32 mA drive, -40 to 125 °C, VSSOP, SSOP and DSBGA packages. Where two of them drive the servo buses in Elin's robot head.",
+   "lede": "Two buffers with 3-state outputs in one tiny package, 1.65 to 5.5 V, up to 32 mA out. In Elin's head there are two, one per servo bus: the 5 V face bus and the 12 V jaw and neck bus.",
+   "kpis": [
+    [
+     "2",
+     "buffers with 3-state outputs"
+    ],
+    [
+     "1.65 to 5.5 V",
+     "supply"
+    ],
+    [
+     "32 mA",
+     "output drive"
+    ]
+   ],
+   "source_name": "ti.com, SN74LVC2G241 product page",
+   "source_url": "https://www.ti.com/product/SN74LVC2G241",
+   "checked": "2026-12-21",
+   "facts": [
+    [
+     "Function",
+     "2-channel noninverting buffer and line driver with 3-state outputs",
+     "maker"
+    ],
+    [
+     "Supply voltage",
+     "1.65 to 5.5 V",
+     "maker"
+    ],
+    [
+     "Output drive",
+     "32 mA sink, 32 mA source (IOL, IOH max)",
+     "maker"
+    ],
+    [
+     "Supply current",
+     "10 µA max",
+     "maker"
+    ],
+    [
+     "Speed",
+     "Propagation delay 5 to 10 ns",
+     "maker"
+    ],
+    [
+     "Inputs",
+     "Standard CMOS, over-voltage tolerant; partial power down (Ioff)",
+     "maker"
+    ],
+    [
+     "Operating temperature",
+     "-40 to 125 °C",
+     "maker"
+    ],
+    [
+     "Packages",
+     "VSSOP (DCU) 8 pins, 2 x 3.1 mm; SSOP (DCT) 8 pins, 2.95 x 4 mm; DSBGA (YZP) 8 balls, 2.81 mm²",
+     "maker"
+    ],
+    [
+     "Data sheet",
+     "Rev. P (named on the maker's page)",
+     "maker"
+    ],
+    [
+     "Pinout and timing tables",
+     "In the data sheet, not read yet",
+     "verify"
+    ]
+   ],
+   "drawing": {
+    "w": 2.0,
+    "d": 3.1,
+    "h": null,
+    "pins": 8,
+    "label": "VSSOP-8 (DCU)"
+   },
+   "codes": [
+    [
+     "SN74LVC2G241DCUR",
+     "VSSOP on tape and reel: the package we chose for Elin's head board on 21 Dec 2026"
+    ],
+    [
+     "SN74LVC2G241DCUT",
+     "the same VSSOP part on a smaller reel"
+    ],
+    [
+     "SN74LVC2G241DCTR",
+     "SSOP, 2.95 x 4 mm: the same chip in a larger package, stays on this page"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.K3",
+     "Bus buffers, one per servo bus (5 V face, 12 V jaw and neck)",
+     2,
+     "/robots/elin/head/#electronics"
+    ]
+   ],
+   "job": "The servos talk on one shared wire. The controller sends on one pin and listens on another; this buffer joins them and lets the controller switch the wire between talking and listening, one enable line per direction.",
+   "url": "/parts/sn74lvc2g241/"
   }
  ],
  "robots": [
@@ -2445,19 +2789,19 @@
    ],
    "qty": 2,
    "truth": "maker",
-   "page": "",
+   "page": "61804-2rs1",
    "group": "G",
    "anchor": "neck"
   },
   {
-   "pn": "61800-2RS1",
+   "pn": "SKF 61800-2RS1",
    "what": "Bearing",
    "lines": [
     "S01.G4"
    ],
    "qty": 2,
    "truth": "maker",
-   "page": "",
+   "page": "61800-2rs1",
    "group": "G",
    "anchor": "neck"
   },
@@ -2510,14 +2854,14 @@
    "anchor": "electronics"
   },
   {
-   "pn": "TI SN74LVC2G241",
+   "pn": "TI SN74LVC2G241DCUR",
    "what": "Bus buffer",
    "lines": [
     "S01.K3"
    ],
    "qty": 2,
    "truth": "verify",
-   "page": "",
+   "page": "sn74lvc2g241",
    "group": "K",
    "anchor": "electronics"
   },
