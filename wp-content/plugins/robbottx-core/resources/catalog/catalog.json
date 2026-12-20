@@ -1156,7 +1156,7 @@
    "truth": "maker",
    "dims": "head D5.5 x 3, M3 x 8",
    "source": "ISO 4762 nominal; placed by our design rule (; part per ISO standard",
-   "page": ""
+   "page": "iso-4762"
   },
   {
    "id": "S01.M3",
@@ -1168,7 +1168,7 @@
    "truth": "maker",
    "dims": "head D5.5 x 3, M3 x 12",
    "source": "ISO 4762 nominal; placed by our design rule (; part per ISO standard",
-   "page": ""
+   "page": "iso-4762"
   },
   {
    "id": "S01.M4",
@@ -1180,7 +1180,7 @@
    "truth": "maker",
    "dims": "head D7 x 4, M4 x 10",
    "source": "ISO 4762 nominal; placed by our design rule (; part per ISO standard",
-   "page": ""
+   "page": "iso-4762"
   },
   {
    "id": "S01.M5",
@@ -1216,7 +1216,7 @@
    "truth": "maker",
    "dims": "head D4.5 x 2.5, M2.5 x 6",
    "source": "ISO 4762 nominal; placed by our design rule (; part per ISO standard",
-   "page": ""
+   "page": "iso-4762"
   },
   {
    "id": "S01.M8",
@@ -1855,8 +1855,8 @@
      "weight"
     ],
     [
-     "28.5 x 46.5 x 34",
-     "mm, W x H x D"
+     "46 rpm",
+     "no load at 12 V"
     ]
    ],
    "source_name": "docs.robotis.com, XM430-W350-T reference page",
@@ -2003,8 +2003,8 @@
      "weight"
     ],
     [
-     "20 x 34 x 26",
-     "mm, W x H x D"
+     "103 rpm",
+     "no load at 5 V"
     ]
    ],
    "source_name": "docs.robotis.com, XL330-M288-T reference page",
@@ -2169,8 +2169,8 @@
      "weight"
     ],
     [
-     "20 x 34 x 26",
-     "mm, W x H x D"
+     "81 rpm",
+     "no load at 5 V"
     ]
    ],
    "source_name": "docs.robotis.com, XC330-M288-T reference page",
@@ -2275,8 +2275,8 @@
    "lede": "Thin sealed ball bearing with a large 20 mm bore: 32 mm outside, 7 mm wide, 18 g. In Elin's neck two of them carry the turning head while the cables pass through the middle.",
    "kpis": [
     [
-     "20 x 32 x 7",
-     "mm, bore x outside x width"
+     "ø20 mm",
+     "bore; 32 mm outside, 7 mm wide"
     ],
     [
      "4.03 kN",
@@ -2391,8 +2391,8 @@
    "lede": "Small sealed ball bearing: 10 mm bore, 19 mm outside, 5 mm wide, 5.4 g. In Elin's neck two of them carry the cross shaft of the differential that tilts and rolls the head.",
    "kpis": [
     [
-     "10 x 19 x 5",
-     "mm, bore x outside x width"
+     "ø10 mm",
+     "bore; 19 mm outside, 5 mm wide"
     ],
     [
      "1.72 kN",
@@ -2606,6 +2606,139 @@
    ],
    "job": "The servos talk on one shared wire. The controller sends on one pin and listens on another; this buffer joins them and lets the controller switch the wire between talking and listening, one enable line per direction.",
    "url": "/parts/sn74lvc2g241/"
+  },
+  {
+   "slug": "iso-4762",
+   "mpn": "ISO 4762",
+   "maker": "ISO standard",
+   "maker_short": "ISO",
+   "kind": "Hexagon socket head cap screw",
+   "standard": true,
+   "family": "Metric socket head cap screws",
+   "title": "ISO 4762 socket head cap screw: M2.5, M3, M4 dimensions and where they are used",
+   "description": "ISO 4762 dimensions for M2.5, M3 and M4 from a table according to the standard: head diameter, head height, socket size and thread pitch. Where 88 of these screws hold Elin's robot head together.",
+   "lede": "The standard hexagon socket head cap screw. Elin's head uses 88 of them in three sizes: M2.5 for circuit boards, M3 for the frame and M4 for the neck flange.",
+   "kpis": [
+    [
+     "88",
+     "screws in Elin's head"
+    ],
+    [
+     "3 sizes",
+     "M2.5, M3 and M4"
+    ],
+    [
+     "2.5 mm",
+     "key for the 60 M3 screws"
+    ]
+   ],
+   "source_name": "fasteners.eu, dimension table according to ISO 4762",
+   "source_url": "https://www.fasteners.eu/standards/ISO/4762/",
+   "checked": "2026-12-21",
+   "facts": [
+    [
+     "M2.5",
+     "Pitch 0.45 mm; head ø4.5 mm max; head height 2.5 mm max; socket 2 mm; socket depth 1.1 mm min",
+     "maker"
+    ],
+    [
+     "M3",
+     "Pitch 0.5 mm; head ø5.5 mm max; head height 3.0 mm max; socket 2.5 mm; socket depth 1.3 mm min",
+     "maker"
+    ],
+    [
+     "M4",
+     "Pitch 0.7 mm; head ø7.0 mm max; head height 4.0 mm max; socket 3 mm; socket depth 2.0 mm min",
+     "maker"
+    ],
+    [
+     "Steel property classes",
+     "8.8, 10.9 and 12.9",
+     "maker"
+    ],
+    [
+     "Stainless grades",
+     "A2 and A4",
+     "maker"
+    ],
+    [
+     "Thread tolerance",
+     "6g; 5g6g for class 12.9",
+     "maker"
+    ],
+    [
+     "Elin's choice",
+     "Class 12.9, black oxide (our design rule, 6 Dec 2026)",
+     "design"
+    ],
+    [
+     "The ISO text itself",
+     "iso.org showed a bot check on 21 Dec 2026, so the standard was not read; the values come from the table above",
+     "verify"
+    ]
+   ],
+   "drawing": {
+    "w": 5.5,
+    "d": 11.0,
+    "h": 3.0,
+    "len": 8.0,
+    "dia": 3.0,
+    "pitch": 0.5,
+    "socket": 2.5,
+    "pins": 0,
+    "label": "M3 x 8",
+    "type": "screw"
+   },
+   "codes": [
+    [
+     "ISO 4762 M3 x 8",
+     "40 in Elin's head: frame plates and yokes"
+    ],
+    [
+     "ISO 4762 M3 x 12",
+     "20: bulkhead to base"
+    ],
+    [
+     "ISO 4762 M4 x 10",
+     "8: neck flange"
+    ],
+    [
+     "ISO 4762 M2.5 x 6",
+     "20: circuit and microphone boards into threaded inserts"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.M2",
+     "Frame plates and yokes, M3 x 8",
+     40,
+     "/robots/elin/head/#fasteners"
+    ],
+    [
+     "Elin",
+     "S01.M3",
+     "Bulkhead to base, M3 x 12",
+     20,
+     "/robots/elin/head/#fasteners"
+    ],
+    [
+     "Elin",
+     "S01.M4",
+     "Neck flange, M4 x 10",
+     8,
+     "/robots/elin/head/#fasteners"
+    ],
+    [
+     "Elin",
+     "S01.M7",
+     "Boards into threaded inserts, M2.5 x 6",
+     20,
+     "/robots/elin/head/#fasteners"
+    ]
+   ],
+   "job": "One screw family in three sizes. A socket head sits in a counterbore and is turned from straight above, which matters inside a crowded head; sixty of the eighty-eight take the same 2.5 mm key.",
+   "url": "/parts/iso-4762/"
   }
  ],
  "robots": [
@@ -2945,7 +3078,7 @@
    ],
    "qty": 40,
    "truth": "maker",
-   "page": "",
+   "page": "iso-4762",
    "group": "M",
    "anchor": "fasteners"
   },
@@ -2957,7 +3090,7 @@
    ],
    "qty": 20,
    "truth": "maker",
-   "page": "",
+   "page": "iso-4762",
    "group": "M",
    "anchor": "fasteners"
   },
@@ -2969,7 +3102,7 @@
    ],
    "qty": 8,
    "truth": "maker",
-   "page": "",
+   "page": "iso-4762",
    "group": "M",
    "anchor": "fasteners"
   },
@@ -3005,7 +3138,7 @@
    ],
    "qty": 20,
    "truth": "maker",
-   "page": "",
+   "page": "iso-4762",
    "group": "M",
    "anchor": "fasteners"
   },

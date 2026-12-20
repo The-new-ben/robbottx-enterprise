@@ -83,7 +83,7 @@ $rbtxSum = (array) ($rbtxData['summary'] ?? array());
         <p class="rbtx-mono rbtx-small"><?php echo View::e($rbtxPart['maker']); ?></p>
         <h3 class="rbtx-mono"><a href="<?php echo esc_url(home_url($rbtxPart['url'])); ?>"><?php echo View::e($rbtxPart['mpn']); ?></a></h3>
         <p class="rbtx-small"><?php echo View::e($rbtxPart['kind']); ?></p>
-        <p class="rbtx-chips"><?php echo View::chip('maker', 'Maker page read ' . View::date((string) $rbtxPart['checked'])); ?></p>
+        <p class="rbtx-chips"><?php echo View::chip('maker', (! empty($rbtxPart['standard']) ? 'Standard table read ' : 'Maker page read ') . View::date((string) $rbtxPart['checked'])); ?></p>
       </li>
     <?php endforeach; ?>
   </ul>

@@ -165,16 +165,22 @@ final class Schema
      */
     private static function part(array $part, string $canonical): array
     {
-        return array(
+        $standard = ! empty($part['standard']);
+        $node = array(
             '@type' => 'Thing',
             '@id' => $canonical . '#part',
             'additionalType' => 'https://schema.org/Product',
             'name' => (string) ($part['mpn'] ?? ''),
             'description' => (string) ($part['lede'] ?? ''),
-            'identifier' => array('@type' => 'PropertyValue', 'propertyID' => 'MPN', 'value' => (string) ($part['mpn'] ?? '')),
+            'identifier' => array('@type' => 'PropertyValue', 'propertyID' => $standard ? 'Standard' : 'MPN', 'value' => (string) ($part['mpn'] ?? '')),
             'sameAs' => (string) ($part['source_url'] ?? ''),
             'url' => $canonical,
             'subjectOf' => array('@type' => 'CreativeWork', 'name' => (string) ($part['source_name'] ?? ''), 'url' => (string) ($part['source_url'] ?? '')),
         );
+        if ($standard) {
+            unset($node['sameAs']);
+        }
+
+        return $node;
     }
 }
