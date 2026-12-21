@@ -43,6 +43,7 @@ $rbtxNeck = (array) ($rbtxData['neck'] ?? array());
         array((string) ($rbtxSum['motors'] ?? 0), 'motors'),
         array('0', 'inner parts seen from outside, 1.2 million test rays'),
     )); ?>
+    <p class="rbtx-fine" id="clash-check"><b>Clash check, 21 Dec 2026:</b> 21 pairs of face motors overlap in the model (the lip and mouth-corner motors around the jaw motor, each lower-lid motor against its eye-yaw motor), one capacitor sits inside a cheek motor, and the pockets and holes in the plates and shell are not cut yet. The face layout is being redrawn, so every position is our design, not a finished one.</p>
     <p class="rbtx-actions">
       <a class="rbtx-btn is-dark" href="#model">Open the 3D model</a>
       <a class="rbtx-btn" href="#parts-list">Parts list</a>
