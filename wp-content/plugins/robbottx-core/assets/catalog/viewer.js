@@ -14,7 +14,9 @@ const truthOf = (t) => TRUTH.find(([k]) => String(t || '').startsWith(k)) || [''
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const clean = (s) => String(s || '').split(';').map((x) => x.replace(/\s*\((?:new tree line, )?(?:round \d+|[A-M]\d+)\)/gi, '').trim())
   .filter((x) => x && !/round[- ]\d|meshy/i.test(x) && !/^[A-M]\d+$/.test(x)).join('; ');
-const base = (p) => clean(String(p || '').replace(/ #\d+ of \d+.*$/, '').replace(/ #\d+$/, ''));
+// Names written into the model file before a line was corrected (S01.F4 is not ISO 7379, fixed 21 Dec 2026). Drop after the next model rebuild.
+const RENAMED = [[/shoulder screw ISO 7379 d4/i, 'shoulder screw, 4 mm shoulder']];
+const base = (p) => RENAMED.reduce((s, [re, to]) => s.replace(re, to), clean(String(p || '').replace(/ #\d+ of \d+.*$/, '').replace(/ #\d+$/, '')));
 const groupOf = (tid) => GROUPS[(tid || '').split('.')[1]?.[0]] || '';
 const lineAnchor = (tid) => '/robots/elin/head/#' + String(tid || '').toLowerCase().replace(/\./g, '-');
 
@@ -47,6 +49,8 @@ export function mount(box) {
   const recordTag = box.querySelector('script[data-rbtx-lines]');
   const LINES = recordTag ? JSON.parse(recordTag.textContent || '{}') : {};
   const line = (tid) => LINES[tid] || ['', '', '', '', ''];
+  // A line confirmed on the maker's page after the model was built keeps that label here too, so the model agrees with the parts list.
+  const truthNode = (u) => (line(u.tree_id)[4] === 'maker' ? 'maker' : u.truth);
   box.classList.add('is-live');
   box.insertAdjacentHTML('beforeend', `
   <div class="rbtx-3d-stage" aria-label="3D model of Elin's head: drag to turn, scroll to zoom, click a part">
@@ -153,7 +157,7 @@ export function mount(box) {
       o.traverse((m) => {
         if (!m.isMesh) return;
         let mat = m.userData.mat0;
-        if (S.truth) mat = truthMat(o.userData.truth);
+        if (S.truth) mat = truthMat(truthNode(o.userData));
         if (S.sel && S.sel === o) mat = selMat(mat);
         if (cover && (S.clip > 0 || S.xray)) mat = coverMat(mat, L);
         m.material = mat;
@@ -199,7 +203,7 @@ export function mount(box) {
     S.sel = n; applyAll(); tab('part');
     const pane = $('[data-pane="part"]');
     if (!n) { pane.innerHTML = '<p class="rbtx-small">Click a part in the model, or pick one from the list.</p>'; return; }
-    const u = n.userData, [, label, cls] = truthOf(u.truth), k = count(n), [lname, lpn, lsrc, page] = line(u.tree_id);
+    const u = n.userData, [, label, cls] = truthOf(truthNode(u)), k = count(n), [lname, lpn, lsrc, page] = line(u.tree_id);
     const mass = u.mass_g != null && +u.mass_g > 0 ? `${(+u.mass_g).toFixed(u.mass_g < 1 ? 2 : 1)} g` : '';
     pane.innerHTML = `<p class="rbtx-eyebrow">${esc(groupOf(u.tree_id))} · ${esc(u.tree_id)}</p><h3>${esc(base(u.part))}</h3>
       <p class="rbtx-chips"><span class="rbtx-chip ${cls}">${esc(label)}</span></p>
