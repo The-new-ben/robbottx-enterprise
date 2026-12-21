@@ -79,14 +79,14 @@ final class Schema
                 $items = array();
                 $position = 1;
                 foreach ((array) ($data['parts'] ?? array()) as $part) {
-                    $items[] = array('@type' => 'ListItem', 'position' => $position++, 'name' => $part['mpn'], 'url' => home_url($part['url']));
+                    $items[] = array('@type' => 'ListItem', 'position' => $position++, 'name' => (string) ($part['name'] ?? $part['mpn']), 'url' => home_url($part['url']));
                 }
                 $page['mainEntity'] = array('@type' => 'ItemList', 'itemListElement' => $items);
                 break;
             case 'part':
                 $part = Catalog::part($route['slug']) ?? array();
                 $crumbs[] = array('Parts', home_url('/parts/'));
-                $crumbs[] = array((string) ($part['mpn'] ?? ''), $canonical);
+                $crumbs[] = array((string) ($part['name'] ?? $part['mpn'] ?? ''), $canonical);
                 $page['about'] = self::part($part, $canonical);
                 break;
             case 'prices':
@@ -242,7 +242,7 @@ final class Schema
             '@type' => 'Thing',
             '@id' => $canonical . '#part',
             'additionalType' => 'https://schema.org/Product',
-            'name' => (string) ($part['mpn'] ?? ''),
+            'name' => (string) ($part['name'] ?? $part['mpn'] ?? ''),
             'description' => (string) ($part['lede'] ?? ''),
             'identifier' => array('@type' => 'PropertyValue', 'propertyID' => $standard ? 'Standard' : 'MPN', 'value' => (string) ($part['mpn'] ?? '')),
             'sameAs' => (string) ($part['source_url'] ?? ''),

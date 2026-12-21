@@ -55,7 +55,7 @@ $rbtxFmt = static fn (float $value): string => rtrim(rtrim(number_format($value,
   <div class="rbtx-hero-text">
     <?php echo View::breadcrumbs(array(array('robbottx', '/'), array('Parts', '/parts/'), array((string) $rbtxPart['mpn'], (string) $rbtxPart['url']))); // phpcs:ignore ?>
     <p class="rbtx-eyebrow"><?php echo View::e($rbtxPart['maker'] . ' · ' . $rbtxPart['kind']); ?></p>
-    <h1 class="is-mpn"><?php echo View::e($rbtxPart['mpn']); ?></h1>
+    <h1 class="is-mpn"><?php echo View::e((string) ($rbtxPart['name'] ?? $rbtxPart['mpn'])); ?></h1>
     <p class="rbtx-lede"><?php echo View::e($rbtxPart['lede']); ?></p>
     <p class="rbtx-chips"><?php echo View::chip('maker', $rbtxStd ? 'Standard dimensions' : 'Manufacturer specification'); ?><span class="rbtx-chip is-plain">Checked <?php echo View::e($rbtxChecked); ?></span></p>
     <p class="rbtx-actions">
@@ -120,7 +120,7 @@ $rbtxFmt = static fn (float $value): string => rtrim(rtrim(number_format($value,
 </section>
 
 <section class="rbtx-wrap rbtx-block" id="specs" aria-labelledby="rbtx-specs">
-  <h2 id="rbtx-specs"><?php echo View::e($rbtxPart['mpn']); ?> specifications</h2>
+  <h2 id="rbtx-specs"><?php echo View::e((string) ($rbtxPart['name'] ?? $rbtxPart['mpn'])); ?> specifications</h2>
   <p class="rbtx-sub">Each value with its source and the day it was read. A field we have not read stays amber, never guessed.</p>
   <table class="rbtx-table is-specs">
     <thead><tr><th scope="col">Fact</th><th scope="col">Value</th><th scope="col">Source</th><th scope="col">Checked</th><th scope="col">Truth</th></tr></thead>
@@ -140,7 +140,7 @@ $rbtxFmt = static fn (float $value): string => rtrim(rtrim(number_format($value,
 
 <section class="rbtx-wrap rbtx-block rbtx-two" id="used">
   <div>
-    <h2>Where <?php echo View::e($rbtxPart['mpn']); ?> is used</h2>
+    <h2>Where <?php echo View::e((string) ($rbtxPart['name'] ?? $rbtxPart['mpn'])); ?> is used</h2>
     <p class="rbtx-sub">One page for the part; each robot that uses it points here.</p>
     <table class="rbtx-table">
       <thead><tr><th scope="col">Robot</th><th scope="col">Tree ID</th><th scope="col">Job</th><th scope="col">Qty</th></tr></thead>

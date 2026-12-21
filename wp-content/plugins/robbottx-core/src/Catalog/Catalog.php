@@ -499,7 +499,7 @@ final class Catalog
         );
         foreach ((array) (self::data()['parts'] ?? array()) as $part) {
             if (is_array($part)) {
-                $lines[] = '- [' . $part['mpn'] . '](' . home_url((string) $part['url']) . '): ' . $part['lede'];
+                $lines[] = '- [' . ($part['name'] ?? $part['mpn']) . '](' . home_url((string) $part['url']) . '): ' . $part['lede'];
             }
         }
         $market = self::market();
