@@ -9,9 +9,9 @@
   "mass_g": 2314.8,
   "motors": 24,
   "truth": {
-   "maker": 193,
+   "maker": 197,
    "design": 26,
-   "verify": 299,
+   "verify": 295,
    "illustration": 3
   }
  },
@@ -358,12 +358,12 @@
    "id": "S01.C4",
    "group": "C",
    "name": "Mouth corner motors, XC330-M288",
-   "pn": "XC330-T288",
+   "pn": "XC330-M288-T",
    "qty": 4,
    "mass_g": 92.0,
-   "truth": "verify",
+   "truth": "maker",
    "dims": "20.0x34.0x26.0",
-   "source": "XC330 body assumed equal to XL330 (20x34x26 mm): to verify on the XC330 e-manual",
+   "source": "ROBOTIS e-manual (XC330-M288-T), read 21 Dec 2026: 20 x 34 x 26 mm, 23 g",
    "page": "xc330-m288-t"
   },
   {
@@ -2933,7 +2933,7 @@
     "S01.C4"
    ],
    "qty": 4,
-   "truth": "verify",
+   "truth": "maker",
    "page": "xc330-m288-t",
    "group": "C",
    "anchor": "face-motors"
