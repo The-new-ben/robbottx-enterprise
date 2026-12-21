@@ -27,6 +27,7 @@ $rbtxBore = (float) ($rbtxDraw['bore'] ?? 0);
 $rbtxScrew = ($rbtxDraw['type'] ?? '') === 'screw';
 $rbtxStd = ! empty($rbtxPart['standard']);
 $rbtxMaterial = ($rbtxDraw['type'] ?? '') === 'material';
+$rbtxFast = in_array((string) ($rbtxDraw['type'] ?? ''), array('button', 'countersunk', 'washer', 'nut', 'pin'), true);
 
 // Drawing to scale: chips in top view (body size), servos in front view (case W x H; depth in the title block).
 $rbtxW = (float) $rbtxDraw['w'];
@@ -118,6 +119,140 @@ $rbtxFmt = static fn (float $value): string => rtrim(rtrim(number_format($value,
       <text x="304" y="272" class="rbtx-svg-dim"><?php echo View::e($rbtxWallLabel); ?> mm</text>
       <text x="304" y="288" class="rbtx-svg-label" style="font-size:10.5px;letter-spacing:0">wall, our design</text>
     </svg>
+    <?php elseif ($rbtxFast) : ?>
+    <?php
+    // Standard fastener drawings (design board artboard FastenerPage, 21 Dec 2026): one size from the standard table, to scale.
+    // Screws from the front, washer and nut from the top with a section or side view, the dowel pin from the side. A countersunk
+    // part with 'alt_w' also outlines the older DIN head, dashed: quiet grey, because amber on this site means "not read yet".
+    $rbtxT = (string) $rbtxDraw['type'];
+    $rbtxN = static fn (float $value): string => sprintf('%.1f', $value);
+    $rbtxLine = static fn (float $x1, float $y1, float $x2, float $y2, string $stroke = '#22272B', string $more = ''): string => '<line x1="' . $rbtxN($x1) . '" y1="' . $rbtxN($y1) . '" x2="' . $rbtxN($x2) . '" y2="' . $rbtxN($y2) . '" stroke="' . $stroke . '"' . $more . '/>';
+    $rbtxArrows = ' marker-start="url(#rbtx-arrow)" marker-end="url(#rbtx-arrow)"';
+    $rbtxText = static fn (float $x, float $y, string $text, string $class = 'rbtx-svg-dim', string $more = ''): string => '<text x="' . $rbtxN($x) . '" y="' . $rbtxN($y) . '" class="' . $class . '"' . $more . '>' . View::e($text) . '</text>';
+    $rbtxQuiet = ' style="letter-spacing:0"';
+    $rbtxHd = static fn (float $x1, float $x2, float $y, string $text, bool $quiet = false): string => $rbtxLine($x1, $y, $x2, $y, $quiet ? '#4A5257' : '#22272B', $rbtxArrows) . $rbtxText(($x1 + $x2) / 2, $y - 8, $text, $quiet ? 'rbtx-svg-label' : 'rbtx-svg-dim', ' text-anchor="middle"' . ($quiet ? $rbtxQuiet : ''));
+    $rbtxVd = static fn (float $x, float $y1, float $y2, string $text, string $sub = ''): string => $rbtxLine($x, $y1, $x, $y2, '#22272B', $rbtxArrows) . $rbtxText($x + 10, ($y1 + $y2) / 2 + ($sub !== '' ? -2 : 5), $text) . ($sub !== '' ? $rbtxText($x + 10, ($y1 + $y2) / 2 + 15, $sub, 'rbtx-svg-label', $rbtxQuiet) : '');
+    $rbtxVr = static fn (float $y1, float $y2, string $text): string => $rbtxLine(392, $y1, 392, $y2, '#22272B', $rbtxArrows) . $rbtxText(404, ($y1 + $y2) / 2, $text, 'rbtx-svg-dim', ' text-anchor="middle" transform="rotate(-90 404 ' . $rbtxN(($y1 + $y2) / 2) . ')"');
+    $rbtxThread = static function (float $x, float $w, float $y1, float $y2, float $pitch) use ($rbtxN): string {
+        $out = '<rect x="' . $rbtxN($x) . '" y="' . $rbtxN($y1) . '" width="' . $rbtxN($w) . '" height="' . $rbtxN($y2 - $y1) . '" fill="#4A5257"/><g stroke="#C9D0D3" stroke-width="1.5">';
+        for ($y = $y1 + $pitch; $y < $y2 - 2; $y += $pitch) {
+            $out .= '<line x1="' . $rbtxN($x) . '" y1="' . $rbtxN($y) . '" x2="' . $rbtxN($x + $w) . '" y2="' . $rbtxN($y - $pitch * 0.4) . '"/>';
+        }
+        return $out . '</g>';
+    };
+    $rbtxH = $rbtxDraw['h'] !== null ? (float) $rbtxDraw['h'] : 0.0;
+    $rbtxSvg = '';
+    $rbtxView = 'FRONT';
+    if ($rbtxT === 'button' || $rbtxT === 'countersunk') {
+        $rbtxCs = $rbtxT === 'countersunk';
+        $rbtxLen = (float) $rbtxDraw['len'];
+        $rbtxTotal = $rbtxCs ? $rbtxLen : $rbtxH + $rbtxLen;
+        $rbtxS = min(250 / $rbtxTotal, 200 / $rbtxW);
+        $rbtxCx = $rbtxCs ? 160 : 165;
+        $rbtxTop = $rbtxCs ? 104 : 84;
+        $rbtxXa = $rbtxCx - $rbtxW * $rbtxS / 2;
+        $rbtxXb = $rbtxCx + $rbtxW * $rbtxS / 2;
+        $rbtxYk = $rbtxTop + $rbtxH * $rbtxS;
+        $rbtxYb = $rbtxTop + $rbtxTotal * $rbtxS;
+        $rbtxSw = (float) $rbtxDraw['dia'] * $rbtxS;
+        $rbtxSx = $rbtxCx - $rbtxSw / 2;
+        $rbtxSvg .= $rbtxThread($rbtxSx, $rbtxSw, $rbtxYk, $rbtxYb, max((float) $rbtxDraw['pitch'] * $rbtxS, 4));
+        if ($rbtxCs) {
+            $rbtxSvg .= '<polygon points="' . $rbtxN($rbtxXa) . ',' . $rbtxN($rbtxTop) . ' ' . $rbtxN($rbtxXb) . ',' . $rbtxN($rbtxTop) . ' ' . $rbtxN($rbtxSx + $rbtxSw) . ',' . $rbtxN($rbtxYk) . ' ' . $rbtxN($rbtxSx) . ',' . $rbtxN($rbtxYk) . '" fill="#22272B"/>';
+        } else {
+            $rbtxSvg .= '<path d="M' . $rbtxN($rbtxXa) . ' ' . $rbtxN($rbtxYk) . 'A' . $rbtxN($rbtxW * $rbtxS / 2) . ' ' . $rbtxN($rbtxH * $rbtxS) . ' 0 0 1 ' . $rbtxN($rbtxXb) . ' ' . $rbtxN($rbtxYk) . 'Z" fill="#22272B"/>';
+        }
+        $rbtxSock = (float) $rbtxDraw['socket'] * $rbtxS;
+        $rbtxSvg .= '<rect x="' . $rbtxN($rbtxCx - $rbtxSock / 2) . '" y="' . $rbtxN($rbtxTop + 3) . '" width="' . $rbtxN($rbtxSock) . '" height="' . $rbtxN((float) $rbtxDraw['socket_t'] * $rbtxS - 3) . '" fill="none" stroke="#C9D0D3" stroke-width="2" stroke-dasharray="6 4"/>';
+        $rbtxSub = '';
+        if ($rbtxCs && isset($rbtxDraw['alt_w'])) {
+            $rbtxAw = (float) $rbtxDraw['alt_w'] * $rbtxS;
+            $rbtxAk = $rbtxTop + (float) $rbtxDraw['alt_h'] * $rbtxS;
+            $rbtxSvg .= '<polygon points="' . $rbtxN($rbtxCx - $rbtxAw / 2) . ',' . $rbtxN($rbtxTop) . ' ' . $rbtxN($rbtxCx + $rbtxAw / 2) . ',' . $rbtxN($rbtxTop) . ' ' . $rbtxN($rbtxSx + $rbtxSw) . ',' . $rbtxN($rbtxAk) . ' ' . $rbtxN($rbtxSx) . ',' . $rbtxN($rbtxAk) . '" fill="none" stroke="#F3F4F1" stroke-width="1.5" stroke-dasharray="5 4"/>';
+            $rbtxSvg .= $rbtxHd($rbtxCx - $rbtxAw / 2, $rbtxCx + $rbtxAw / 2, $rbtxTop - 50, (string) $rbtxDraw['alt_label'], true);
+            $rbtxSub = (string) $rbtxDraw['alt_h_label'];
+        }
+        $rbtxSvg .= $rbtxHd($rbtxXa, $rbtxXb, $rbtxTop - 20, (string) ($rbtxDraw['w_label'] ?? 'dk ' . $rbtxFmt($rbtxW)));
+        $rbtxSvg .= $rbtxVd($rbtxXb + 16, $rbtxTop, $rbtxYk, 'k ' . $rbtxFmt($rbtxH), $rbtxSub);
+        $rbtxSvg .= $rbtxVr($rbtxCs ? $rbtxTop : $rbtxYk, $rbtxYb, 'length ' . $rbtxFmt($rbtxLen) . ' mm' . ($rbtxCs ? ', head included' : ''));
+    } elseif ($rbtxT === 'washer') {
+        $rbtxView = 'TOP AND SECTION';
+        $rbtxS = min(190 / $rbtxW, 30);
+        $rbtxCx = 175;
+        $rbtxCy = 166;
+        $rbtxRo = $rbtxW * $rbtxS / 2;
+        $rbtxRi = $rbtxBore * $rbtxS / 2;
+        $rbtxSvg .= '<circle cx="' . $rbtxN($rbtxCx) . '" cy="' . $rbtxN($rbtxCy) . '" r="' . $rbtxN($rbtxRo) . '" fill="#22272B"/>';
+        $rbtxSvg .= '<circle cx="' . $rbtxN($rbtxCx) . '" cy="' . $rbtxN($rbtxCy) . '" r="' . $rbtxN($rbtxRi) . '" fill="#F2F3F3" stroke="#22272B" stroke-width="2"/>';
+        $rbtxSvg .= $rbtxHd($rbtxCx - $rbtxRo, $rbtxCx + $rbtxRo, $rbtxCy - $rbtxRo - 20, 'd2 ' . $rbtxFmt($rbtxW));
+        $rbtxSvg .= $rbtxHd($rbtxCx - $rbtxRi, $rbtxCx + $rbtxRi, $rbtxCy + 6, 'd1 ' . $rbtxFmt($rbtxBore));
+        $rbtxYs = $rbtxCy + $rbtxRo + 54;
+        $rbtxHh = max($rbtxH * $rbtxS, 4);
+        $rbtxSvg .= $rbtxText($rbtxCx - $rbtxRo, $rbtxYs - 14, 'SECTION', 'rbtx-svg-label');
+        $rbtxSvg .= '<rect x="' . $rbtxN($rbtxCx - $rbtxRo) . '" y="' . $rbtxN($rbtxYs) . '" width="' . $rbtxN($rbtxRo - $rbtxRi) . '" height="' . $rbtxN($rbtxHh) . '" fill="#22272B"/>';
+        $rbtxSvg .= '<rect x="' . $rbtxN($rbtxCx + $rbtxRi) . '" y="' . $rbtxN($rbtxYs) . '" width="' . $rbtxN($rbtxRo - $rbtxRi) . '" height="' . $rbtxN($rbtxHh) . '" fill="#22272B"/>';
+        $rbtxSvg .= $rbtxLine($rbtxCx, $rbtxYs - 10, $rbtxCx, $rbtxYs + $rbtxHh + 10, '#4A5257', ' stroke-dasharray="8 3 2 3"');
+        $rbtxSvg .= $rbtxLine($rbtxCx + $rbtxRo + 4, $rbtxYs, $rbtxCx + $rbtxRo + 30, $rbtxYs, '#4A5257') . $rbtxLine($rbtxCx + $rbtxRo + 4, $rbtxYs + $rbtxHh, $rbtxCx + $rbtxRo + 30, $rbtxYs + $rbtxHh, '#4A5257');
+        $rbtxSvg .= $rbtxText($rbtxCx + $rbtxRo + 36, $rbtxYs + $rbtxHh / 2 + 5, 'h ' . $rbtxFmt($rbtxH));
+    } elseif ($rbtxT === 'nut') {
+        $rbtxView = 'TOP AND SIDE';
+        $rbtxSf = $rbtxD;
+        $rbtxS = min(170 / ($rbtxSf * 2 / sqrt(3)), 28);
+        $rbtxR = $rbtxSf / sqrt(3) * $rbtxS;
+        $rbtxCx = 175;
+        $rbtxCy = 58 + $rbtxSf * $rbtxS / 2;
+        $rbtxPts = array();
+        for ($rbtxI = 0; $rbtxI < 6; $rbtxI++) {
+            $rbtxPts[] = $rbtxN($rbtxCx + $rbtxR * cos(deg2rad(60 * $rbtxI))) . ',' . $rbtxN($rbtxCy + $rbtxR * sin(deg2rad(60 * $rbtxI)));
+        }
+        $rbtxSvg .= '<polygon points="' . implode(' ', $rbtxPts) . '" fill="#22272B"/>';
+        $rbtxSvg .= '<circle cx="' . $rbtxN($rbtxCx) . '" cy="' . $rbtxN($rbtxCy) . '" r="' . $rbtxN((float) $rbtxDraw['dia'] * $rbtxS / 2) . '" fill="#F2F3F3" stroke="#22272B" stroke-width="2"/>';
+        $rbtxSvg .= $rbtxVd($rbtxCx + $rbtxR + 16, $rbtxCy - $rbtxSf * $rbtxS / 2, $rbtxCy + $rbtxSf * $rbtxS / 2, 's ' . $rbtxFmt($rbtxSf), 'across flats');
+        $rbtxYs = $rbtxCy + $rbtxSf * $rbtxS / 2 + 46;
+        $rbtxMh = $rbtxH * $rbtxS;
+        $rbtxSvg .= $rbtxText($rbtxCx - $rbtxR, $rbtxYs - 12, 'SIDE', 'rbtx-svg-label');
+        $rbtxSvg .= '<rect x="' . $rbtxN($rbtxCx - $rbtxR) . '" y="' . $rbtxN($rbtxYs) . '" width="' . $rbtxN(2 * $rbtxR) . '" height="' . $rbtxN($rbtxMh) . '" fill="#22272B"/>';
+        $rbtxSvg .= $rbtxLine($rbtxCx - $rbtxR / 2, $rbtxYs, $rbtxCx - $rbtxR / 2, $rbtxYs + $rbtxMh, '#C9D0D3', ' stroke-width="1.5"') . $rbtxLine($rbtxCx + $rbtxR / 2, $rbtxYs, $rbtxCx + $rbtxR / 2, $rbtxYs + $rbtxMh, '#C9D0D3', ' stroke-width="1.5"');
+        $rbtxSvg .= $rbtxVd($rbtxCx + $rbtxR + 16, $rbtxYs, $rbtxYs + $rbtxMh, 'm ' . $rbtxFmt($rbtxH));
+    } else {
+        $rbtxView = 'SIDE';
+        $rbtxLen = (float) $rbtxDraw['len'];
+        $rbtxS = min(270 / $rbtxLen, 30);
+        $rbtxCx = 170;
+        $rbtxTop = 76;
+        $rbtxDw = $rbtxW * $rbtxS;
+        $rbtxC = (float) $rbtxDraw['chamfer'] * $rbtxS;
+        $rbtxXa = $rbtxCx - $rbtxDw / 2;
+        $rbtxXb = $rbtxCx + $rbtxDw / 2;
+        $rbtxYb = $rbtxTop + $rbtxLen * $rbtxS;
+        $rbtxPts = array(array($rbtxXa + $rbtxC, $rbtxTop), array($rbtxXb - $rbtxC, $rbtxTop), array($rbtxXb, $rbtxTop + $rbtxC), array($rbtxXb, $rbtxYb - $rbtxC), array($rbtxXb - $rbtxC, $rbtxYb), array($rbtxXa + $rbtxC, $rbtxYb), array($rbtxXa, $rbtxYb - $rbtxC), array($rbtxXa, $rbtxTop + $rbtxC));
+        $rbtxSvg .= '<polygon points="' . implode(' ', array_map(static fn (array $p): string => $rbtxN($p[0]) . ',' . $rbtxN($p[1]), $rbtxPts)) . '" fill="#22272B"/>';
+        $rbtxSvg .= $rbtxHd($rbtxXa, $rbtxXb, $rbtxTop - 20, 'd ' . (string) ($rbtxDraw['w_label'] ?? $rbtxFmt($rbtxW)));
+        $rbtxSvg .= $rbtxLine($rbtxXa + 3, $rbtxTop + 3, $rbtxXa - 34, $rbtxTop + 30, '#22272B', ' stroke-width="0.8"') . $rbtxText($rbtxXa - 38, $rbtxTop + 46, 'c ' . $rbtxFmt((float) $rbtxDraw['chamfer']), 'rbtx-svg-dim', ' text-anchor="end"');
+        $rbtxSvg .= $rbtxVr($rbtxTop, $rbtxYb, 'length ' . $rbtxFmt($rbtxLen) . ' mm');
+    }
+    $rbtxKind = array('button' => 'button head screw, front view', 'countersunk' => 'countersunk screw, front view', 'washer' => 'washer, top view and section', 'nut' => 'hex nut, top and side view', 'pin' => 'dowel pin, side view')[$rbtxT];
+    $rbtxSizes = array(
+        'button' => 'head ' . $rbtxFmt($rbtxW) . ' mm across, ' . $rbtxFmt($rbtxH) . ' mm high, length ' . $rbtxFmt((float) ($rbtxDraw['len'] ?? 0)) . ' mm',
+        'countersunk' => 'head ' . $rbtxFmt($rbtxW) . ' mm across, ' . $rbtxFmt($rbtxH) . ' mm high, length ' . $rbtxFmt((float) ($rbtxDraw['len'] ?? 0)) . ' mm with the head',
+        'washer' => 'outside ' . $rbtxFmt($rbtxW) . ' mm, hole ' . $rbtxFmt($rbtxBore) . ' mm, ' . $rbtxFmt($rbtxH) . ' mm thick',
+        'nut' => $rbtxFmt($rbtxD) . ' mm across flats, ' . $rbtxFmt($rbtxH) . ' mm high',
+        'pin' => $rbtxFmt($rbtxW) . ' mm across, ' . $rbtxFmt((float) ($rbtxDraw['len'] ?? 0)) . ' mm long',
+    )[$rbtxT];
+    ?>
+    <svg viewBox="0 0 420 420" role="img" aria-labelledby="rbtx-draw-t">
+      <title id="rbtx-draw-t"><?php echo View::e($rbtxPart['mpn'] . ' ' . $rbtxDraw['label'] . ' ' . $rbtxKind . ', to scale: ' . $rbtxSizes); ?></title>
+      <defs>
+        <pattern id="rbtx-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#DCE1E3" stroke-width="1"/></pattern>
+        <marker id="rbtx-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#22272B"/></marker>
+      </defs>
+      <rect width="420" height="420" fill="url(#rbtx-grid)"/>
+      <text x="16" y="24" class="rbtx-svg-label"><?php echo View::e($rbtxView); ?></text>
+      <?php echo $rbtxSvg; // phpcs:ignore -- numbers from sprintf, words through View::e ?>
+      <?php if (isset($rbtxDraw['alt_key'])) : ?>
+      <text x="16" y="404" class="rbtx-svg-label" style="letter-spacing:0"><?php echo View::e((string) $rbtxDraw['alt_key']); ?></text>
+      <?php endif; ?>
+    </svg>
     <?php else : ?>
     <svg viewBox="0 0 420 420" role="img" aria-labelledby="rbtx-draw-t">
       <title id="rbtx-draw-t"><?php echo View::e($rbtxScrew ? $rbtxDraw['label'] . ' screw, front view to scale: head ' . $rbtxFmt($rbtxW) . ' mm, length ' . $rbtxFmt((float) $rbtxDraw['len']) . ' mm' : ($rbtxBearing ? $rbtxPart['mpn'] . ' bearing, front view to scale: outside diameter ' . $rbtxFmt($rbtxW) . ' mm, bore ' . $rbtxFmt($rbtxBore) . ' mm' : $rbtxPart['mpn'] . ($rbtxServo ? ' case, front view to scale: ' : ' package, top view to scale: ') . $rbtxFmt($rbtxW) . ' by ' . $rbtxFmt($rbtxD) . ' mm')); ?></title>
@@ -160,10 +295,10 @@ $rbtxFmt = static fn (float $value): string => rtrim(rtrim(number_format($value,
     <?php endif; ?>
     <table class="rbtx-titleblock" aria-label="Drawing title block"><tbody>
       <tr><th scope="row">Part</th><td><?php echo View::e($rbtxPart['mpn']); ?></td></tr>
-      <tr><th scope="row"><?php echo $rbtxMaterial ? 'Material' : ($rbtxScrew ? 'Screw' : ($rbtxBearing ? 'Bearing' : ($rbtxServo ? 'Case' : 'Package'))); ?></th><td><?php echo View::e($rbtxDraw['label']); ?><?php echo $rbtxDraw['h'] !== null ? ', ' . View::e($rbtxFmt((float) $rbtxDraw['h'])) . ($rbtxScrew ? ' mm head height' : ($rbtxBearing ? ' mm wide' : ($rbtxServo ? ' mm deep' : ' mm high'))) : ''; ?></td></tr>
+      <tr><th scope="row"><?php echo $rbtxMaterial ? 'Material' : ($rbtxFast ? array('button' => 'Screw', 'countersunk' => 'Screw', 'washer' => 'Washer', 'nut' => 'Nut', 'pin' => 'Pin')[$rbtxDraw['type']] : ($rbtxScrew ? 'Screw' : ($rbtxBearing ? 'Bearing' : ($rbtxServo ? 'Case' : 'Package')))); ?></th><td><?php echo View::e($rbtxDraw['label']); ?><?php echo $rbtxDraw['h'] !== null ? ', ' . View::e($rbtxFmt((float) $rbtxDraw['h'])) . ($rbtxFast ? array('button' => ' mm head height', 'countersunk' => ' mm head height', 'washer' => ' mm thick', 'nut' => ' mm high', 'pin' => ' mm')[$rbtxDraw['type']] : ($rbtxScrew ? ' mm head height' : ($rbtxBearing ? ' mm wide' : ($rbtxServo ? ' mm deep' : ' mm high')))) : ''; ?></td></tr>
       <tr><th scope="row">Source</th><td><?php echo $rbtxStd ? 'Standard table' : 'Maker&#8217;s page'; ?> · <?php echo View::e($rbtxChecked); ?></td></tr>
     </tbody></table>
-    <figcaption class="rbtx-fine"><?php echo $rbtxMaterial ? 'Our drawing: the maker\'s hardness on the Shore 00 scale, and the skin wall of our design. Not to scale across the two views.' : ($rbtxScrew ? 'Our drawing of one size from the standard table, to scale. Thread and socket are indicative.' : ($rbtxBearing ? 'Our drawing of the bearing size stated by the maker, to scale. Seal and balls are indicative.' : ($rbtxServo ? 'Our drawing of the case size stated by the maker, to scale. The horn is indicative.' : 'Our drawing of the body size stated by the maker, to scale. Leads and pads are indicative.'))); ?></figcaption>
+    <figcaption class="rbtx-fine"><?php echo $rbtxMaterial ? 'Our drawing: the maker\'s hardness on the Shore 00 scale, and the skin wall of our design. Not to scale across the two views.' : ($rbtxFast ? View::e('Our drawing of one size from the standard table, to scale. ' . (string) ($rbtxDraw['note'] ?? '')) : ($rbtxScrew ? 'Our drawing of one size from the standard table, to scale. Thread and socket are indicative.' : ($rbtxBearing ? 'Our drawing of the bearing size stated by the maker, to scale. Seal and balls are indicative.' : ($rbtxServo ? 'Our drawing of the case size stated by the maker, to scale. The horn is indicative.' : 'Our drawing of the body size stated by the maker, to scale. Leads and pads are indicative.')))); ?></figcaption>
   </figure>
 </section>
 
@@ -177,14 +312,41 @@ $rbtxFmt = static fn (float $value): string => rtrim(rtrim(number_format($value,
         <tr>
           <td data-label="Fact"><?php echo View::e($rbtxFact[0]); ?></td>
           <td class="rbtx-mono<?php echo $rbtxFact[2] === 'verify' ? ' is-verify' : ''; ?>" data-label="Value"><?php echo View::e($rbtxFact[1]); ?></td>
-          <td class="rbtx-small" data-label="Source"><?php echo View::e($rbtxPart['source_name']); ?></td>
+          <td class="rbtx-small" data-label="Source"><?php echo View::e($rbtxFact[2] === 'design' ? 'Our design' : (string) $rbtxPart['source_name']); ?></td>
           <td class="rbtx-mono" data-label="Checked"><?php echo $rbtxFact[2] === 'maker' ? View::e($rbtxChecked) : ''; ?></td>
-          <td data-label="Truth"><?php echo $rbtxFact[2] === 'maker' ? View::chip('maker') : View::chip('verify', 'To read'); // phpcs:ignore ?></td>
+          <td data-label="Truth"><?php echo $rbtxFact[2] === 'maker' ? View::chip('maker', $rbtxStd ? 'Standard table' : '') : ($rbtxFact[2] === 'design' ? View::chip('design', 'Our design') : View::chip('verify', 'To read')); // phpcs:ignore ?></td>
         </tr>
       <?php endforeach; ?>
     </tbody>
   </table>
 </section>
+
+<?php if (! empty($rbtxPart['compare'])) : ?>
+<?php $rbtxCmp = (array) $rbtxPart['compare']; $rbtxCols = array_map('strval', (array) $rbtxCmp['cols']); ?>
+<section class="rbtx-wrap rbtx-block" id="compare" aria-labelledby="rbtx-compare">
+  <h2 id="rbtx-compare"><?php echo View::e((string) $rbtxCmp['title']); ?></h2>
+  <p class="rbtx-sub"><?php echo View::e((string) $rbtxCmp['sub']); ?></p>
+  <table class="rbtx-table is-specs">
+    <thead><tr><?php foreach ($rbtxCols as $rbtxCol) : ?><th scope="col"><?php echo View::e($rbtxCol); ?></th><?php endforeach; ?></tr></thead>
+    <tbody>
+      <?php foreach ((array) $rbtxCmp['rows'] as $rbtxRow) : ?>
+        <tr>
+          <?php foreach (array_values((array) $rbtxRow) as $rbtxI => $rbtxCell) : ?>
+            <td<?php echo ($rbtxI === 1 || $rbtxI === 2) ? ' class="rbtx-mono"' : ''; ?> data-label="<?php echo esc_attr($rbtxCols[$rbtxI] ?? ''); ?>"><?php echo View::e((string) $rbtxCell); ?></td>
+          <?php endforeach; ?>
+        </tr>
+      <?php endforeach; ?>
+    </tbody>
+  </table>
+  <p class="rbtx-small" style="margin-top:12px"><?php
+    $rbtxSrc = array();
+    foreach ((array) $rbtxCmp['sources'] as $rbtxS2) {
+        $rbtxSrc[] = View::e((string) $rbtxS2[0]) . ': <a href="' . esc_url((string) $rbtxS2[1]) . '" rel="noopener" target="_blank">' . View::e((string) $rbtxS2[2]) . '<span class="rbtx-sr"> (opens in a new tab)</span></a>, read ' . View::e(View::date((string) $rbtxS2[3]));
+    }
+    echo implode(' · ', $rbtxSrc); // phpcs:ignore -- built from View::e and esc_url
+  ?></p>
+</section>
+<?php endif; ?>
 
 <section class="rbtx-wrap rbtx-block rbtx-two" id="used">
   <div>
@@ -214,6 +376,29 @@ $rbtxFmt = static fn (float $value): string => rtrim(rtrim(number_format($value,
     <figcaption>In the 3D model: Elin's head, see-through. The picture links to this part's line on the head page.</figcaption>
   </figure>
 </section>
+
+<?php
+// The other standard parts in the head, one page each (design board artboard FastenerPage: "the rest of the family").
+$rbtxFamily = array();
+if ($rbtxStd) {
+    foreach ((array) (Catalog::data()['parts'] ?? array()) as $rbtxOther) {
+        if (! empty($rbtxOther['standard']) && (string) ($rbtxOther['slug'] ?? '') !== (string) ($rbtxPart['slug'] ?? '')) {
+            $rbtxFamily[] = $rbtxOther;
+        }
+    }
+}
+?>
+<?php if ($rbtxFamily !== array()) : ?>
+<section class="rbtx-wrap rbtx-block" aria-labelledby="rbtx-family">
+  <h2 id="rbtx-family">Other standard parts in Elin's head</h2>
+  <p class="rbtx-sub">Screws, nuts, washers and pins from ISO tables: one page each, with the sizes the head uses.</p>
+  <ul class="rbtx-codes">
+    <?php foreach ($rbtxFamily as $rbtxOther) : ?>
+      <li><a class="rbtx-mono" href="<?php echo esc_url(home_url((string) $rbtxOther['url'])); ?>"><?php echo View::e((string) $rbtxOther['mpn']); ?></a> <?php echo View::e((string) $rbtxOther['kind']); ?></li>
+    <?php endforeach; ?>
+  </ul>
+</section>
+<?php endif; ?>
 
 <?php if ((array) $rbtxPart['codes'] !== array()) : ?>
 <section class="rbtx-wrap rbtx-block" aria-labelledby="rbtx-codes">
