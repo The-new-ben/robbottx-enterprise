@@ -688,10 +688,10 @@
    "model_note": "",
    "maker": "Fourier",
    "country": "CN",
-   "maker_url": "https://support.fftai.com/en/docs/GR-X-Humanoid-Robot/GR3/GR-3_Introduction/",
+   "maker_url": "https://www.fftai.com/en/grx/gr3",
    "height_cm": ["165", ""],
    "weight_kg": ["71", ""],
-   "dof": ["up to 55", ""],
+   "dof": ["43", ""],
    "conflict": [],
    "truth": "none",
    "price_conflict": false,
@@ -702,10 +702,10 @@
    "maker_prices": [],
    "status": ["Announced", "· orderable by quote; unclear"],
    "sources": [
-    {"label": "support.fftai.com", "url": "https://support.fftai.com/en/docs/GR-X-Humanoid-Robot/GR3/GR-3_Introduction/"}
+    {"label": "fftai.com, GR-3 Series page", "url": "https://www.fftai.com/en/grx/gr3"}
    ],
-   "source_note": "",
-   "tags": [["M", "via search summary; not re-confirmed"]],
+   "source_note": "fftai.com GR-3 Series page read 21 Dec 2026: height about 165 cm, weight about 71 kg, total DOF 43 (head 2, waist 3, arm 7, leg 6, hand 6), single-arm payload about 3 kg, about 3 h runtime with hot-swappable batteries, 31 pressure sensors (16 head, 15 torso); no price shown. An earlier search summary of the support page said \"up to 55\" DoF; the product page shows 43.",
+   "tags": [["M", "maker page read 21 Dec 2026"]],
    "read": "2026-12-21"
   }
  ],
