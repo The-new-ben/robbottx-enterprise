@@ -275,7 +275,7 @@ final class Catalog
             case 'parts':
                 return array(
                     'title' => 'Humanoid robot parts list: specs and where each part is used',
-                    'description' => 'Humanoid robot parts list from Elin\'s head: 33 part numbers with what each part does, the maker, how many are used and where, and spec pages for key chips.',
+                    'description' => 'Humanoid robot parts list from Elin\'s head: ' . count((array) (self::data()['hub'] ?? array())) . ' part numbers with what each part does, the maker, how many are used and where, and spec pages for key chips.',
                     'path' => '/parts/',
                     'image' => $og,
                 );
@@ -495,7 +495,7 @@ final class Catalog
             '- [Robots](' . home_url('/robots/') . '): Elin, Tavor and Kaia. Elin is the modelled robot; Tavor and Kaia are character studies.',
             '- [Elin RB-01](' . home_url('/robots/elin/') . '): parts list, exploded 3D diagram, mass by group.',
             '- [Elin\'s head](' . home_url('/robots/elin/head/') . '): 521 objects in 12 groups and 95 tree lines, with a source on each line.',
-            '- [Parts list](' . home_url('/parts/') . '): 33 part numbers used in the head, with where each is used.',
+            '- [Parts list](' . home_url('/parts/') . '): ' . count((array) (self::data()['hub'] ?? array())) . ' part numbers used in the head, with where each is used.',
         );
         foreach ((array) (self::data()['parts'] ?? array()) as $part) {
             if (is_array($part)) {

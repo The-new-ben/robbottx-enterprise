@@ -87,5 +87,5 @@ $rbtxSum = (array) ($rbtxData['summary'] ?? array());
       </li>
     <?php endforeach; ?>
   </ul>
-  <p><a class="rbtx-btn" href="<?php echo esc_url(home_url('/parts/')); ?>">All 33 part numbers in Elin's head</a></p>
+  <p><a class="rbtx-btn" href="<?php echo esc_url(home_url('/parts/')); ?>">All <?php echo count((array) (Catalog::data()['hub'] ?? array())); ?> part numbers in Elin's head</a></p>
 </section>
