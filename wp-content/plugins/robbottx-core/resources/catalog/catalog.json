@@ -657,13 +657,13 @@
   {
    "id": "S01.F4",
    "group": "F",
-   "name": "Shoulder screw ISO 7379, d4",
-   "pn": "ISO 7379 d4",
+   "name": "Shoulder screw, 4 mm shoulder",
+   "pn": "Maker not chosen",
    "qty": 2,
    "mass_g": 3.66,
    "truth": "verify",
    "dims": "head D8 x 4.5, shank M4 x 10",
-   "source": "ISO 7379 d4: head and length to verify on the standard table",
+   "source": "Not ISO 7379: the ISO 7379 table (fasteners.eu, read 21 Dec 2026) starts at a 6 mm shoulder with an M5 thread, so a 4 mm shoulder screw is a maker's own part, still to choose. Head D8 x 4.5 and M4 x 10 in the model are placeholders.",
    "page": ""
   },
   {
@@ -3009,18 +3009,6 @@
    "qty": 2,
    "truth": "maker",
    "page": "684-2z",
-   "group": "F",
-   "anchor": "jaw"
-  },
-  {
-   "pn": "ISO 7379 d4",
-   "what": "Shoulder screw",
-   "lines": [
-    "S01.F4"
-   ],
-   "qty": 2,
-   "truth": "verify",
-   "page": "",
    "group": "F",
    "anchor": "jaw"
   },
