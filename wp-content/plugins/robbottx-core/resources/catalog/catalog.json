@@ -646,13 +646,13 @@
    "id": "S01.F3",
    "group": "F",
    "name": "Bearing 684-2Z",
-   "pn": "684-2Z (SKF or equal)",
+   "pn": "SKF 638/4-2Z (684-2Z)",
    "qty": 2,
    "mass_g": 2.21,
    "truth": "maker",
    "dims": "4 x 9 x 4",
-   "source": "684-2Z = 4 x 9 x 4 mm",
-   "page": ""
+   "source": "skf.com 638/4-2Z product page (SKF's name for the 684-2Z size): 4 x 9 x 4 mm, shields both sides. Read 21 Dec 2026.",
+   "page": "684-2z"
   },
   {
    "id": "S01.F4",
@@ -2496,6 +2496,115 @@
    "url": "/parts/61800-2rs1/"
   },
   {
+   "slug": "684-2z",
+   "mpn": "638/4-2Z",
+   "maker": "SKF",
+   "maker_short": "SKF",
+   "kind": "Deep groove ball bearing",
+   "family": "Miniature single row deep groove ball bearing, shielded both sides",
+   "title": "684ZZ / 684-2Z bearing: 4 x 9 x 4 mm dimensions, SKF 638/4-2Z, where it is used",
+   "description": "684ZZ (684-2Z) bearing dimensions from SKF, which sells this size as 638/4-2Z: 4 mm bore, 9 mm outside, 4 mm wide, 0.423 kN dynamic load rating, 70,000 r/min, shields on both sides. Where two of them carry the jaw hinge of Elin's robot head.",
+   "lede": "Miniature shielded ball bearing, 4 x 9 x 4 mm. 684ZZ and 684-2Z name the same size; SKF sells it as 638/4-2Z. In Elin's jaw two of them carry the hinge pin.",
+   "kpis": [
+    [
+     "ø4 mm",
+     "bore; 9 mm outside, 4 mm wide"
+    ],
+    [
+     "0.423 kN",
+     "basic dynamic load rating"
+    ],
+    [
+     "70,000",
+     "r/min limiting speed"
+    ]
+   ],
+   "source_name": "skf.com, 638/4-2Z product page",
+   "source_url": "https://www.skf.com/group/products/rolling-bearings/ball-bearings/deep-groove-ball-bearings/productid-638%2F4-2Z",
+   "checked": "2026-12-21",
+   "facts": [
+    [
+     "Bore diameter",
+     "4 mm",
+     "maker"
+    ],
+    [
+     "Outside diameter",
+     "9 mm",
+     "maker"
+    ],
+    [
+     "Width",
+     "4 mm",
+     "maker"
+    ],
+    [
+     "Basic dynamic load rating",
+     "0.423 kN",
+     "maker"
+    ],
+    [
+     "Basic static load rating",
+     "0.116 kN",
+     "maker"
+    ],
+    [
+     "Reference speed",
+     "140,000 r/min",
+     "maker"
+    ],
+    [
+     "Limiting speed",
+     "70,000 r/min",
+     "maker"
+    ],
+    [
+     "Sealing",
+     "Shield on both sides, non-contact, filled with grease",
+     "maker"
+    ],
+    [
+     "Weight",
+     "Not shown on the SKF page read 21 Dec 2026",
+     "verify"
+    ]
+   ],
+   "drawing": {
+    "w": 9.0,
+    "d": 9.0,
+    "h": 4.0,
+    "bore": 4.0,
+    "pins": 0,
+    "label": "Deep groove ball bearing",
+    "type": "bearing"
+   },
+   "codes": [
+    [
+     "684-2Z",
+     "common name for this size, shields on both sides: the code in Elin's design"
+    ],
+    [
+     "684ZZ",
+     "the same size and shielding under its other common name"
+    ],
+    [
+     "638/4-2Z",
+     "SKF's own designation for this size"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.F3",
+     "Jaw hinge bearings",
+     2,
+     "/robots/elin/head/#jaw"
+    ]
+   ],
+   "job": "The jaw swings on a d4 shoulder screw. A 684-2Z sits on each side of the hinge, so the XM430 jaw motor turns the jaw and the two bearings carry it.",
+   "url": "/parts/684-2z/"
+  },
+  {
    "slug": "sn74lvc2g241",
    "mpn": "SN74LVC2G241",
    "maker": "Texas Instruments",
@@ -2891,14 +3000,14 @@
    "anchor": "jaw"
   },
   {
-   "pn": "684-2Z",
+   "pn": "SKF 638/4-2Z",
    "what": "Bearing",
    "lines": [
     "S01.F3"
    ],
    "qty": 2,
    "truth": "maker",
-   "page": "",
+   "page": "684-2z",
    "group": "F",
    "anchor": "jaw"
   },
