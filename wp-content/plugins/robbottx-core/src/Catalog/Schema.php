@@ -39,7 +39,7 @@ final class Schema
         );
 
         $page = array(
-            '@type' => in_array($route['type'], array('robots', 'parts'), true) ? 'CollectionPage' : 'WebPage',
+            '@type' => in_array($route['type'], array('robots', 'parts', 'prices'), true) ? 'CollectionPage' : 'WebPage',
             '@id' => $canonical . '#webpage',
             'url' => $canonical,
             'name' => $meta['title'],
@@ -47,7 +47,7 @@ final class Schema
             'inLanguage' => 'en',
             'isPartOf' => array('@id' => $home . '#website'),
             'primaryImageOfPage' => array('@type' => 'ImageObject', 'url' => $image, 'width' => 1200, 'height' => 630),
-            'dateModified' => '2026-12-09',
+            'dateModified' => Catalog::lastModified($meta['path']),
         );
 
         $data = Catalog::data();
@@ -89,6 +89,10 @@ final class Schema
                 $crumbs[] = array((string) ($part['mpn'] ?? ''), $canonical);
                 $page['about'] = self::part($part, $canonical);
                 break;
+            case 'prices':
+                $crumbs[] = array('Humanoid robot prices 2026', $canonical);
+                $page['mainEntity'] = self::priceList(Catalog::market(), $canonical);
+                break;
         }
 
         $graph[] = $page;
@@ -102,7 +106,75 @@ final class Schema
             $graph[count($graph) - 2]['breadcrumb'] = array('@id' => $canonical . '#breadcrumb');
         }
 
+        if ($route['type'] === 'prices') {
+            $graph[] = self::faq(Catalog::market(), $canonical);
+        }
+
         return array('@context' => 'https://schema.org', '@graph' => $graph);
+    }
+
+    /**
+     * The robots on the price guide, named with their maker and the maker's own page.
+     * No offer or price is marked up: robbottx.com sells nothing.
+     *
+     * @param array<string, mixed> $market
+     * @return array<string, mixed>
+     */
+    private static function priceList(array $market, string $canonical): array
+    {
+        $items = array();
+        $position = 1;
+        foreach ((array) ($market['robots'] ?? array()) as $robot) {
+            if (! is_array($robot)) {
+                continue;
+            }
+            $thing = array(
+                '@type' => 'Thing',
+                '@id' => $canonical . '#' . $robot['id'],
+                'additionalType' => 'https://schema.org/Product',
+                'name' => (string) $robot['name'],
+                'brand' => array('@type' => 'Brand', 'name' => (string) $robot['maker']),
+            );
+            if ((string) ($robot['maker_url'] ?? '') !== '') {
+                $thing['url'] = (string) $robot['maker_url'];
+            }
+            $items[] = array('@type' => 'ListItem', 'position' => $position++, 'item' => $thing);
+        }
+
+        return array(
+            '@type' => 'ItemList',
+            'name' => 'Humanoid robots by purpose',
+            'numberOfItems' => count($items),
+            'itemListElement' => $items,
+        );
+    }
+
+    /**
+     * @param array<string, mixed> $market
+     * @return array<string, mixed>
+     */
+    private static function faq(array $market, string $canonical): array
+    {
+        $questions = array();
+        foreach ((array) ($market['faq'] ?? array()) as $entry) {
+            if (! is_array($entry)) {
+                continue;
+            }
+            $questions[] = array(
+                '@type' => 'Question',
+                'name' => (string) $entry['q'],
+                'acceptedAnswer' => array('@type' => 'Answer', 'text' => (string) $entry['a']),
+            );
+        }
+
+        return array(
+            '@type' => 'FAQPage',
+            '@id' => $canonical . '#faq',
+            'url' => $canonical,
+            'inLanguage' => 'en',
+            'isPartOf' => array('@id' => home_url('/') . '#website'),
+            'mainEntity' => $questions,
+        );
     }
 
     /**

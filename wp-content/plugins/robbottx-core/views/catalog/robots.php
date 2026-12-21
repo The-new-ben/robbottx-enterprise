@@ -54,4 +54,5 @@ $rbtxSum = (array) ($rbtxData['summary'] ?? array());
 <section class="rbtx-wrap rbtx-block rbtx-note">
   <h2>What these robots are</h2>
   <p>The robots on RobbottX are our own designs and characters. They are not the robots of another company and they do not portray real people. Real parts inside them, such as motors, chips and bearings, belong to their makers, and each one links to a page with the maker's numbers and the day we read them.</p>
+  <p>Robots made by other companies appear only in our price guide, <a href="<?php echo esc_url(home_url('/humanoid-prices/')); ?>">humanoid robot prices 2026</a>, with the maker's own price where one is published.</p>
 </section>

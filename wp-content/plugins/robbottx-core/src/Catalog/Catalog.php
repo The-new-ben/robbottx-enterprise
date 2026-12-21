@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace RobbottX\Core\Catalog;
 
 /**
- * Public catalog pages: the gate, the robots, Elin's head and the part pages.
+ * Public catalog pages: the gate, the robots, Elin's head, the part pages and the price guide.
  *
  * Pages are rendered from a versioned JSON record shipped with the plugin, so the
  * same bytes produce the same pages on every install. Nothing is stored in posts.
@@ -13,10 +13,14 @@ namespace RobbottX\Core\Catalog;
 final class Catalog
 {
     private const DATA_FILE = 'resources/catalog/catalog.json';
+    private const MARKET_FILE = 'resources/market/humanoid-prices.json';
     private const QUERY_VAR = 'rbtx_route';
 
     /** @var array<string, mixed>|null */
     private static ?array $data = null;
+
+    /** @var array<string, mixed>|null */
+    private static ?array $market = null;
 
     /** @var array{type: string, slug: string}|null */
     private static ?array $route = null;
@@ -53,6 +57,24 @@ final class Catalog
         self::$data = is_array($decoded) ? $decoded : array();
 
         return self::$data;
+    }
+
+    /**
+     * The price guide record: robots by purpose, each price with its source and read date.
+     *
+     * @return array<string, mixed>
+     */
+    public static function market(): array
+    {
+        if (self::$market !== null) {
+            return self::$market;
+        }
+
+        $raw = file_get_contents(ROBBOTTX_CORE_DIR . self::MARKET_FILE);
+        $decoded = is_string($raw) ? json_decode($raw, true) : null;
+        self::$market = is_array($decoded) ? $decoded : array();
+
+        return self::$market;
     }
 
     /**
@@ -117,6 +139,7 @@ final class Catalog
             'robots/elin/'       => array('type' => 'robot', 'slug' => 'elin'),
             'robots/elin/head/'  => array('type' => 'system', 'slug' => 'head'),
             'parts/'             => array('type' => 'parts', 'slug' => ''),
+            'humanoid-prices/'   => array('type' => 'prices', 'slug' => ''),
         );
 
         if (isset($map[$path])) {
@@ -262,6 +285,14 @@ final class Catalog
                     'title' => (string) ($part['title'] ?? ''),
                     'description' => (string) ($part['description'] ?? ''),
                     'path' => (string) ($part['url'] ?? '/parts/'),
+                    'image' => $og,
+                );
+            case 'prices':
+                $market = self::market();
+                return array(
+                    'title' => (string) ($market['title'] ?? ''),
+                    'description' => (string) ($market['description'] ?? ''),
+                    'path' => (string) ($market['path'] ?? '/humanoid-prices/'),
                     'image' => $og,
                 );
         }
@@ -433,8 +464,22 @@ final class Catalog
                 $paths[] = (string) $part['url'];
             }
         }
+        $paths[] = (string) (self::market()['path'] ?? '/humanoid-prices/');
 
         return $paths;
+    }
+
+    /**
+     * Date a public page's content was last changed, for the sitemap.
+     */
+    public static function lastModified(string $path): string
+    {
+        $market = self::market();
+        if ($path === ($market['path'] ?? '') && isset($market['read'])) {
+            return (string) $market['read'];
+        }
+
+        return '2026-12-09';
     }
 
     private static function sendLlms(): void
@@ -457,8 +502,10 @@ final class Catalog
                 $lines[] = '- [' . $part['mpn'] . '](' . home_url((string) $part['url']) . '): ' . $part['lede'];
             }
         }
+        $market = self::market();
+        $lines[] = '- [Humanoid robot prices 2026](' . home_url((string) ($market['path'] ?? '/humanoid-prices/')) . '): ' . count((array) ($market['robots'] ?? array())) . ' humanoid robots by other makers, grouped by purpose. Only a price read on the maker\'s own page is shown as a price, with its source and date; press and reseller figures are labelled as not verified. RobbottX does not sell robots.';
         $lines[] = '';
-        $lines[] = 'Robots on this site are original designs and characters, not products of another company. Real parts belong to their makers; numbers are copied from the makers\' own pages with the date they were read.';
+        $lines[] = 'Elin, Tavor and Kaia are original designs and characters, not products of another company. Real parts and the robots in the price guide belong to their makers; numbers are copied from the makers\' own pages with the date they were read.';
 
         status_header(200);
         header('Content-Type: text/plain; charset=utf-8');

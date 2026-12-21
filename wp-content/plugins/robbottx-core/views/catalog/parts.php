@@ -76,4 +76,5 @@ $rbtxPages = (array) ($rbtxData['parts'] ?? array());
     <p class="rbtx-callout">No part in Elin's head matches “<?php echo View::e($rbtxQuery); ?>”. Try the maker's part number without spaces, such as XM430 or 61804.</p>
   <?php endif; ?>
   <p class="rbtx-fine">Rows without a link are listed on the head page with their size and source. Parts made to our own design and parts whose maker is not chosen are on the head page only.</p>
+  <p class="rbtx-fine">Looking for whole robots rather than parts? <a href="<?php echo esc_url(home_url('/humanoid-prices/')); ?>">Humanoid robot prices 2026</a> lists <?php echo count((array) (Catalog::market()['robots'] ?? array())); ?> robots by purpose, with maker prices only.</p>
 </section>

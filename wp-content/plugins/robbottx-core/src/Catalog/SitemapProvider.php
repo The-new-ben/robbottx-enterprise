@@ -32,7 +32,7 @@ final class SitemapProvider extends \WP_Sitemaps_Provider
         foreach (Catalog::publicPaths() as $path) {
             $list[] = array(
                 'loc' => home_url($path),
-                'lastmod' => '2026-12-09T00:00:00+00:00',
+                'lastmod' => Catalog::lastModified($path) . 'T00:00:00+00:00',
             );
         }
 

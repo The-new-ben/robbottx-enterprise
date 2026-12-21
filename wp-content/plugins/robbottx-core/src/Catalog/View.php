@@ -17,6 +17,26 @@ final class View
         'none' => array('Not a separate object', 'is-none'),
     );
 
+    /** Price states on the price guide: only a maker price is shown as a price. */
+    private const PRICE = array(
+        'maker' => array('Maker price', 'is-price'),
+        'press' => array('Press figure, not verified', 'is-press'),
+        'none' => array('Not published', 'is-unpub'),
+        'conflict' => array('CONFLICT', 'is-conflict'),
+    );
+
+    public static function priceChip(string $state, string $label = ''): string
+    {
+        [$text, $class] = self::PRICE[$state] ?? self::PRICE['none'];
+
+        return '<span class="rbtx-chip ' . $class . '">' . self::e($label !== '' ? $label : $text) . '</span>';
+    }
+
+    public static function usd(int $amount): string
+    {
+        return 'USD ' . number_format($amount);
+    }
+
     public static function e(mixed $value): string
     {
         return esc_html((string) $value);
