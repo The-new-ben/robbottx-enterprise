@@ -160,7 +160,7 @@
     {"label": "aiwiki.ai", "url": "https://aiwiki.ai/wiki/booster_robotics_t1"},
     {"label": "booster.tech", "url": "https://www.booster.tech/"}
    ],
-   "source_note": "",
+   "source_note": "booster.tech read 21 Dec 2026: lists T2 and K1 only; store is an inquiry form, no price.",
    "tags": [["P", "wiki"]],
    "read": "2026-12-21"
   },
@@ -189,7 +189,7 @@
     {"label": "uk.robotshop.com", "url": "https://uk.robotshop.com/products/booster-robotics-k1-professional-humanoid-robot"},
     {"label": "maverickdrone.com", "url": "https://www.maverickdrone.com/collections/booster-robotics"}
    ],
-   "source_note": "",
+   "source_note": "booster.tech/store read 21 Dec 2026: inquiry form (sales by email), no price shown.",
    "tags": [["P", "resellers, blog, wiki"]],
    "read": "2026-12-21"
   },
@@ -218,7 +218,7 @@
     {"label": "agibot.com/X2", "url": "https://agibot.com/products/X2"},
     {"label": "maverickdrone.com", "url": "https://www.maverickdrone.com/collections/land/products/agibot-x2-series-fully-intelligent-agile-humanoid-robot"}
    ],
-   "source_note": "",
+   "source_note": "store.agibot.com read 21 Dec 2026: model listed, \"Contact sales\", no price shown.",
    "tags": [["M", "specs"], ["P", "price"]],
    "read": "2026-12-21"
   },
@@ -276,7 +276,7 @@
     {"label": "pollen-robotics.com", "url": "https://www.pollen-robotics.com/reachy/"},
     {"label": "decrypt.co", "url": "https://decrypt.co/315184/the-worlds-first-factory-ready-open-source-humanoid-robot"}
    ],
-   "source_note": "",
+   "source_note": "pollen-robotics.com/reachy-2 read 21 Dec 2026: no price shown.",
    "tags": [["M", "specs"], ["P", "price"]],
    "read": "2026-12-21"
   },
@@ -647,7 +647,7 @@
    "sources": [
     {"label": "store.agibot.com", "url": "https://store.agibot.com/collections/humanoid-robot"}
    ],
-   "source_note": "",
+   "source_note": "store.agibot.com read 21 Dec 2026: A2 Ultra listed, \"Contact sales\", no price shown.",
    "tags": [["P", "search snippet"]],
    "read": "2026-12-21"
   },
