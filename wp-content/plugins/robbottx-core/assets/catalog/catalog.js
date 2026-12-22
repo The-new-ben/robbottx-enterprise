@@ -1,6 +1,46 @@
-/* RobbottX catalog: open the 3D model on request, filter the parts list as you type. */
+/* RobbottX catalog: Elin's face slider, open the 3D model on request, filter the parts list as you type. */
 (function () {
   'use strict';
+
+  document.documentElement.classList.add('rbtx-js-on');
+
+  /* Elin's face over her mechanics. data-open is where a part page opens her to; without it she stays whole until dragged. */
+  var stage = document.querySelector('[data-stage=main]');
+  var knob = stage && stage.querySelector('[data-cut]');
+  if (knob) {
+    var open = Number(knob.getAttribute('data-open')) || 0;
+    var moving = open > 0 && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    var cut = function (value) {
+      stage.style.setProperty('--cut', value + '%');
+    };
+    var stop = function () {
+      moving = false;
+    };
+    knob.disabled = false;
+    cut(knob.value);
+    knob.addEventListener('pointerdown', stop);
+    knob.addEventListener('input', function () {
+      stop();
+      cut(knob.value);
+    });
+    if (moving) {
+      var start = null;
+      var step = function (now) {
+        if (!moving) {
+          return;
+        }
+        start = start === null ? now : start;
+        var k = Math.min(1, (now - start) / 1300);
+        var value = 4 + (open - 4) * (1 - Math.pow(1 - k, 3));
+        cut(value);
+        knob.value = String(value);
+        if (k < 1) {
+          window.requestAnimationFrame(step);
+        }
+      };
+      window.requestAnimationFrame(step);
+    }
+  }
 
   document.querySelectorAll('[data-rbtx-viewer]').forEach(function (box) {
     var button = box.querySelector('[data-rbtx-open]');

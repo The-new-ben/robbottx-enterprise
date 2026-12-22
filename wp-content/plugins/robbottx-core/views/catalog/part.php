@@ -72,7 +72,7 @@ $rbtxStage = static function (string $which, array $ids, bool $face, bool $slide
     }
     $html .= $rbtxSpots($ids);
     if ($slider) {
-        $html .= '<input data-cut type="range" min="0" max="100" value="46" step="0.5" disabled aria-label="Slide between Elin\'s face and the machine inside"><div class="rbtx-bar" aria-hidden="true"></div>';
+        $html .= '<input data-cut type="range" min="0" max="100" value="46" step="0.5" data-open="46" disabled aria-label="Slide between Elin\'s face and the machine inside"><div class="rbtx-bar" aria-hidden="true"></div>';
     }
 
     return $html . '</div>';

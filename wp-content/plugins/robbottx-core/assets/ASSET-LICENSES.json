@@ -1,5 +1,5 @@
 {
-  "version": "0.2.19",
+  "version": "0.2.20",
   "assets": [
     {
       "path": "assets/flagship-concept-v1.png",
@@ -318,8 +318,8 @@
       "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
       "license": "GPL-2.0-or-later",
       "public_revision": "catalog-r2-parts-xc330-m288-t",
-      "bytes": 13126,
-      "sha256": "8c5378d69dad555b8e0326bcde4daec9c5398316312f2ec71016197106d6bf97"
+      "bytes": 17838,
+      "sha256": "4e84148798b95c97048e03b67cd45ba3e8d9b839c78586342fd47483e8281df3"
     },
     {
       "path": "assets/catalog/parts/xl330-m288-t.webp",
@@ -1008,6 +1008,14 @@
       "public_revision": "catalog-r2-robot-s01-m9",
       "bytes": 3436,
       "sha256": "0686a296e6b8977b08ac362f270884e379fd75a669000cfaba1fdf37156975bf"
+    },
+    {
+      "path": "assets/catalog/img/og-elin-1200.jpg",
+      "source": "RobbottX share picture made from our own render and original character artwork",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-img-og-elin-1200",
+      "bytes": 60016,
+      "sha256": "71f792824140dfa3cee13637ccd012aba568b5b62d909289809115e4498cdef0"
     }
   ],
   "note": "The interactive system geometry, interface code, catalog pictures and concept artwork are original RobbottX release assets. No third-party robot model, CAD file, external font, or runtime library is included in the package. Catalog pages load IBM Plex fonts from Google Fonts and the three.js library from jsDelivr when they are viewed; the 3D model files are served from the site's uploads folder."

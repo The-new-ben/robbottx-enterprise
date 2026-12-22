@@ -169,6 +169,21 @@ final class View
             . '</tbody></table>';
     }
 
+    /**
+     * Elin as a person, with the machine under her face. She arrives whole; dragging opens her.
+     */
+    public static function elin(): string
+    {
+        $robot = Catalog::asset('robot/');
+
+        return '<figure class="rbtx-hero-face"><div class="rbtx-stage" data-stage="main">'
+            . '<div class="rbtx-mech"><img src="' . esc_url($robot . 'mech.webp') . '" alt="Inside Elin\'s head: frame, motors, eyes, jaw and neck" width="1032" height="1200" decoding="async" fetchpriority="low"></div>'
+            . '<div class="rbtx-face"><img src="' . esc_url($robot . 'face.webp') . '" alt="Elin, a humanoid robot character with a human face (illustration)" width="860" height="1000" decoding="async" fetchpriority="high"></div>'
+            . '<input data-cut type="range" min="0" max="100" value="9" step="0.5" disabled aria-label="Slide between Elin\'s face and the machine inside"><div class="rbtx-bar" aria-hidden="true"></div>'
+            . '</div><figcaption><p class="rbtx-chips">' . self::chip('illustration', 'Face: illustration') . self::chip('design', 'Machine: our model') . '</p>'
+            . '<span class="rbtx-need-js">Drag across Elin\'s face to see the machine inside.</span></figcaption></figure>';
+    }
+
     public static function viewer(string $posterKey, string $posterAlt, string $label): string
     {
         $glb = (array) (Catalog::data()['glb'] ?? array());

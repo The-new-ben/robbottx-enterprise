@@ -268,6 +268,7 @@ final class Catalog
     {
         $route = self::$route ?? array('type' => '', 'slug' => '');
         $og = 'og-elin-head-1200.jpg';
+        $elin = 'og-elin-1200.jpg';
 
         switch ($route['type']) {
             case 'gate':
@@ -275,21 +276,21 @@ final class Catalog
                     'title' => 'RobbottX: humanoid robot parts, mapped part by part',
                     'description' => 'RobbottX maps humanoid robot parts one by one: Elin\'s head in 3D, 521 parts with part numbers, sizes, masses and sources, and a spec page for key chips.',
                     'path' => '/',
-                    'image' => $og,
+                    'image' => $elin,
                 );
             case 'robots':
                 return array(
                     'title' => 'RobbottX humanoid robots: Elin, Tavor and Kaia',
                     'description' => 'Our humanoid robots: Elin, the home humanoid with a 521-part head in 3D; Kaia for elderly care and Tavor for factory work, each planned against real robots.',
                     'path' => '/robots/',
-                    'image' => $og,
+                    'image' => $elin,
                 );
             case 'robot':
                 return array(
                     'title' => 'Elin RB-01 humanoid robot: parts list, diagram and bill of materials',
                     'description' => 'Elin RB-01 humanoid robot: a parts list with part numbers, an exploded 3D diagram, mass by group and a bill of materials with a source on each line.',
                     'path' => '/robots/elin/',
-                    'image' => $og,
+                    'image' => $elin,
                 );
             case 'system':
                 return array(
@@ -519,6 +520,10 @@ final class Catalog
      */
     public static function lastModified(string $path): string
     {
+        // Release 0.2.20: Elin as a person, the numbers row, the XC330 picture.
+        if (in_array($path, array('/', '/robots/elin/', '/robots/tavor/', '/parts/xc330-m288-t/'), true)) {
+            return '2026-12-23';
+        }
         // Release 0.2.19: the part pages and the pages that show the robots.
         if (str_starts_with($path, '/parts/') || in_array($path, array('/', '/robots/', '/robots/kaia/', '/robots/tavor/'), true)) {
             return '2026-12-22';

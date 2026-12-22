@@ -3,38 +3,25 @@
 .rbtx-cat-part{--cut:46%}
 html:has(.rbtx-cat-part){scroll-padding-top:84px}
 .rbtx-nb{white-space:nowrap}
-.rbtx-need-js{display:none}
-.rbtx-js-on .rbtx-need-js{display:inline}
 
 /* first screen: the part beside the robot it works in */
 .rbtx-phero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,3.4vw,52px);align-items:center;padding-top:22px;padding-bottom:26px}
 .rbtx-cat .rbtx-phero h1.is-mpn{font-size:clamp(34px,4.9vw,62px);letter-spacing:-.045em;line-height:1.02}
 .rbtx-phero .rbtx-lede{font-size:clamp(16.5px,1.4vw,19px);margin-top:12px;max-width:54ch}
 .rbtx-phero .rbtx-numbers{margin-top:18px;padding:13px 0;border-bottom-color:var(--ink);grid-template-columns:repeat(3,minmax(0,1fr))}
-.rbtx-phero .rbtx-numbers>div{justify-content:flex-end}
 .rbtx-phero .rbtx-numbers dd{font-size:clamp(17px,1.75vw,24px);letter-spacing:-.04em}
 .rbtx-phero .rbtx-chips{margin-top:14px}
 .rbtx-phero .rbtx-actions{margin-top:18px}
 .rbtx-pair{display:flex;gap:18px;align-items:center;margin-top:16px}
 .rbtx-pair img,.rbtx-pair svg{width:138px;height:138px;flex:none}
 .rbtx-pair p{margin:0;font-size:15px;line-height:1.5;color:var(--q)}
-.rbtx-stage{position:relative;aspect-ratio:.86;width:100%;margin-inline:auto;user-select:none;-webkit-user-select:none;touch-action:pan-y}
-.rbtx-stage>div:not(.rbtx-bar),.rbtx-stage>div>img{position:absolute;inset:0;width:100%;height:100%}
 .rbtx-phero .rbtx-stage{max-width:min(600px,calc((100vh - 220px)*.86));min-width:min(100%,330px)}
 .rbtx-hot img{filter:drop-shadow(0 0 7px #12B39F) drop-shadow(0 0 2px #fff)}
-.rbtx-face,.rbtx-ghost{clip-path:inset(0 0 0 var(--cut))}
-.rbtx-face{background:var(--g)}
-.rbtx-face img{-webkit-mask-image:linear-gradient(#000 88%,transparent),linear-gradient(90deg,transparent,#000 5%,#000 92%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(#000 88%,transparent),linear-gradient(90deg,transparent,#000 5%,#000 92%,transparent);mask-composite:intersect}
 .rbtx-ghost{opacity:.4}
 .rbtx-ghost img{filter:drop-shadow(0 0 6px #12B39F)}
 .rbtx-spots{pointer-events:none}
 .rbtx-spots b{position:absolute;width:7.5%;aspect-ratio:1;translate:-50% -50%;border:3px solid #12B39F;border-radius:50%;box-shadow:0 0 0 2px #fff,inset 0 0 0 2px #fff}
 .rbtx-dock .rbtx-spots b{width:18%;border-width:2px;box-shadow:0 0 0 1px #fff}
-.rbtx-bar{position:absolute;inset-block:0;left:var(--cut);width:2px;background:var(--ink);pointer-events:none}
-.rbtx-bar::after{content:"\2039\00a0\203A";position:absolute;top:68%;left:50%;translate:-50% -50%;width:52px;height:52px;border-radius:50%;background:var(--ink);color:#fff;display:none;place-items:center;font-size:24px;padding-bottom:5px}
-.rbtx-js-on .rbtx-bar::after{display:grid}
-.rbtx-stage input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:ew-resize}
-.rbtx-stage input:focus-visible+.rbtx-bar{outline:3px solid #12B39F}
 .rbtx-jobs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
 .rbtx-jobs button,.rbtx-seg button{font:15px/1.3 var(--text);min-height:44px;padding:6px 13px;border:1.5px solid var(--ink);background:var(--p);color:var(--ink);cursor:pointer;border-radius:0}
 .rbtx-jobs button[aria-pressed=true]{background:var(--mint);border-color:var(--mint);color:#fff}

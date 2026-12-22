@@ -28,10 +28,7 @@ $rbtxSum = (array) ($rbtxData['summary'] ?? array());
     </p>
     <?php echo View::truthSummary(); // phpcs:ignore WordPress.Security.EscapeOutput ?>
   </div>
-  <figure class="rbtx-hero-pic">
-    <?php echo View::img(View::picture('elin-head'), 'Elin, the RB-01 humanoid robot head, with skin, hair and a rib-knit neck cover', '(max-width: 900px) 100vw, 560px', true); // phpcs:ignore ?>
-    <?php echo View::titleBlock('RB-01-S01', 'Elin, head', 'Illustration'); // phpcs:ignore ?>
-  </figure>
+  <?php echo View::elin(); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 </section>
 
 <section class="rbtx-wrap rbtx-block" aria-labelledby="rbtx-robots">

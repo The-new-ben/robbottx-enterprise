@@ -49,10 +49,7 @@ $rbtxNeck = (array) ($rbtxData['neck'] ?? array());
       <a class="rbtx-btn" href="#parts-list">Parts list</a>
     </p>
   </div>
-  <figure class="rbtx-hero-pic">
-    <?php echo View::img(View::picture('elin-head'), 'Elin RB-01 humanoid robot head with skin, hair and a rib-knit neck cover', '(max-width: 900px) 100vw, 560px', true); // phpcs:ignore ?>
-    <?php echo View::titleBlock('RB-01-S01', 'Head, 9 Dec 2026', 'Illustration'); // phpcs:ignore ?>
-  </figure>
+  <?php echo View::elin(); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 </section>
 
 <section class="rbtx-wrap rbtx-block" id="model" aria-labelledby="rbtx-model">

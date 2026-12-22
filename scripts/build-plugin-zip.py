@@ -29,6 +29,7 @@ ALLOWED_APPLICATION_FILES = {
     "assets/catalog/img/figure-tavor-400.webp",
     "assets/catalog/img/figure-tavor-800.webp",
     "assets/catalog/img/knit-800.webp",
+    "assets/catalog/img/og-elin-1200.jpg",
     "assets/catalog/img/og-elin-head-1200.jpg",
     "assets/catalog/img/og-kaia-1200.jpg",
     "assets/catalog/img/og-parts-1200.jpg",

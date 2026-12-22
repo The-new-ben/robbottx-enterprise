@@ -75,3 +75,18 @@ test('Part pages: no offer markup, no talk of tools or searching, and light pict
   }
   assert.ok(bytes < 260_000, `first screen files are ${bytes} bytes`);
 });
+
+test('Home page and Elin\'s page: the person first, the machine when she is opened, the 3D model kept', async () => {
+  const view = await read('src/Catalog/View.php');
+  const robot = await read('views/catalog/robot.php');
+  for (const page of [await read('views/catalog/gate.php'), robot]) {
+    assert.ok(page.includes('View::elin()'));
+    assert.ok(!page.includes("picture('elin-head')"));
+  }
+  assert.ok(robot.includes("View::viewer('elin-exploded'"));
+  const elin = view.slice(view.indexOf('function elin()'), view.indexOf('function viewer('));
+  assert.ok(Number(elin.match(/data-cut type="range" min="0" max="100" value="(\d+)"/)[1]) < 15, 'her face is whole on arrival');
+  assert.ok(!elin.includes('data-open'), 'nothing opens her but the reader');
+  assert.ok((await read('assets/catalog/catalog.js')).includes('[data-cut]'));
+  assert.ok(await exists('assets/catalog/img/og-elin-1200.jpg'));
+});

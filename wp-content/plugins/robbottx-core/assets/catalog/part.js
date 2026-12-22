@@ -313,9 +313,7 @@
   if (!page) {
     return;
   }
-  document.documentElement.classList.add('rbtx-js-on');
   const slug = page.getAttribute('data-rbtx-part');
-  const calm = root.matchMedia && root.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* Calculators: the page holds the inputs, this fills in the answers. */
   (CALC[slug] || []).forEach((calc) => {
@@ -381,40 +379,7 @@
     draw();
   });
 
-  /* The face slider. */
   const main = page.querySelector('[data-stage=main]');
-  const knob = main && main.querySelector('[data-cut]');
-  if (main && knob) {
-    let moving = !calm;
-    const cut = (v) => {
-      main.style.setProperty('--cut', v + '%');
-    };
-    knob.disabled = false;
-    knob.addEventListener('input', () => {
-      moving = false;
-      cut(knob.value);
-    });
-    knob.addEventListener('pointerdown', () => {
-      moving = false;
-    });
-    if (moving) {
-      let start = null;
-      const step = (now) => {
-        if (!moving) {
-          return;
-        }
-        start = start === null ? now : start;
-        const k = Math.min(1, (now - start) / 1300);
-        const v = 4 + 42 * (1 - Math.pow(1 - k, 3));
-        cut(v);
-        knob.value = String(v);
-        if (k < 1) {
-          root.requestAnimationFrame(step);
-        }
-      };
-      root.requestAnimationFrame(step);
-    }
-  }
 
   /* One part with several jobs: press a job to light only that one. */
   const jobs = page.querySelector('[data-jobs]');
