@@ -1,0 +1,162 @@
+{
+ "slug": "kaia",
+ "name": "Kaia",
+ "path": "/robots/kaia/",
+ "read": "2026-12-21",
+ "img": "portrait-kaia",
+ "title": "Kaia: a robot for elderly care, and 4 real care robots compared",
+ "description": "Kaia, our humanoid robot for elderly care, is not built yet: five jobs, each measured against a real care robot: GR-3, E-BAR, ElliQ, Welli.",
+ "eyebrow": "Elderly care assistant · Concept · Not for sale",
+ "lede": "A humanoid robot for elderly care, planned for the home of an older person: help to stand up and sit down, a steady hand when walking, a fast answer to a fall, and company through the day.",
+ "lede_2": "Kaia is not built yet. This page sets what she must do, and the real robots each job is measured against.",
+ "jobs_heading": "Robot for elderly care: what it must do",
+ "robots_heading": "Robots for elderly care: the real ones, compared",
+ "robots_sub": "Numbers only as the maker's or the lab's page shows them. A conversion of ours says so.",
+ "compared_label": "real care robots compared",
+ "compare_button": "Compare care robots",
+ "jobs": [
+  {
+   "job": "Help to stand up and sit down",
+   "search": "robot for elderly assistance",
+   "against": "MIT E-BAR lifts a person from sitting to standing and supports their full body weight."
+  },
+  {
+   "job": "Catch or prevent a fall",
+   "search": "robot for elderly care (page one: MIT's fall-catching robot)",
+   "against": "E-BAR: airbags in its arms inflate to catch a fall, with no harness. MIT News calls falls the leading cause of injury in adults 65 and older."
+  },
+  {
+   "job": "Answer to touch",
+   "search": "robot for elderly loneliness",
+   "against": "Fourier GR-3: 31 pressure sensors, 16 on the head and 15 on the torso.",
+   "ours": "Soft skin, the same silicone as Elin's face:",
+   "link_label": "Ecoflex 00-30",
+   "link_url": "/parts/ecoflex-00-30/"
+  },
+  {
+   "job": "Company through the day",
+   "search": "AI companion robot for elderly",
+   "against": "ElliQ: a tabletop companion with an 8 in touch screen, 4 microphones and video calls. Its maker writes that ElliQ is not an emergency device."
+  },
+  {
+   "job": "Help with memory",
+   "search": "robot for elderly dementia",
+   "against": "UBTECH Welli: daily training against loss of cognition, schedule reminders and medication management."
+  }
+ ],
+ "robots": [
+  {
+   "name": "Fourier GR-3",
+   "maker": "Fourier",
+   "country": "CN",
+   "kind": "Humanoid built for close contact with people",
+   "numbers": "About 165 cm · about 71 kg · 43 degrees of freedom · about 3 kg per arm · about 3 h, hot-swap batteries · 31 pressure sensors",
+   "sources": [
+    {
+     "label": "fftai.com, GR-3 Series",
+     "url": "https://www.fftai.com/en/grx/gr3"
+    }
+   ],
+   "url": "https://www.fftai.com/en/grx/gr3",
+   "published": "",
+   "read": "2026-12-21",
+   "truth": "maker"
+  },
+  {
+   "name": "MIT E-BAR",
+   "maker": "MIT, research lab",
+   "country": "US",
+   "kind": "Mobile support frame, not a humanoid",
+   "numbers": "220 lb base (about 100 kg, our conversion) · 18-bar linkage · omnidirectional wheels · remote-controlled today",
+   "sources": [
+    {
+     "label": "MIT News",
+     "url": "https://news.mit.edu/2025/eldercare-robot-helps-people-sit-stand-catches-them-fall-0513"
+    }
+   ],
+   "url": "https://news.mit.edu/2025/eldercare-robot-helps-people-sit-stand-catches-them-fall-0513",
+   "published": "2025-05-13",
+   "read": "2026-12-21",
+   "truth": "lab"
+  },
+  {
+   "name": "ElliQ",
+   "maker": "Intuition Robotics",
+   "country": "US",
+   "kind": "Tabletop companion, not a humanoid",
+   "numbers": "14.4 × 11.0 × 6.3 in · 5.3 lb (about 2.4 kg, our conversion) · 8 in touch screen · 4 microphones · camera senses when someone is near",
+   "sources": [
+    {
+     "label": "elliq.com, tech specs",
+     "url": "https://elliq.com/pages/how-it-works"
+    },
+    {
+     "label": "elliq.com, FAQ",
+     "url": "https://elliq.com/pages/faqs"
+    }
+   ],
+   "url": "https://elliq.com/pages/how-it-works",
+   "published": "",
+   "read": "2026-12-21",
+   "truth": "maker"
+  },
+  {
+   "name": "UBTECH Welli",
+   "maker": "UBTECH",
+   "country": "CN",
+   "kind": "Wheeled companion and nursing assistant",
+   "numbers": "Two versions on the maker's page: 102 cm, 31 kg, 10.1 in screen; 100 cm, 25 kg, 13.3 in screen · up to 1 m/s · lidar navigation",
+   "sources": [
+    {
+     "label": "ubtrobot.com, Welli",
+     "url": "https://www.ubtrobot.com/en/healthcare/products/smart-companiod-robot/welli"
+    }
+   ],
+   "url": "https://www.ubtrobot.com/en/healthcare/products/smart-companiod-robot/welli",
+   "published": "",
+   "read": "2026-12-21",
+   "truth": "maker"
+  }
+ ],
+ "price_note": "Elderly care robot price: GR-3 and Welli show no price on their pages. ElliQ is leased only, with a one-time fee of $249 and a membership whose price its FAQ does not show. E-BAR is a lab robot. All read 21 Dec 2026.",
+ "systems": [
+  {
+   "code": "S01",
+   "name": "Head and face",
+   "text": "Proposal: reuse Elin's head, already modelled part by part, with its own face skin.",
+   "link_label": "Elin's head in 3D",
+   "link_url": "/robots/elin/head/"
+  },
+  {
+   "code": "S02",
+   "name": "Arms and hands for support",
+   "state": "Not designed",
+   "text": "Must take a person's weight when they lean or stand. GR-3 carries about 3 kg per arm, so a support arm is a different class."
+  },
+  {
+   "code": "S03",
+   "name": "Touch skin",
+   "state": "Not designed",
+   "text": "Pressure sensing on head, torso and hands, under soft silicone."
+  },
+  {
+   "code": "S04",
+   "name": "Fall sensing",
+   "state": "Not designed",
+   "text": "See a fall start and react in time. E-BAR catches with airbags; Kaia's way is open."
+  },
+  {
+   "code": "S05",
+   "name": "Legs or wheels",
+   "state": "Decision open",
+   "text": "GR-3 walks on legs. E-BAR rolls on omnidirectional wheels and is built to fit through home doors."
+  },
+  {
+   "code": "S06",
+   "name": "Power",
+   "state": "Not designed",
+   "text": "Hours of work at home. GR-3 runs about 3 h and swaps batteries without a stop."
+  }
+ ],
+ "og": "og-kaia-1200.jpg"
+}

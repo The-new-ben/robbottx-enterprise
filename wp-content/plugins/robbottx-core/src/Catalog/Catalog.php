@@ -14,6 +14,7 @@ final class Catalog
 {
     private const DATA_FILE = 'resources/catalog/catalog.json';
     private const MARKET_FILE = 'resources/market/humanoid-prices.json';
+    private const CONCEPT_DIR = 'resources/robots/';
     private const QUERY_VAR = 'rbtx_route';
 
     /** @var array<string, mixed>|null */
@@ -21,6 +22,9 @@ final class Catalog
 
     /** @var array<string, mixed>|null */
     private static ?array $market = null;
+
+    /** @var array<string, array<string, mixed>> */
+    private static array $concepts = array();
 
     /** @var array{type: string, slug: string}|null */
     private static ?array $route = null;
@@ -85,6 +89,26 @@ final class Catalog
         return self::$route;
     }
 
+    /**
+     * A robot we plan but have not built: its jobs and the real robots each job is measured against.
+     *
+     * @return array<string, mixed>|null
+     */
+    public static function concept(string $slug): ?array
+    {
+        if (preg_match('/^[a-z]{2,20}$/', $slug) !== 1) {
+            return null;
+        }
+        if (! array_key_exists($slug, self::$concepts)) {
+            $file = ROBBOTTX_CORE_DIR . self::CONCEPT_DIR . $slug . '.json';
+            $raw = is_readable($file) ? file_get_contents($file) : false;
+            $decoded = is_string($raw) ? json_decode($raw, true) : null;
+            self::$concepts[$slug] = is_array($decoded) ? $decoded : array();
+        }
+
+        return self::$concepts[$slug] !== array() ? self::$concepts[$slug] : null;
+    }
+
     public static function handles(): bool
     {
         return self::$route !== null;
@@ -138,6 +162,8 @@ final class Catalog
             'robots/'            => array('type' => 'robots', 'slug' => ''),
             'robots/elin/'       => array('type' => 'robot', 'slug' => 'elin'),
             'robots/elin/head/'  => array('type' => 'system', 'slug' => 'head'),
+            'robots/kaia/'       => array('type' => 'concept', 'slug' => 'kaia'),
+            'robots/tavor/'      => array('type' => 'concept', 'slug' => 'tavor'),
             'parts/'             => array('type' => 'parts', 'slug' => ''),
             'humanoid-prices/'   => array('type' => 'prices', 'slug' => ''),
         );
@@ -254,7 +280,7 @@ final class Catalog
             case 'robots':
                 return array(
                     'title' => 'RobbottX humanoid robots: Elin, Tavor and Kaia',
-                    'description' => 'Three original humanoid robot characters: Elin, the home humanoid with a 521-part head in 3D, and Tavor and Kaia as character studies.',
+                    'description' => 'Our humanoid robots: Elin, the home humanoid with a 521-part head in 3D; Kaia for elderly care and Tavor for factory work, each planned against real robots.',
                     'path' => '/robots/',
                     'image' => $og,
                 );
@@ -272,6 +298,14 @@ final class Catalog
                     'path' => '/robots/elin/head/',
                     'image' => $og,
                 );
+            case 'concept':
+                $concept = self::concept($route['slug']) ?? array();
+                return array(
+                    'title' => (string) ($concept['title'] ?? ''),
+                    'description' => (string) ($concept['description'] ?? ''),
+                    'path' => (string) ($concept['path'] ?? '/robots/'),
+                    'image' => preg_match('/^og-[a-z]{2,20}-1200\.jpg$/', (string) ($concept['og'] ?? '')) === 1 ? (string) $concept['og'] : $og,
+                );
             case 'parts':
                 return array(
                     'title' => 'Humanoid robot parts list: specs and where each part is used',
@@ -285,7 +319,7 @@ final class Catalog
                     'title' => (string) ($part['title'] ?? ''),
                     'description' => (string) ($part['description'] ?? ''),
                     'path' => (string) ($part['url'] ?? '/parts/'),
-                    'image' => $og,
+                    'image' => 'og-parts-1200.jpg',
                 );
             case 'prices':
                 $market = self::market();
@@ -415,6 +449,17 @@ final class Catalog
             array('strategy' => 'defer', 'in_footer' => true)
         );
 
+        if (self::$route['type'] === 'part') {
+            wp_enqueue_style('robbottx-part', self::asset('part.css'), array('robbottx-catalog'), ROBBOTTX_CORE_VERSION);
+            wp_enqueue_script(
+                'robbottx-part',
+                self::asset('part.js'),
+                array(),
+                ROBBOTTX_CORE_VERSION,
+                array('strategy' => 'defer', 'in_footer' => true)
+            );
+        }
+
         remove_action('wp_head', 'print_emoji_detection_script', 7);
         remove_action('wp_print_styles', 'print_emoji_styles');
         remove_action('wp_enqueue_scripts', 'wp_enqueue_emoji_styles');
@@ -458,7 +503,7 @@ final class Catalog
      */
     public static function publicPaths(): array
     {
-        $paths = array('/robots/', '/robots/elin/', '/robots/elin/head/', '/parts/');
+        $paths = array('/robots/', '/robots/elin/', '/robots/elin/head/', '/robots/kaia/', '/robots/tavor/', '/parts/');
         foreach ((array) (self::data()['parts'] ?? array()) as $part) {
             if (is_array($part) && isset($part['url'])) {
                 $paths[] = (string) $part['url'];
@@ -474,6 +519,13 @@ final class Catalog
      */
     public static function lastModified(string $path): string
     {
+        // Release 0.2.19: the part pages and the pages that show the robots.
+        if (str_starts_with($path, '/parts/') || in_array($path, array('/', '/robots/', '/robots/kaia/', '/robots/tavor/'), true)) {
+            return '2026-12-22';
+        }
+        if (preg_match('#^/robots/([a-z]{2,20})/$#', $path, $match) === 1 && self::concept($match[1]) !== null) {
+            return (string) (self::concept($match[1])['read'] ?? '2026-12-09');
+        }
         $market = self::market();
         if ($path === ($market['path'] ?? '') && isset($market['read'])) {
             return (string) $market['read'];
@@ -492,9 +544,11 @@ final class Catalog
             '## Pages',
             '',
             '- [Gate](' . home_url('/') . '): the robots, the five levels of the tree, and how to read a number.',
-            '- [Robots](' . home_url('/robots/') . '): Elin, Tavor and Kaia. Elin is the modelled robot; Tavor and Kaia are character studies.',
+            '- [Robots](' . home_url('/robots/') . '): Elin, Kaia and Tavor. Elin is the modelled robot; Kaia is our robot for elderly care and Tavor our robot for warehouse and factory work, both planned but not built.',
             '- [Elin RB-01](' . home_url('/robots/elin/') . '): parts list, exploded 3D diagram, mass by group.',
             '- [Elin\'s head](' . home_url('/robots/elin/head/') . '): 521 objects in 12 groups and 95 tree lines, with a source on each line.',
+            '- [Kaia, robot for elderly care](' . home_url('/robots/kaia/') . '): our humanoid for elderly care, not built yet: five jobs, each measured against a real care robot with its source and date.',
+            '- [Tavor, humanoid robot for warehouse and factory work](' . home_url('/robots/tavor/') . '): not built yet: six jobs, each measured against a real industrial humanoid (Atlas, Digit 5, Walker S2, Apollo 2) with its source and date.',
             '- [Parts list](' . home_url('/parts/') . '): ' . count((array) (self::data()['hub'] ?? array())) . ' part numbers used in the head, with where each is used.',
         );
         foreach ((array) (self::data()['parts'] ?? array()) as $part) {

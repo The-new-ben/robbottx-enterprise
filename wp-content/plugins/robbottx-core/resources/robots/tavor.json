@@ -1,0 +1,163 @@
+{
+ "slug": "tavor",
+ "name": "Tavor",
+ "path": "/robots/tavor/",
+ "read": "2026-12-21",
+ "img": "portrait-tavor",
+ "title": "Tavor: a humanoid robot for warehouse and factory work, compared with 4 real ones",
+ "description": "Tavor, our humanoid robot for warehouse and factory work, is not built yet: six jobs, each measured against Atlas, Digit 5, Walker S2 or Apollo 2.",
+ "eyebrow": "Factory and logistics · Concept · Not for sale",
+ "lede": "A humanoid robot for warehouse and factory work: moving totes and bins, feeding a line from the shelf, kitting parts, and working a full shift beside people without a fence.",
+ "lede_2": "Tavor is not built yet. This page sets what the robot must do, and the real industrial humanoids each job is measured against.",
+ "jobs_heading": "Humanoid robot for warehouse and factory work: what it must do",
+ "robots_heading": "Humanoid robots for factories and warehouses, compared",
+ "robots_sub": "Numbers only as the maker's own page or spec sheet shows them. Where the maker calls a number preliminary, so do we.",
+ "compared_label": "industrial humanoids compared",
+ "compare_button": "Compare the robots",
+ "jobs": [
+  {
+   "job": "Move totes and bins",
+   "search": "humanoid robot for warehouse work",
+   "against": "Agility Digit 5: 23 kg payload and 2.2 m reach, numbers its maker calls preliminary."
+  },
+  {
+   "job": "Shelf to conveyor, scan and log",
+   "search": "humanoid robot for logistics",
+   "against": "Atlas: barcode scanner and RFID. Digit 5: fleet software for AMRs, WMS, WES and MES."
+  },
+  {
+   "job": "Kitting and machine tending",
+   "search": "humanoid robot factory work",
+   "against": "Atlas: part sequencing and machine tending. Apollo 2: kitting, and machine and tool tending."
+  },
+  {
+   "job": "Heavy lifts",
+   "search": "humanoid robot factory worker",
+   "against": "Atlas: 50 kg instant, 30 kg sustained, 20 kg one-handed. Walker S2: 15 kg within 0 to 1.8 m."
+  },
+  {
+   "job": "A full shift",
+   "search": "humanoid robot warehouse worker",
+   "against": "Atlas: 4 h, then it swaps its own battery in 3 min. Digit 5: 20 h of work in 24 h. Apollo 2: 7x22 with swappable batteries."
+  },
+  {
+   "job": "Work beside people, no fence",
+   "search": "humanoid robot factory worker (Google's summary: alongside people)",
+   "against": "Atlas: fenceless guarding and human detection. Apollo 2: an impact zone that pauses the robot."
+  }
+ ],
+ "robots": [
+  {
+   "name": "Atlas",
+   "maker": "Boston Dynamics",
+   "country": "US",
+   "kind": "Industrial humanoid",
+   "numbers": "1.9 m · 90 kg · 56 degrees of freedom · 50 kg instant, 30 kg sustained · 4 h, 2 h with heavy lifting · swaps its own battery in 3 min · IP67",
+   "sources": [
+    {
+     "label": "bostondynamics.com, Atlas",
+     "url": "https://bostondynamics.com/products/atlas/"
+    },
+    {
+     "label": "Atlas spec sheet",
+     "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf"
+    }
+   ],
+   "url": "https://bostondynamics.com/products/atlas/",
+   "published": "2026-10-15",
+   "read": "2026-12-21",
+   "truth": "maker"
+  },
+  {
+   "name": "Digit 5",
+   "maker": "Agility Robotics",
+   "country": "US",
+   "kind": "Humanoid for warehouses",
+   "numbers": "23 kg payload · 2.2 m reach · 10:1 run to charge · 20 h of work in 24 h",
+   "sources": [
+    {
+     "label": "agilityrobotics.com, Digit 5",
+     "url": "https://www.agilityrobotics.com/solutions/digit-5"
+    }
+   ],
+   "url": "https://www.agilityrobotics.com/solutions/digit-5",
+   "published": "",
+   "read": "2026-12-21",
+   "truth": "preliminary"
+  },
+  {
+   "name": "Walker S2",
+   "maker": "UBTECH",
+   "country": "CN",
+   "kind": "Industrial humanoid",
+   "numbers": "15 kg within 0 to 1.8 m · bends 125° · swaps its own battery (two batteries) · 2 six-axis force sensors · stereo color cameras",
+   "sources": [
+    {
+     "label": "ubtrobot.com, Walker S2",
+     "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s2"
+    }
+   ],
+   "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s2",
+   "published": "",
+   "read": "2026-12-21",
+   "truth": "maker"
+  },
+  {
+   "name": "Apollo 2",
+   "maker": "Apptronik",
+   "country": "US",
+   "kind": "Humanoid on legs or wheels",
+   "numbers": "No size or payload on the page · swappable batteries for 7x22 work · a zone that pauses it near people · chest status display",
+   "sources": [
+    {
+     "label": "apptronik.com, Apollo 2",
+     "url": "https://apptronik.com/apollo/apollo-2"
+    }
+   ],
+   "url": "https://apptronik.com/apollo/apollo-2",
+   "published": "",
+   "read": "2026-12-21",
+   "truth": "maker"
+  }
+ ],
+ "price_note": "Humanoid robot price for factory work: none of the four maker pages shows a price. Atlas starts with a select number of early adopters; Digit 5, Walker S2 and Apollo 2 are sold through a sales contact. All read 21 Dec 2026.",
+ "systems": [
+  {
+   "code": "S01",
+   "name": "Head and sensing",
+   "state": "Not designed",
+   "text": "Stereo cameras and a wide view of the floor. Atlas shows a 360° camera view; Walker S2 uses stereo color cameras."
+  },
+  {
+   "code": "S02",
+   "name": "Arms and grippers",
+   "state": "Not designed",
+   "text": "A sustained lift in the 15 to 30 kg class, with a gripper that can be swapped for the job, as on Digit 5."
+  },
+  {
+   "code": "S03",
+   "name": "Legs or wheels",
+   "state": "Decision open",
+   "text": "Apollo 2 offers both: legs for spaces built for people, a wheeled base for fast, flat floors."
+  },
+  {
+   "code": "S04",
+   "name": "Power and battery swap",
+   "state": "Not designed",
+   "text": "A full shift. Atlas and Walker S2 swap their own batteries; Atlas does it in 3 min."
+  },
+  {
+   "code": "S05",
+   "name": "Safety near people",
+   "state": "Not designed",
+   "text": "Human detection and a zone that stops the robot, so no fence is needed around it."
+  },
+  {
+   "code": "S06",
+   "name": "Site systems",
+   "state": "Not designed",
+   "text": "Barcode, RFID and a link to the site's warehouse and production software."
+  }
+ ],
+ "og": "og-tavor-1200.jpg"
+}

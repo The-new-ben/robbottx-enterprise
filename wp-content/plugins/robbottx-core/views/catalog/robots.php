@@ -21,7 +21,7 @@ $rbtxSum = (array) ($rbtxData['summary'] ?? array());
   <?php echo View::breadcrumbs(array(array('robbottx', '/'), array('Robots', '/robots/'))); // phpcs:ignore ?>
   <p class="rbtx-eyebrow">RobbottX humanoid robots</p>
   <h1>Humanoid robots: Elin, Tavor and Kaia</h1>
-  <p class="rbtx-lede">Three original adult characters. Elin, RB-01, is our home humanoid and the robot we break down part by part: her head is modelled as <?php echo (int) ($rbtxSum['objects'] ?? 0); ?> parts in 3D. Tavor and Kaia are character studies.</p>
+  <p class="rbtx-lede">Three original adult characters. Elin, RB-01, is our home humanoid and the robot we break down part by part: her head is modelled as <?php echo (int) ($rbtxSum['objects'] ?? 0); ?> parts in 3D. Kaia is our robot for elderly care and Tavor our robot for warehouse and factory work, each planned against four real robots.</p>
 </section>
 
 <section class="rbtx-wrap rbtx-block">

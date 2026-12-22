@@ -1,0 +1,77 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import test from 'node:test';
+import { readJson, repositoryRoot } from '../../tools/lib/canonical.mjs';
+
+const pluginRoot = path.join(repositoryRoot, 'wp-content', 'plugins', 'robbottx-core');
+const read = (relative) => fs.readFile(path.join(pluginRoot, relative), 'utf8');
+const exists = (relative) => fs.stat(path.join(pluginRoot, relative)).then((s) => s.size > 0, () => false);
+const catalog = await readJson(path.join(pluginRoot, 'resources', 'catalog', 'catalog.json'));
+const part = (slug) => catalog.parts.find((item) => item.slug === slug);
+
+test('Part pages: each has the robot, its picture, calculators, a source and three answers', async () => {
+  assert.equal(catalog.parts.length, 19);
+  for (const item of catalog.parts) {
+    assert.ok(item.lit.length > 0, `${item.slug} lights nothing in the head`);
+    for (const id of item.lit) {
+      assert.ok(await exists(`assets/catalog/robot/${id.toLowerCase().replace('.', '-')}.webp`), `${item.slug} ${id}`);
+    }
+    for (const [id, x, y] of item.spots) {
+      assert.ok(item.lit.includes(id) && x > 0 && x < 100 && y > 0 && y < 100, `${item.slug} ring`);
+    }
+    assert.ok(item.pic === '' || await exists(`assets/catalog/parts/${item.pic}`), item.slug);
+    assert.ok(item.calc.length >= 1, item.slug);
+    for (const calc of item.calc) {
+      assert.ok(calc.big !== '' && calc.unit !== '' && !/NaN|undefined|Infinity/.test(JSON.stringify(calc)), `${item.slug} ${calc.id}`);
+    }
+    assert.equal(item.faq.length, 3, item.slug);
+    assert.match(item.checked, /^\d{4}-\d{2}-\d{2}$/, item.slug);
+    assert.match(item.source_url, /^https:\/\//, item.slug);
+    for (const piece of item.inside) {
+      assert.ok(['maker', 'type', 'read', 'design'].includes(piece[2]), `${item.slug} ${piece[0]}`);
+    }
+  }
+});
+
+test('Part pages: the map of the head has a picture for every modelled line', async () => {
+  const lines = await readJson(path.join(pluginRoot, 'assets', 'catalog', 'robot', 'lines.json'));
+  const on = lines.filter((line) => line.o);
+  assert.equal(lines.length, catalog.summary.tree_lines);
+  assert.equal(on.length, catalog.summary.modelled_lines);
+  for (const line of on) {
+    assert.ok(await exists(`assets/catalog/robot/${line.id.toLowerCase().replace('.', '-')}.webp`), line.id);
+  }
+});
+
+test('Part pages: calculator results match the sums worked by hand', () => {
+  const first = (slug, index = 0) => Number(String(part(slug).calc[index].big).replace(/,/g, ''));
+  // XM430: 0.9 kg x 9.80665 x 0.12 m = 1.0591 N m, over 4.1 N m stall
+  assert.equal(first('xm430-w350-t'), Math.round((0.9 * 9.80665 * 0.12 / 4.1) * 100));
+  // 60 degrees at 46 rpm = 60 / (46 x 6) s
+  assert.equal(first('xm430-w350-t', 1), Math.round((60 / (46 * 6)) * 1000));
+  // 12-bit encoder at 120 mm: 2 pi 120 / 4096 mm
+  assert.equal(first('xm430-w350-t', 2), Number((2 * Math.PI * 120 / 4096).toFixed(3)));
+  // TLV775: (3.3 - 1.8) V x 50 mA; four microphones x 0.31 mA
+  assert.equal(first('tlv775'), 75);
+  assert.equal(first('tlv775', 1), 1.24);
+  // Ecoflex 00-30: 600 cm2 x 0.2 cm x 1.07 g/cc
+  assert.equal(first('ecoflex-00-30'), Math.round(600 * 0.2 * 1.07));
+  // ISO 4762 M3 class 12.9: 0.2 x 0.75 x 970 MPa x 5.03 mm2 x 3 mm
+  assert.equal(first('iso-4762'), Number((0.2 * 0.75 * 970 * 5.03 * 3 / 1000).toFixed(1)));
+});
+
+test('Part pages: no offer markup, no talk of tools or searching, and light pictures', async () => {
+  const view = await read('views/catalog/part.php');
+  const script = await read('assets/catalog/part.js');
+  const schema = await read('src/Catalog/Schema.php');
+  assert.ok(!/Offer|priceCurrency/.test(view + schema));
+  const words = JSON.stringify(catalog.parts.map((item) => [item.lede, item.job, item.calc, item.faq, item.inside, item.where]));
+  assert.ok(!/\btools?\b|\bcalculators?\b|people search|searched/i.test(words), words.match(/.{30}(\btools?\b|\bcalculators?\b|people search|searched).{30}/i)?.[0]);
+  assert.ok(!/\u2014/u.test(view + script + words));
+  let bytes = 0;
+  for (const file of ['robot/face.webp', 'robot/mech.webp', 'part.js', 'part.css']) {
+    bytes += (await fs.stat(path.join(pluginRoot, 'assets', 'catalog', file))).size;
+  }
+  assert.ok(bytes < 260_000, `first screen files are ${bytes} bytes`);
+});

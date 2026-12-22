@@ -60,6 +60,8 @@ final class Schema
                     '@type' => 'ItemList',
                     'itemListElement' => array(
                         array('@type' => 'ListItem', 'position' => 1, 'name' => 'Elin RB-01', 'url' => home_url('/robots/elin/')),
+                        array('@type' => 'ListItem', 'position' => 2, 'name' => 'Kaia', 'url' => home_url('/robots/kaia/')),
+                        array('@type' => 'ListItem', 'position' => 3, 'name' => 'Tavor', 'url' => home_url('/robots/tavor/')),
                     ),
                 );
                 break;
@@ -73,6 +75,11 @@ final class Schema
                 $crumbs[] = array('Elin', home_url('/robots/elin/'));
                 $crumbs[] = array('Head', home_url('/robots/elin/head/'));
                 $page['mainEntity'] = self::head($data);
+                break;
+            case 'concept':
+                $concept = Catalog::concept($route['slug']) ?? array();
+                $crumbs[] = array('Robots', home_url('/robots/'));
+                $crumbs[] = array((string) ($concept['name'] ?? ''), $canonical);
                 break;
             case 'parts':
                 $crumbs[] = array('Parts', home_url('/parts/'));
@@ -108,6 +115,9 @@ final class Schema
 
         if ($route['type'] === 'prices') {
             $graph[] = self::faq(Catalog::market(), $canonical);
+        }
+        if ($route['type'] === 'part') {
+            $graph[] = self::faq(Catalog::part($route['slug']) ?? array(), $canonical);
         }
 
         return array('@context' => 'https://schema.org', '@graph' => $graph);
@@ -251,6 +261,9 @@ final class Schema
         );
         if ($standard) {
             unset($node['sameAs']);
+        }
+        if ((string) ($part['pic'] ?? '') !== '') {
+            $node['image'] = Catalog::asset('parts/' . $part['pic']);
         }
 
         return $node;

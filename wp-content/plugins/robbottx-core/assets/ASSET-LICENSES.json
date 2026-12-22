@@ -1,5 +1,5 @@
 {
-  "version": "0.2.18",
+  "version": "0.2.19",
   "assets": [
     {
       "path": "assets/flagship-concept-v1.png",
@@ -82,52 +82,932 @@
       "sha256": "219f24997bb329473c0143665abe5fd06707f778c8305a9c54b5894f8403dc37"
     },
     {
+      "path": "assets/catalog/img/og-kaia-1200.jpg",
+      "source": "Social preview card for the Kaia concept page: original RobbottX layout with the Kaia character portrait (generated illustration, not a real person)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-og-kaia-1200",
+      "bytes": 58742,
+      "sha256": "94fcf5ee64b0a3101677c7e9513903c19db4de292d74dd3b251605bb499b895a"
+    },
+    {
+      "path": "assets/catalog/img/og-tavor-1200.jpg",
+      "source": "Social preview card for the Tavor concept page: original RobbottX layout with the Tavor character portrait (generated illustration, not a real person)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-og-tavor-1200",
+      "bytes": 69634,
+      "sha256": "683efcd4a6657efdb101c9a494dcfdbea752ef49affe3c13ecd20d58b2f03ad3"
+    },
+    {
       "path": "assets/catalog/img/portrait-elin-480.webp",
       "source": "Original RobbottX character portrait of Elin (generated illustration, not a real person)",
       "license": "GPL-2.0-or-later",
-      "public_revision": "catalog-r1-portrait-elin-480",
-      "bytes": 16670,
-      "sha256": "fdda794d44b0887ee6bf603591403dd50c1d0d5621d97bf276c619737ec1d9c1"
+      "public_revision": "catalog-r2-portrait-elin-480",
+      "bytes": 9572,
+      "sha256": "06c8d17ad627becde0db6e2789d74f191b1a3f1e7b319fb3f32016a4aa43ef8e"
     },
     {
       "path": "assets/catalog/img/portrait-elin-720.webp",
       "source": "Original RobbottX character portrait of Elin (generated illustration, not a real person)",
       "license": "GPL-2.0-or-later",
-      "public_revision": "catalog-r1-portrait-elin-720",
-      "bytes": 40338,
-      "sha256": "afae1045a5ce6171259eb567df91badeff6d2230b55d9f2da824ce22a94d1cfe"
+      "public_revision": "catalog-r2-portrait-elin-720",
+      "bytes": 19052,
+      "sha256": "87e9fee5b1f5625298165fef03cf305b95831fb9f98d526a17f010813d491f8a"
     },
     {
       "path": "assets/catalog/img/portrait-kaia-480.webp",
       "source": "Original RobbottX character portrait of Kaia (generated illustration, not a real person)",
       "license": "GPL-2.0-or-later",
-      "public_revision": "catalog-r1-portrait-kaia-480",
-      "bytes": 15220,
-      "sha256": "5aef93d7ff46421c385ce7d7942e80970a1beaacf5e0356fb0c951127722ceaf"
+      "public_revision": "catalog-r2-portrait-kaia-480",
+      "bytes": 7780,
+      "sha256": "0d55378df96af16ab9465f6c97c685606f0802cfe68908569e843b61ead7d9ba"
     },
     {
       "path": "assets/catalog/img/portrait-kaia-720.webp",
       "source": "Original RobbottX character portrait of Kaia (generated illustration, not a real person)",
       "license": "GPL-2.0-or-later",
-      "public_revision": "catalog-r1-portrait-kaia-720",
-      "bytes": 38396,
-      "sha256": "f8b1030682923db14be5a57c4daf5fa551c1830a1a2b21156f2b27ae6fc69705"
+      "public_revision": "catalog-r2-portrait-kaia-720",
+      "bytes": 13868,
+      "sha256": "d709f0d49bfeaeadcb5eec11dacd8bad555688dc33c60dee94041504961e0e77"
     },
     {
       "path": "assets/catalog/img/portrait-tavor-480.webp",
       "source": "Original RobbottX character portrait of Tavor (generated illustration, not a real person)",
       "license": "GPL-2.0-or-later",
-      "public_revision": "catalog-r1-portrait-tavor-480",
-      "bytes": 20046,
-      "sha256": "354e6948e586bd41469f3a92a72b185ed5e5b8e66e2e3defe905cdbd92c6e133"
+      "public_revision": "catalog-r2-portrait-tavor-480",
+      "bytes": 11924,
+      "sha256": "8d1f183fc74f9ca30807939abc82e3524c1e6a17356aa45a58465549592ee7c9"
     },
     {
       "path": "assets/catalog/img/portrait-tavor-720.webp",
       "source": "Original RobbottX character portrait of Tavor (generated illustration, not a real person)",
       "license": "GPL-2.0-or-later",
-      "public_revision": "catalog-r1-portrait-tavor-720",
-      "bytes": 47848,
-      "sha256": "285b0577f7645c04408ef96e65f8e2fe4c7c8093ac076441ed113b5eefabee3f"
+      "public_revision": "catalog-r2-portrait-tavor-720",
+      "bytes": 20786,
+      "sha256": "d7eefc4f1e163043503b40b2558bd41275d15fd00eb2eccd6830f08b7158f8a1"
+    },
+    {
+      "path": "assets/catalog/img/figure-elin-400.webp",
+      "source": "Original RobbottX character Elin, full length (generated illustration, not a real person)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-img-figure-elin-400",
+      "bytes": 8424,
+      "sha256": "564c8ef73544ca805d9a5ebcabed35d56c7f42b5cc270c558e281a867798c0b2"
+    },
+    {
+      "path": "assets/catalog/img/figure-elin-800.webp",
+      "source": "Original RobbottX character Elin, full length (generated illustration, not a real person)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-img-figure-elin-800",
+      "bytes": 26862,
+      "sha256": "3be0f3532f7439d5c136b5e8f4b48baf926e1f749d592adb397f882ba9391dff"
+    },
+    {
+      "path": "assets/catalog/img/figure-kaia-400.webp",
+      "source": "Original RobbottX character Kaia, full length (generated illustration, not a real person)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-img-figure-kaia-400",
+      "bytes": 7874,
+      "sha256": "98a5273f863adb8f43cd0c6f881be6e11c1610904af278d9418da86418bfa798"
+    },
+    {
+      "path": "assets/catalog/img/figure-kaia-800.webp",
+      "source": "Original RobbottX character Kaia, full length (generated illustration, not a real person)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-img-figure-kaia-800",
+      "bytes": 22426,
+      "sha256": "323378cf22340cedb3c50270ae51ef34d5e988b59b818ea0096f4cf6283442b7"
+    },
+    {
+      "path": "assets/catalog/img/figure-tavor-400.webp",
+      "source": "Original RobbottX character Tavor, full length (generated illustration, not a real person)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-img-figure-tavor-400",
+      "bytes": 11492,
+      "sha256": "5fdee6499f481868467700dc3981990b4e3b05821205b6187d2980fdced0fb35"
+    },
+    {
+      "path": "assets/catalog/img/figure-tavor-800.webp",
+      "source": "Original RobbottX character Tavor, full length (generated illustration, not a real person)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-img-figure-tavor-800",
+      "bytes": 31776,
+      "sha256": "77e5748b6aa3ea806b337dbf0da1d36bddf7768c10b6b96fceea762b0b5db015"
+    },
+    {
+      "path": "assets/catalog/img/og-parts-1200.jpg",
+      "source": "RobbottX share picture made from our own render and original character artwork",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-img-og-parts-1200",
+      "bytes": 62730,
+      "sha256": "ce67fa1aaf4e1dbb5fe511a0429f17d99931edae3b975679aaed81ea29b6c787"
+    },
+    {
+      "path": "assets/catalog/parts/61800-2rs1.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-61800-2rs1",
+      "bytes": 19386,
+      "sha256": "896921c0f114b3db6c7e831cd80153e90501184220e1032c6658a9f3bd2bea61"
+    },
+    {
+      "path": "assets/catalog/parts/61804-2rs1.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-61804-2rs1",
+      "bytes": 26748,
+      "sha256": "2ec87952f3f7437dac6db0983077717d8b3cf053289df6607ba28eac7d77595f"
+    },
+    {
+      "path": "assets/catalog/parts/683zz.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-683zz",
+      "bytes": 14828,
+      "sha256": "1386f2ed1faa23f76acfc81748b7c6d062090d976504e939663238178dd727d3"
+    },
+    {
+      "path": "assets/catalog/parts/684-2z.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-684-2z",
+      "bytes": 17636,
+      "sha256": "1afe3186192e57952e954de82c8a7c20fdaadb945433bab9321bde160ce18720"
+    },
+    {
+      "path": "assets/catalog/parts/bmi270.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-bmi270",
+      "bytes": 10736,
+      "sha256": "d08e4b5d2db7f1dbb8eecd5d4f6ad120b689c59a32a2c6512dc541f057f8d9da"
+    },
+    {
+      "path": "assets/catalog/parts/csd18540q5b.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-csd18540q5b",
+      "bytes": 10830,
+      "sha256": "ee813ad6b2bac99bd992f64eafd8ecdb2a57563290539667736fa8b0af8118ed"
+    },
+    {
+      "path": "assets/catalog/parts/ecoflex-00-30.webp",
+      "source": "Detail of the original RobbottX character Elin (generated illustration, not a real person)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-ecoflex-00-30",
+      "bytes": 17060,
+      "sha256": "58a72a739ceacf74effe3f65148c00c2f0fd3f8d5c5cf86ca2a7fe849206bc14"
+    },
+    {
+      "path": "assets/catalog/parts/iso-4762.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-iso-4762",
+      "bytes": 10462,
+      "sha256": "26b2abcb515e942f1e9c7805818b5a2f7eaf5eb0ad22463a4988428766a57e19"
+    },
+    {
+      "path": "assets/catalog/parts/max98357a.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-max98357a",
+      "bytes": 11930,
+      "sha256": "8b6d7532c13da49795f0be21f859b6e8a3f1dd75847a3d4ad11e68cbd847450e"
+    },
+    {
+      "path": "assets/catalog/parts/mr52zz.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-mr52zz",
+      "bytes": 17630,
+      "sha256": "f86ad9b0a29ada3ac7560140ee1690d995de2b1e99af42ca35be59200dc1b8d2"
+    },
+    {
+      "path": "assets/catalog/parts/sn74lvc2g241.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-sn74lvc2g241",
+      "bytes": 12426,
+      "sha256": "76e1124d57e026bb05191b072a85e5f0f447855a8348adce87bde182c2e153ff"
+    },
+    {
+      "path": "assets/catalog/parts/stm32g474ret6.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-stm32g474ret6",
+      "bytes": 32532,
+      "sha256": "e56f5c0a495c0652332d19df9f00817d495e7a59d6da4079dd90cea2ad082210"
+    },
+    {
+      "path": "assets/catalog/parts/t5848.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-t5848",
+      "bytes": 10794,
+      "sha256": "20b449ba612462e31297d0b85ff2b5e8ac46ec3c0fcc056ac2a1e65172ef777e"
+    },
+    {
+      "path": "assets/catalog/parts/tps56c215.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-tps56c215",
+      "bytes": 11790,
+      "sha256": "d2a8b5fd558496863dbf4c48ffb707040e94fef697f9e7e05b6fefd5ecadc300"
+    },
+    {
+      "path": "assets/catalog/parts/xc330-m288-t.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-xc330-m288-t",
+      "bytes": 13126,
+      "sha256": "8c5378d69dad555b8e0326bcde4daec9c5398316312f2ec71016197106d6bf97"
+    },
+    {
+      "path": "assets/catalog/parts/xl330-m288-t.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-xl330-m288-t",
+      "bytes": 15466,
+      "sha256": "ddda676e71615a96b8532614558353f0bbe1a62caa80ad0be85c65994822d615"
+    },
+    {
+      "path": "assets/catalog/parts/xm430-w350-t.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-xm430-w350-t",
+      "bytes": 17244,
+      "sha256": "5ebbbc6a74e35a82fdb9a3fa36d24bf8c85a8b315bd60d728b87e3ab0101887a"
+    },
+    {
+      "path": "assets/catalog/robot/face.webp",
+      "source": "Original RobbottX character Elin (generated illustration, not a real person)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-face",
+      "bytes": 92888,
+      "sha256": "6fff525ed9c1cc8b1f9724e5106f348309bf75fc98c06629dc6aeed38ae85668"
+    },
+    {
+      "path": "assets/catalog/robot/mech.webp",
+      "source": "Our own render of the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-mech",
+      "bytes": 66174,
+      "sha256": "ce95c76602c45bf8aa34eb60b939d8f06ecb1e217cb57ee79a5f9750d8653d82"
+    },
+    {
+      "path": "assets/catalog/robot/s01-a1.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-a1",
+      "bytes": 5262,
+      "sha256": "a7e6669d8def3bed48b1e170828ba9a085ed38501ec2fbd18798d7595e3fe5bb"
+    },
+    {
+      "path": "assets/catalog/robot/s01-a2.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-a2",
+      "bytes": 9158,
+      "sha256": "1de182ec074f04400c53effb38fd577f4e35658f5e4f32aad7f4a59b761779af"
+    },
+    {
+      "path": "assets/catalog/robot/s01-a3.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-a3",
+      "bytes": 12514,
+      "sha256": "d6cae5cba605cd4923b2bd95598951d1f9a8e8345574cad46bd637a8ecc5ece2"
+    },
+    {
+      "path": "assets/catalog/robot/s01-a4.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-a4",
+      "bytes": 8138,
+      "sha256": "a536ea919fdd2ea9d50c39a911ad4ac4aed96e34a2eba976a6fa57601b10a5e0"
+    },
+    {
+      "path": "assets/catalog/robot/s01-a5.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-a5",
+      "bytes": 4250,
+      "sha256": "832bb4a6b156679982bf44caf22d6ea56b80b24a43c422a34d2b68a5760562f2"
+    },
+    {
+      "path": "assets/catalog/robot/s01-a6.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-a6",
+      "bytes": 2274,
+      "sha256": "598e47f8676dce79d46c0abbc6bfb00986b52020b091a8458ce21aec879f723a"
+    },
+    {
+      "path": "assets/catalog/robot/s01-b1.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-b1",
+      "bytes": 14884,
+      "sha256": "b1269336552140c920d90be25130774a748bb73cd967c37ebdb61d522a392263"
+    },
+    {
+      "path": "assets/catalog/robot/s01-b10.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-b10",
+      "bytes": 6134,
+      "sha256": "2ebf7f2fbbd290571d2ec487ddde2de0dd4bdfd7dbdbe5cba9c0d064e5b8a516"
+    },
+    {
+      "path": "assets/catalog/robot/s01-b4.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-b4",
+      "bytes": 4012,
+      "sha256": "198eb08a2fd197fd53cd6c639430a0e1242fb91481ecf37bb5cfa5836569d5e4"
+    },
+    {
+      "path": "assets/catalog/robot/s01-b5.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-b5",
+      "bytes": 3666,
+      "sha256": "e3ac2cef5bba9c9e11160c322c397d9b7620d577ce8639d28c64d07d6f516e48"
+    },
+    {
+      "path": "assets/catalog/robot/s01-b6.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-b6",
+      "bytes": 4960,
+      "sha256": "21f8fffef647ae8f8354a6fa4c3c932404e42c19e8bed441be1e92ed0f30241e"
+    },
+    {
+      "path": "assets/catalog/robot/s01-b7.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-b7",
+      "bytes": 5364,
+      "sha256": "70e466cbfe47aa49cb5eda1e1aa8b575db2247b37e1a9ff226dcc42d1bed547b"
+    },
+    {
+      "path": "assets/catalog/robot/s01-b9.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-b9",
+      "bytes": 20734,
+      "sha256": "eebec1808c3859f9732b370190ad7905147b9c2b2d5329e8faf71e900e8004f4"
+    },
+    {
+      "path": "assets/catalog/robot/s01-c1.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-c1",
+      "bytes": 3776,
+      "sha256": "6ad943ac55537a8644e5ab93efd92e519f9976a1491c8a6851d4d9fcc227bf62"
+    },
+    {
+      "path": "assets/catalog/robot/s01-c11.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-c11",
+      "bytes": 2256,
+      "sha256": "fc84a080d58120d3ffd4cd723ec575bb28568a60919017ee7341f725e947fa89"
+    },
+    {
+      "path": "assets/catalog/robot/s01-c2.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-c2",
+      "bytes": 2744,
+      "sha256": "11981ae789288a64f644d073036349191ec50bd353aafe9de6fa334a8b59b359"
+    },
+    {
+      "path": "assets/catalog/robot/s01-c3.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-c3",
+      "bytes": 2506,
+      "sha256": "ce680f2f99c293d09f2549973794b2894003b922593e9305c883e0605ed3a19c"
+    },
+    {
+      "path": "assets/catalog/robot/s01-c4.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-c4",
+      "bytes": 3846,
+      "sha256": "898e075702f00cdd609889d175f94622a0c458ba29cb052f5dd457ae4e1e7f97"
+    },
+    {
+      "path": "assets/catalog/robot/s01-c5.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-c5",
+      "bytes": 3096,
+      "sha256": "af7a1a7c3faf05e1f61f39225352bbcf8c385b46bcd1e72f4f12e2ee1281d204"
+    },
+    {
+      "path": "assets/catalog/robot/s01-c6.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-c6",
+      "bytes": 3430,
+      "sha256": "455608e4e40aa7ac32a2c5403fa6ff963a2470a5bf3ef780c5b9910889391b59"
+    },
+    {
+      "path": "assets/catalog/robot/s01-c7.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-c7",
+      "bytes": 1804,
+      "sha256": "190ab309294b95b0ffafe9246f34489fcd668d64dc676a5cccbb03716af7e5d7"
+    },
+    {
+      "path": "assets/catalog/robot/s01-c8.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-c8",
+      "bytes": 2208,
+      "sha256": "e77d13465269f11e3e4635c4ba507b4d68adfbf4a04715a1595f08c6b6b2dbc3"
+    },
+    {
+      "path": "assets/catalog/robot/s01-c9.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-c9",
+      "bytes": 1838,
+      "sha256": "380cc09904da847c042019748f3f5f64ca606cb68c6e0b72739d62f10a5fe83b"
+    },
+    {
+      "path": "assets/catalog/robot/s01-d1.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-d1",
+      "bytes": 2772,
+      "sha256": "234ca8fa3ffee2efbe5ab6bf5005d39edfac5e9ac5801e515cb15f7de71fa10a"
+    },
+    {
+      "path": "assets/catalog/robot/s01-d2.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-d2",
+      "bytes": 1802,
+      "sha256": "1b674c23d788fa13a0531214324c1f6aaa13c0068770915b125500004965390d"
+    },
+    {
+      "path": "assets/catalog/robot/s01-d4.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-d4",
+      "bytes": 2580,
+      "sha256": "e0da061849cf2cfdb65b3d0d1e607aaec1cd697e199d810081ee51cb788d40e8"
+    },
+    {
+      "path": "assets/catalog/robot/s01-d5.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-d5",
+      "bytes": 2180,
+      "sha256": "7fadffc31c83992b5f49588abb8a08c7e92620983b63c014904823de47babcc0"
+    },
+    {
+      "path": "assets/catalog/robot/s01-d6.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-d6",
+      "bytes": 1894,
+      "sha256": "9aa6f1f239d89935de4f3bcc6818b0bc236df7a5f4e142975daf535babb4018d"
+    },
+    {
+      "path": "assets/catalog/robot/s01-d7.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-d7",
+      "bytes": 2406,
+      "sha256": "c41af1aa10ae87f490db89e8201c394a54b7e7c6cc86b114ce8932c4f5d84897"
+    },
+    {
+      "path": "assets/catalog/robot/s01-d8.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-d8",
+      "bytes": 2176,
+      "sha256": "01289d72bd0ed7fb8c1a8a294d0026a90b174a3452026dca50bda14e9f501b0d"
+    },
+    {
+      "path": "assets/catalog/robot/s01-d9.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-d9",
+      "bytes": 1882,
+      "sha256": "539cf44d89bd6d1cf601a520b848be74091d01a2127c95cdbf5249db24b543d6"
+    },
+    {
+      "path": "assets/catalog/robot/s01-e1.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-e1",
+      "bytes": 2962,
+      "sha256": "8371dff48a89161f9fb2966789ce6cf8ab1c3bf061169c058fa81c177e42ada7"
+    },
+    {
+      "path": "assets/catalog/robot/s01-e2.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-e2",
+      "bytes": 3042,
+      "sha256": "989727c7876933311d5fdf8d4f2c048e87370ca376ccbdb0785bac4b0df10774"
+    },
+    {
+      "path": "assets/catalog/robot/s01-e3.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-e3",
+      "bytes": 2660,
+      "sha256": "f3ed8eab55d31a78de3a99483084231fb8036b1791f5cca0a4927207a7fa6a2e"
+    },
+    {
+      "path": "assets/catalog/robot/s01-e4.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-e4",
+      "bytes": 1948,
+      "sha256": "b1000755432734fa617c76040627e554297ae1d286145ea0a98e963993766344"
+    },
+    {
+      "path": "assets/catalog/robot/s01-e5.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-e5",
+      "bytes": 1948,
+      "sha256": "6057d330356c7d4533a1e8758da4ccbf02786a67b0707a56e9e40f0c80083ab9"
+    },
+    {
+      "path": "assets/catalog/robot/s01-f1.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-f1",
+      "bytes": 2376,
+      "sha256": "3f0d31485a5906d987fa35ad5132fe869e192d840590cfa156104c7e5a08f9ff"
+    },
+    {
+      "path": "assets/catalog/robot/s01-f2.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-f2",
+      "bytes": 2702,
+      "sha256": "1773a4f4f5beaf88ca2dec3f9fa7d9fcdf103f07e619d2cb9df1ea6128affe2f"
+    },
+    {
+      "path": "assets/catalog/robot/s01-f3.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-f3",
+      "bytes": 1822,
+      "sha256": "fa6783f9c4dc79ffe61eefd402e94fa202d4e0456d5e35e94e399721cc2f262e"
+    },
+    {
+      "path": "assets/catalog/robot/s01-f4.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-f4",
+      "bytes": 1958,
+      "sha256": "685a60e4f0823ec6693814ef00f2f09af2afafb52bf8f70b2181561f4ec259bb"
+    },
+    {
+      "path": "assets/catalog/robot/s01-f5.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-f5",
+      "bytes": 2142,
+      "sha256": "9c19bab47587e04fd8f6f6936d0e354b71e3b6efb3fee291564b3fcc3665b238"
+    },
+    {
+      "path": "assets/catalog/robot/s01-g1.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-g1",
+      "bytes": 2180,
+      "sha256": "b1b5a9509d1726187179d056ee0a1d24424bfda322009a5b300a71bf457ddf7f"
+    },
+    {
+      "path": "assets/catalog/robot/s01-g2.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-g2",
+      "bytes": 3546,
+      "sha256": "3e22c36c26e51ca5c49621f9efdc1b0bbeed692b8721562bf2b5a7e1bdd8e6db"
+    },
+    {
+      "path": "assets/catalog/robot/s01-g3.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-g3",
+      "bytes": 2310,
+      "sha256": "81dd189b86d29fc683bf56c7376303dc2ad9c47ba9bce64572c22e8de6f5b99a"
+    },
+    {
+      "path": "assets/catalog/robot/s01-g4.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-g4",
+      "bytes": 2362,
+      "sha256": "6a45ce51efe0b2979d4c65b755de91d8aab444ea2032c059cd029f44db8063e5"
+    },
+    {
+      "path": "assets/catalog/robot/s01-g5.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-g5",
+      "bytes": 2702,
+      "sha256": "b1224e2a00a800e1fbcbe34188823cdf168d72a959860d7fae144fb75e58d7e8"
+    },
+    {
+      "path": "assets/catalog/robot/s01-g6.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-g6",
+      "bytes": 1916,
+      "sha256": "fed4fcf8dd43bff1f44f7061ad261bcda84d1a4c35856eb3920da6190b1d6201"
+    },
+    {
+      "path": "assets/catalog/robot/s01-g7.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-g7",
+      "bytes": 3030,
+      "sha256": "2720a7b261771b361bb7319d225934b858e8d2bcb7a3adf922feae8b938fbdf8"
+    },
+    {
+      "path": "assets/catalog/robot/s01-g8.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-g8",
+      "bytes": 2424,
+      "sha256": "61a5b3ede85ed63d1eeb156cd0bff18e6e7ed3fc80baa286b562132b79125c5e"
+    },
+    {
+      "path": "assets/catalog/robot/s01-h1.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-h1",
+      "bytes": 1672,
+      "sha256": "a76f14d72a4765e026fcff7bcbd157cd7c738b347d39319ea5c30623e86c9e9f"
+    },
+    {
+      "path": "assets/catalog/robot/s01-h2.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-h2",
+      "bytes": 2114,
+      "sha256": "aa31719519ceac049896bbd510f54f586e8857c29632d5aea211e2a73de29740"
+    },
+    {
+      "path": "assets/catalog/robot/s01-h3.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-h3",
+      "bytes": 2086,
+      "sha256": "0cdcae11a0bcbadc53829f04597c433a1f413842b607e2b2f28d34c7afe442d5"
+    },
+    {
+      "path": "assets/catalog/robot/s01-h4.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-h4",
+      "bytes": 1318,
+      "sha256": "71d2cb89b0086e8b3188282cfee0f7adf12ed8177c52b643594ab709e1482c37"
+    },
+    {
+      "path": "assets/catalog/robot/s01-h5.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-h5",
+      "bytes": 2214,
+      "sha256": "99a64ea65686b7da06983b98ae0dea0d2b60d90ab0f70f5887b002e5440e0311"
+    },
+    {
+      "path": "assets/catalog/robot/s01-h6.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-h6",
+      "bytes": 1930,
+      "sha256": "1935135c94a3f1f29d75fa15de88cf7d872eb9aa858afe75ddda197529f76610"
+    },
+    {
+      "path": "assets/catalog/robot/s01-j1.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-j1",
+      "bytes": 1324,
+      "sha256": "614731aa1b039dc0cef50d4f8b759280cabd8edd132b705dfeeafbb5a72e8b6e"
+    },
+    {
+      "path": "assets/catalog/robot/s01-j4.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-j4",
+      "bytes": 1354,
+      "sha256": "22c1304e99f722289caeb23757baecb9ab8cd4d7d2db8dd3c9d5b0fbcd2d7701"
+    },
+    {
+      "path": "assets/catalog/robot/s01-k1.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-k1",
+      "bytes": 1890,
+      "sha256": "2f272871b2d884762a3c5db4e9bcce3c5d1964fbe311dc2a9b5b984103d5f448"
+    },
+    {
+      "path": "assets/catalog/robot/s01-k2.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-k2",
+      "bytes": 1754,
+      "sha256": "46d2be929ed49d335229fdd8ef585b3547ae57c8a2fb246977c636a19e9776d4"
+    },
+    {
+      "path": "assets/catalog/robot/s01-k3.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-k3",
+      "bytes": 1426,
+      "sha256": "f94b67dbf3af949428729e222d3b318d221dff3bcc7f1a11cc22ed2180578dfd"
+    },
+    {
+      "path": "assets/catalog/robot/s01-k4.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-k4",
+      "bytes": 1336,
+      "sha256": "ab090e599ba59c8a592f59f7aa6782a6224f8dc2940f2595162d1713b1987229"
+    },
+    {
+      "path": "assets/catalog/robot/s01-k5.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-k5",
+      "bytes": 1298,
+      "sha256": "4388fa52b977917183bbfa260c464611bd83cdfbbbbad4c55721ffad382ff97f"
+    },
+    {
+      "path": "assets/catalog/robot/s01-k6.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-k6",
+      "bytes": 1628,
+      "sha256": "478bc4d74b9c5999306f273f3df65eadc56e24f2809cb9195ac84032d4e7b80c"
+    },
+    {
+      "path": "assets/catalog/robot/s01-k7.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-k7",
+      "bytes": 1334,
+      "sha256": "91bafff73194f760e9c4ae7101f1afe58d6ff3c8e7cf226c38833da56d8438c5"
+    },
+    {
+      "path": "assets/catalog/robot/s01-k8.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-k8",
+      "bytes": 1906,
+      "sha256": "5b42ed8acdf3f2f14cd327465706dfbb97deba944e1f5870dc58d07c4be3d97d"
+    },
+    {
+      "path": "assets/catalog/robot/s01-l1.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-l1",
+      "bytes": 5398,
+      "sha256": "75c70ef44dd3862af42587b65e47347e5790272bef097e58542b5dd1bc51f5aa"
+    },
+    {
+      "path": "assets/catalog/robot/s01-l2.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-l2",
+      "bytes": 1562,
+      "sha256": "275b6e864a79b0fdecc2446e4b37408d457918b6120ee10e41c42c7285fdd84c"
+    },
+    {
+      "path": "assets/catalog/robot/s01-l3.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-l3",
+      "bytes": 1516,
+      "sha256": "ee7c73191090fafb9018bde18b2d8ec678e8438e00e41f0dcf42f64ea5ce191b"
+    },
+    {
+      "path": "assets/catalog/robot/s01-l4.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-l4",
+      "bytes": 4050,
+      "sha256": "00da6d4eccef4dc006794d709bf4a93965f5d0f285cffbcde8fcc18c6855b774"
+    },
+    {
+      "path": "assets/catalog/robot/s01-l6.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-l6",
+      "bytes": 1822,
+      "sha256": "48e47b34dacdf1d771dd12e74e5cadfb392ff91aa968b1c1757ac3414438efe5"
+    },
+    {
+      "path": "assets/catalog/robot/s01-l7.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-l7",
+      "bytes": 2814,
+      "sha256": "7b7dac966e9726b54103c9ed4ea20c285bf8630e7dce646ab74a187e307634b6"
+    },
+    {
+      "path": "assets/catalog/robot/s01-l8.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-l8",
+      "bytes": 2198,
+      "sha256": "61ca65f2d051525c8a30e40b3dcf45e159cb1e809023a0346b14e16bf6f3f4d7"
+    },
+    {
+      "path": "assets/catalog/robot/s01-m1.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-m1",
+      "bytes": 16512,
+      "sha256": "e288b4e833cdadd7100b7d1a0a428aa3f06842c68bfbc874a770657addf45d30"
+    },
+    {
+      "path": "assets/catalog/robot/s01-m10.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-m10",
+      "bytes": 1938,
+      "sha256": "429720d4c6cfe7699b98afb5d7847c906e2ea9fade3223817d6e531ca96630a9"
+    },
+    {
+      "path": "assets/catalog/robot/s01-m2.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-m2",
+      "bytes": 7952,
+      "sha256": "49d6e0f2208a9b97af1159f474867dc65cb8614df7dcdd8ba354009293649df4"
+    },
+    {
+      "path": "assets/catalog/robot/s01-m3.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-m3",
+      "bytes": 6636,
+      "sha256": "f25143f9ddd40aea0b04a29bb68967ee156b18ed22acb5984d5c2d989004f53c"
+    },
+    {
+      "path": "assets/catalog/robot/s01-m4.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-m4",
+      "bytes": 3758,
+      "sha256": "bacfa3e9150c73bcff728a94aa3fb383e37e4abba406b645ca9bfe38484d1490"
+    },
+    {
+      "path": "assets/catalog/robot/s01-m5.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-m5",
+      "bytes": 6498,
+      "sha256": "5fa4fdc63f884e5a7dd2dae74d6da0c7da6bbbc8ad2595ebe5507b98b3d644c4"
+    },
+    {
+      "path": "assets/catalog/robot/s01-m6.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-m6",
+      "bytes": 3828,
+      "sha256": "45b0df64914730aaaecca2e03ab5b24027890c28c1c9cca7f1040fca203252e5"
+    },
+    {
+      "path": "assets/catalog/robot/s01-m7.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-m7",
+      "bytes": 4858,
+      "sha256": "1fc758a8b8831cd0f3b35f36d886433ab17ab445993a88cb8c4f6726e9b747e3"
+    },
+    {
+      "path": "assets/catalog/robot/s01-m8.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-m8",
+      "bytes": 6772,
+      "sha256": "ee3198d9f900db6814b74c5bf9f237e8c3b7b22e5703f5529bf4a76e212d0bca"
+    },
+    {
+      "path": "assets/catalog/robot/s01-m9.webp",
+      "source": "Our own render of one line of Elin's parts list, from the RobbottX head model",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-robot-s01-m9",
+      "bytes": 3436,
+      "sha256": "0686a296e6b8977b08ac362f270884e379fd75a669000cfaba1fdf37156975bf"
     }
   ],
   "note": "The interactive system geometry, interface code, catalog pictures and concept artwork are original RobbottX release assets. No third-party robot model, CAD file, external font, or runtime library is included in the package. Catalog pages load IBM Plex fonts from Google Fonts and the three.js library from jsDelivr when they are viewed; the 3D model files are served from the site's uploads folder."

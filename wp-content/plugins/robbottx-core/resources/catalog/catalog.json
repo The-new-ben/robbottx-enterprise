@@ -9,9 +9,9 @@
   "mass_g": 2314.8,
   "motors": 24,
   "truth": {
-   "maker": 197,
+   "maker": 201,
    "design": 26,
-   "verify": 295,
+   "verify": 291,
    "illustration": 3
   }
  },
@@ -136,7 +136,8 @@
    "truth": "design",
    "dims": "110 x 120 x 6.0 (drawn size)",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.A2",
@@ -148,7 +149,8 @@
    "truth": "design",
    "dims": "148 x 134 x 210, 2.5 wall, follows Elin's head",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.A3",
@@ -160,7 +162,8 @@
    "truth": "design",
    "dims": "143 x 96 x 171, 2.0 wall",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.A4",
@@ -172,7 +175,8 @@
    "truth": "verify",
    "dims": "OD 4.6 x 5.7",
    "source": "under each shell screw",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.A5",
@@ -184,7 +188,8 @@
    "truth": "verify",
    "dims": "OD 3.5 x 4",
    "source": "under each M2.5 screw",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.A6",
@@ -196,7 +201,34 @@
    "truth": "maker",
    "dims": "D3 x 10",
    "source": "ISO 8734",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     45.7,
+     12.8
+    ],
+    [
+     29.5,
+     33.5
+    ],
+    [
+     62.5,
+     13.2
+    ],
+    [
+     37.3,
+     52.1
+    ],
+    [
+     61.1,
+     51.5
+    ],
+    [
+     68.1,
+     33.4
+    ]
+   ]
   },
   {
    "id": "S01.B1",
@@ -208,7 +240,8 @@
    "truth": "illustration",
    "dims": "2.0 average wall (B3)",
    "source": "Shape and colour generated from three illustration images of Elin; the 2 mm silicone wall is our design.",
-   "page": ""
+   "page": "ecoflex-00-30",
+   "on": 1
   },
   {
    "id": "S01.B2",
@@ -220,7 +253,8 @@
    "truth": "none",
    "dims": "",
    "source": "a consumable mixed into the skin material, not a separate object",
-   "page": ""
+   "page": "",
+   "on": 0
   },
   {
    "id": "S01.B3",
@@ -232,7 +266,8 @@
    "truth": "none",
    "dims": "",
    "source": "a specification, applied as the 2.0 mm skin wall (3-5 mm at nose, chin, lip rims not yet modelled)",
-   "page": ""
+   "page": "",
+   "on": 0
   },
   {
    "id": "S01.B4",
@@ -244,7 +279,8 @@
    "truth": "verify",
    "dims": "D3 x 2",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.B5",
@@ -256,7 +292,8 @@
    "truth": "verify",
    "dims": "D3 x 1",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.B6",
@@ -268,7 +305,8 @@
    "truth": "verify",
    "dims": "6 x 6 x 0.3",
    "source": "cast into the skin from the back",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.B7",
@@ -280,7 +318,8 @@
    "truth": "design",
    "dims": "OD 120, 4 radial, 4 high",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.B8",
@@ -292,7 +331,8 @@
    "truth": "none",
    "dims": "",
    "source": "tooling, not part of the head (kept in the tree as tooling)",
-   "page": ""
+   "page": "",
+   "on": 0
   },
   {
    "id": "S01.B9",
@@ -304,7 +344,8 @@
    "truth": "illustration",
    "dims": "follows the skull",
    "source": "Split from the generated head by colour; fibre and cap are not chosen.",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.B10",
@@ -316,7 +357,8 @@
    "truth": "illustration",
    "dims": "about 118 wide, 90 high, 2.5 wall, 96 ribs, 22 mm fold",
    "source": "Colour taken from Elin's own sweater; knit pattern modelled at 1.3 mm a course.",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.C1",
@@ -328,7 +370,8 @@
    "truth": "maker",
    "dims": "20.0x34.0x26.0",
    "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
-   "page": "xl330-m288-t"
+   "page": "xl330-m288-t",
+   "on": 1
   },
   {
    "id": "S01.C2",
@@ -340,7 +383,8 @@
    "truth": "maker",
    "dims": "20.0x34.0x26.0",
    "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
-   "page": "xl330-m288-t"
+   "page": "xl330-m288-t",
+   "on": 1
   },
   {
    "id": "S01.C3",
@@ -352,7 +396,8 @@
    "truth": "maker",
    "dims": "20.0x34.0x26.0",
    "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
-   "page": "xl330-m288-t"
+   "page": "xl330-m288-t",
+   "on": 1
   },
   {
    "id": "S01.C4",
@@ -364,7 +409,8 @@
    "truth": "maker",
    "dims": "20.0x34.0x26.0",
    "source": "ROBOTIS e-manual (XC330-M288-T), read 21 Dec 2026: 20 x 34 x 26 mm, 23 g",
-   "page": "xc330-m288-t"
+   "page": "xc330-m288-t",
+   "on": 1
   },
   {
    "id": "S01.C5",
@@ -376,7 +422,14 @@
    "truth": "verify",
    "dims": "D0.5 x 72 shown (about 4 m in total)",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     55.8,
+     23.9
+    ]
+   ]
   },
   {
    "id": "S01.C6",
@@ -388,7 +441,14 @@
    "truth": "verify",
    "dims": "OD 2.0 x 70 shown",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     55.8,
+     23.9
+    ]
+   ]
   },
   {
    "id": "S01.C7",
@@ -400,7 +460,26 @@
    "truth": "verify",
    "dims": "D2 x 4",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     57.2,
+     20.4
+    ],
+    [
+     50.4,
+     20.3
+    ],
+    [
+     70.2,
+     20.5
+    ],
+    [
+     64.1,
+     20.5
+    ]
+   ]
   },
   {
    "id": "S01.C8",
@@ -412,7 +491,26 @@
    "truth": "verify",
    "dims": "ball D5, M2 thread",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     38.4,
+     40.6
+    ],
+    [
+     41.3,
+     48.8
+    ],
+    [
+     66.5,
+     48.2
+    ],
+    [
+     69.3,
+     40.2
+    ]
+   ]
   },
   {
    "id": "S01.C9",
@@ -424,7 +522,18 @@
    "truth": "verify",
    "dims": "M2 x 30 shown",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     70.2,
+     44.3
+    ],
+    [
+     41.9,
+     44.6
+    ]
+   ]
   },
   {
    "id": "S01.C10",
@@ -436,7 +545,8 @@
    "truth": "none",
    "dims": "",
    "source": "modelled as the horn on each servo (tagged with the servo's line); idlers not modelled",
-   "page": ""
+   "page": "",
+   "on": 0
   },
   {
    "id": "S01.C11",
@@ -448,7 +558,26 @@
    "truth": "verify",
    "dims": "OD 6, ID 2.5, 3 long",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     40.9,
+     28.0
+    ],
+    [
+     47.5,
+     28.0
+    ],
+    [
+     54.1,
+     28.0
+    ],
+    [
+     60.4,
+     28.1
+    ]
+   ]
   },
   {
    "id": "S01.D1",
@@ -460,7 +589,8 @@
    "truth": "design",
    "dims": "D24",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.D2",
@@ -472,7 +602,18 @@
    "truth": "verify",
    "dims": "8.5 x 12 x 8.5 (not from data sheet)",
    "source": "D2: fit inside a 24 mm eye not verified",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     47.9,
+     39.1
+    ],
+    [
+     66.1,
+     38.8
+    ]
+   ]
   },
   {
    "id": "S01.D3",
@@ -484,7 +625,8 @@
    "truth": "none",
    "dims": "",
    "source": "built into the D2 camera module, no extra part",
-   "page": ""
+   "page": "",
+   "on": 0
   },
   {
    "id": "S01.D4",
@@ -496,7 +638,8 @@
    "truth": "maker",
    "dims": "20.0x34.0x26.0",
    "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
-   "page": "xl330-m288-t"
+   "page": "xl330-m288-t",
+   "on": 1
   },
   {
    "id": "S01.D5",
@@ -508,19 +651,39 @@
    "truth": "maker",
    "dims": "20.0x34.0x26.0",
    "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
-   "page": "xl330-m288-t"
+   "page": "xl330-m288-t",
+   "on": 1
   },
   {
    "id": "S01.D6",
    "group": "D",
    "name": "Bearing 683ZZ",
-   "pn": "683ZZ (maker open)",
+   "pn": "NSK 683AZZ (683ZZ)",
    "qty": 4,
    "mass_g": 2.14,
    "truth": "maker",
    "dims": "3 x 7 x 3",
-   "source": "683ZZ = 3 x 7 x 3 mm",
-   "page": ""
+   "source": "nsk.com 683AZZ page (NSK's name for the 683ZZ size): 3 x 7 x 3 mm, shields both sides, 0.45 g. Read 21 Dec 2026.",
+   "page": "683zz",
+   "on": 1,
+   "s": [
+    [
+     48.9,
+     43.9
+    ],
+    [
+     48.9,
+     34.4
+    ],
+    [
+     67.2,
+     43.5
+    ],
+    [
+     67.3,
+     34.3
+    ]
+   ]
   },
   {
    "id": "S01.D7",
@@ -532,7 +695,18 @@
    "truth": "verify",
    "dims": "ball D5",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     47.9,
+     43.7
+    ],
+    [
+     66.1,
+     43.5
+    ]
+   ]
   },
   {
    "id": "S01.D8",
@@ -544,7 +718,8 @@
    "truth": "design",
    "dims": "30 x 6 x 32",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.D9",
@@ -556,7 +731,8 @@
    "truth": "verify",
    "dims": "8 x 0.2 x 60 shown",
    "source": "D9 (L5 is the same cable)",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.E1",
@@ -568,7 +744,8 @@
    "truth": "maker",
    "dims": "20.0x34.0x26.0",
    "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
-   "page": "xl330-m288-t"
+   "page": "xl330-m288-t",
+   "on": 1
   },
   {
    "id": "S01.E2",
@@ -580,7 +757,8 @@
    "truth": "maker",
    "dims": "20.0x34.0x26.0",
    "source": "ROBOTIS e-manual (XL330-M288): 20x34x26 mm",
-   "page": "xl330-m288-t"
+   "page": "xl330-m288-t",
+   "on": 1
   },
   {
    "id": "S01.E3",
@@ -592,19 +770,53 @@
    "truth": "design",
    "dims": "R12.9 shell, 0.6 wall",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     51.7,
+     39.2
+    ],
+    [
+     70.2,
+     37.0
+    ],
+    [
+     70.2,
+     41.2
+    ]
+   ]
   },
   {
    "id": "S01.E4",
    "group": "E",
    "name": "Bearing MR52ZZ",
-   "pn": "MR52ZZ (maker open)",
+   "pn": "NSK MR52BZZ (MR52ZZ)",
    "qty": 4,
    "mass_g": 0.99,
    "truth": "maker",
    "dims": "2 x 5 x 2.5",
-   "source": "MR52ZZ = 2 x 5 x 2.5 mm",
-   "page": ""
+   "source": "nsk.com MR52BZZ page (NSK's name for the MR52ZZ size): 2 x 5 x 2.5 mm, shields both sides, 0.23 g. Read 21 Dec 2026.",
+   "page": "mr52zz",
+   "on": 1,
+   "s": [
+    [
+     46.5,
+     39.2
+    ],
+    [
+     54.8,
+     39.1
+    ],
+    [
+     65.1,
+     39.0
+    ],
+    [
+     73.0,
+     39.0
+    ]
+   ]
   },
   {
    "id": "S01.E5",
@@ -616,7 +828,18 @@
    "truth": "verify",
    "dims": "ball D5",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     43.6,
+     30.7
+    ],
+    [
+     70.0,
+     30.7
+    ]
+   ]
   },
   {
    "id": "S01.F1",
@@ -628,7 +851,8 @@
    "truth": "maker",
    "dims": "28.5x46.5x34.0",
    "source": "ROBOTIS e-manual (XM430-W350): 28.5x46.5x34 mm",
-   "page": "xm430-w350-t"
+   "page": "xm430-w350-t",
+   "on": 1
   },
   {
    "id": "S01.F2",
@@ -640,7 +864,8 @@
    "truth": "design",
    "dims": "90 x 70 x 8.0 (drawn size)",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.F3",
@@ -652,19 +877,41 @@
    "truth": "maker",
    "dims": "4 x 9 x 4",
    "source": "skf.com 638/4-2Z product page (SKF's name for the 684-2Z size): 4 x 9 x 4 mm, shields both sides. Read 21 Dec 2026.",
-   "page": "684-2z"
+   "page": "684-2z",
+   "on": 1,
+   "s": [
+    [
+     38.7,
+     58.8
+    ],
+    [
+     61.1,
+     57.9
+    ]
+   ]
   },
   {
    "id": "S01.F4",
    "group": "F",
    "name": "Shoulder screw, 4 mm shoulder",
-   "pn": "Maker not chosen",
+   "pn": "Ganter ISO 7379-4-M3 (shoulder length open)",
    "qty": 2,
    "mass_g": 3.66,
    "truth": "verify",
    "dims": "head D8 x 4.5, shank M4 x 10",
-   "source": "Not ISO 7379: the ISO 7379 table (fasteners.eu, read 21 Dec 2026) starts at a 6 mm shoulder with an M5 thread, so a 4 mm shoulder screw is a maker's own part, still to choose. Head D8 x 4.5 and M4 x 10 in the model are placeholders.",
-   "page": ""
+   "source": "Maker chosen 21 Dec 2026: Ganter ISO 7379 shoulder screw, steel, property class 12.9, blackened, shoulder ground (ganternorm.com product page, read 21 Dec 2026). Size 4-M3: 4 mm shoulder, M3 thread 7 mm long, head 7 mm across and 3 mm high, 2 mm hex key. Ganter notes that 4-M3 is not in the official ISO 7379 sheet, which starts at M5. Shoulder lengths offered: 4 to 30 mm (order number ISO 7379-4-M3-length); ours is set when the 3D model is rebuilt. The model still shows a placeholder head D8 x 4.5 and an M4 thread.",
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     39.4,
+     58.7
+    ],
+    [
+     59.2,
+     57.9
+    ]
+   ]
   },
   {
    "id": "S01.F5",
@@ -676,7 +923,8 @@
    "truth": "design",
    "dims": "arch R24, 8 thick",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.F6",
@@ -688,7 +936,8 @@
    "truth": "none",
    "dims": "",
    "source": "not decided (empty in the tree on purpose)",
-   "page": ""
+   "page": "",
+   "on": 0
   },
   {
    "id": "S01.G1",
@@ -700,7 +949,8 @@
    "truth": "maker",
    "dims": "28.5x46.5x34.0",
    "source": "ROBOTIS e-manual (XM430-W350): 28.5x46.5x34 mm",
-   "page": "xm430-w350-t"
+   "page": "xm430-w350-t",
+   "on": 1
   },
   {
    "id": "S01.G2",
@@ -712,7 +962,8 @@
    "truth": "maker",
    "dims": "28.5x46.5x34.0",
    "source": "ROBOTIS e-manual (XM430-W350): 28.5x46.5x34 mm",
-   "page": "xm430-w350-t"
+   "page": "xm430-w350-t",
+   "on": 1
   },
   {
    "id": "S01.G3",
@@ -724,7 +975,8 @@
    "truth": "maker",
    "dims": "20 x 32 x 7",
    "source": "skf.com 61804-2RS1 product page: 20 x 32 x 7 mm, contact seals both sides. Read 21 Dec 2026.",
-   "page": "61804-2rs1"
+   "page": "61804-2rs1",
+   "on": 1
   },
   {
    "id": "S01.G4",
@@ -736,7 +988,18 @@
    "truth": "maker",
    "dims": "10 x 19 x 5",
    "source": "skf.com 61800-2RS1 product page: 10 x 19 x 5 mm, contact seals both sides. Read 21 Dec 2026.",
-   "page": "61800-2rs1"
+   "page": "61800-2rs1",
+   "on": 1,
+   "s": [
+    [
+     44.8,
+     77.8
+    ],
+    [
+     52.5,
+     77.4
+    ]
+   ]
   },
   {
    "id": "S01.G5",
@@ -748,7 +1011,8 @@
    "truth": "verify",
    "dims": "D24 pitch cone, 6 face",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.G6",
@@ -760,7 +1024,18 @@
    "truth": "verify",
    "dims": "D8 x 25 (wire shown as frame)",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     39.1,
+     76.8
+    ],
+    [
+     49.8,
+     76.1
+    ]
+   ]
   },
   {
    "id": "S01.G7",
@@ -772,7 +1047,8 @@
    "truth": "design",
    "dims": "OD 96, ID 80, H 22",
    "source": "G7 + Elin identity cue",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.G8",
@@ -784,19 +1060,65 @@
    "truth": "verify",
    "dims": "6 x 6 x 4",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     34.6,
+     83.8
+    ],
+    [
+     37.3,
+     75.2
+    ],
+    [
+     45.4,
+     84.3
+    ],
+    [
+     55.9,
+     82.2
+    ],
+    [
+     45.4,
+     70.3
+    ],
+    [
+     53.4,
+     74.2
+    ]
+   ]
   },
   {
    "id": "S01.H1",
    "group": "H",
-   "name": "MEMS microphone ICS-43434",
-   "pn": "TDK ICS-43434",
+   "name": "MEMS microphone T5848",
+   "pn": "TDK T5848",
    "qty": 4,
    "mass_g": 0.07,
-   "truth": "verify",
+   "truth": "maker",
    "dims": "3.5 x 2.65 x 0.98",
-   "source": "TDK lists the part as end of life; a current successor is needed before this line is final.",
-   "page": ""
+   "source": "Successor chosen 21 Dec 2026: TDK lists the ICS-43434 as end of life, and its current I2S microphone, the T5848 (data sheet read 21 Dec 2026), has the same 3.5 x 2.65 x 0.98 mm outline but runs at 1.8 V with 8 pins. The head board therefore gets a TI TLV77518PDBVR 1.8 V regulator, a TI TXU0204PWR level shifter and a 100 kOhm pull-down on each microphone data line (the shifter's own pull-downs are 5 MOhm). The 3D model still carries the old part's name.",
+   "page": "t5848",
+   "on": 1,
+   "s": [
+    [
+     34.6,
+     19.8
+    ],
+    [
+     31.2,
+     38.5
+    ],
+    [
+     62.1,
+     20.5
+    ],
+    [
+     65.7,
+     38.5
+    ]
+   ]
   },
   {
    "id": "S01.H2",
@@ -807,8 +1129,27 @@
    "mass_g": 0.74,
    "truth": "design",
    "dims": "10 x 10 x 1.0",
-   "source": "",
-   "page": ""
+   "source": "Each carrier holds one T5848 and the 0.1 µF X7R supply capacitor TDK asks for at its VDD pin (data sheet page 10, read 21 Dec 2026). LR goes to ground on two carriers (left channel) and to 1.8 V on the other two (right channel).",
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     31.0,
+     38.7
+    ],
+    [
+     34.1,
+     20.0
+    ],
+    [
+     61.5,
+     20.4
+    ],
+    [
+     65.0,
+     38.4
+    ]
+   ]
   },
   {
    "id": "S01.H3",
@@ -820,7 +1161,26 @@
    "truth": "verify",
    "dims": "D6 x 0.5",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     32.4,
+     38.8
+    ],
+    [
+     35.1,
+     19.9
+    ],
+    [
+     62.7,
+     20.3
+    ],
+    [
+     65.5,
+     38.4
+    ]
+   ]
   },
   {
    "id": "S01.H4",
@@ -832,7 +1192,14 @@
    "truth": "maker",
    "dims": "3.0 x 3.0 x 0.75",
    "source": "analog.com MAX98357A product page: 16-lead TQFN 3 x 3 x 0.75 mm, ordering code MAX98357AETE+T. Read 21 Dec 2026.",
-   "page": "max98357a"
+   "page": "max98357a",
+   "on": 1,
+   "s": [
+    [
+     43.5,
+     48.5
+    ]
+   ]
   },
   {
    "id": "S01.H5",
@@ -844,7 +1211,8 @@
    "truth": "design",
    "dims": "D28 x 12",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.H6",
@@ -856,7 +1224,8 @@
    "truth": "design",
    "dims": "34 x 14 x 34",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.J1",
@@ -868,7 +1237,14 @@
    "truth": "maker",
    "dims": "2.5 x 3.0 x 0.83 (14-pin LGA)",
    "source": "bosch-sensortec.com BMI270 page: 2.5 x 3.0 mm, 14-pin LGA, 0.83 mm high. Read 7 Dec 2026.",
-   "page": "bmi270"
+   "page": "bmi270",
+   "on": 1,
+   "s": [
+    [
+     43.6,
+     33.9
+    ]
+   ]
   },
   {
    "id": "S01.J2",
@@ -880,7 +1256,8 @@
    "truth": "none",
    "dims": "",
    "source": "inside each ROBOTIS servo (manufacturer spec), no extra part",
-   "page": ""
+   "page": "",
+   "on": 0
   },
   {
    "id": "S01.J3",
@@ -892,7 +1269,8 @@
    "truth": "none",
    "dims": "",
    "source": "optional, 0-1, not fitted in this model",
-   "page": ""
+   "page": "",
+   "on": 0
   },
   {
    "id": "S01.J4",
@@ -904,7 +1282,18 @@
    "truth": "verify",
    "dims": "1.6 x 0.8 x 0.8",
    "source": "0603 body nominal",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     57.9,
+     32.5
+    ],
+    [
+     41.3,
+     32.5
+    ]
+   ]
   },
   {
    "id": "S01.K1",
@@ -916,7 +1305,8 @@
    "truth": "design",
    "dims": "70 x 1.6 x 55",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.K2",
@@ -928,7 +1318,14 @@
    "truth": "maker",
    "dims": "LQFP64 body 10 x 10 x 1.4 (leads about 12 x 12, not read)",
    "source": "st.com STM32G474RE product page, ordering table: LQFP64 10 x 10 x 1.4 mm. Read 7 Dec 2026.",
-   "page": "stm32g474ret6"
+   "page": "stm32g474ret6",
+   "on": 1,
+   "s": [
+    [
+     49.8,
+     37.3
+    ]
+   ]
   },
   {
    "id": "S01.K3",
@@ -940,7 +1337,18 @@
    "truth": "verify",
    "dims": "2.3 x 2.0 x 0.9",
    "source": "Package chosen 21 Dec 2026: VSSOP (DCU), SN74LVC2G241DCUR. ti.com lists the package as 2 x 3.1 mm; the model body (2.3 x 2.0 mm) is still to check against the data sheet drawing.",
-   "page": "sn74lvc2g241"
+   "page": "sn74lvc2g241",
+   "on": 1,
+   "s": [
+    [
+     46.5,
+     33.5
+    ],
+    [
+     52.9,
+     33.5
+    ]
+   ]
   },
   {
    "id": "S01.K4",
@@ -952,7 +1360,14 @@
    "truth": "maker",
    "dims": "3.5 x 3.5 (RNN QFN-18)",
    "source": "ti.com TPS56C215 data sheet (HTML), rev H: 3.5 x 3.5 mm HotRod QFN, 18 pins. Read 7 Dec 2026.",
-   "page": "tps56c215"
+   "page": "tps56c215",
+   "on": 1,
+   "s": [
+    [
+     55.8,
+     41.7
+    ]
+   ]
   },
   {
    "id": "S01.K5",
@@ -964,7 +1379,14 @@
    "truth": "verify",
    "dims": "2.0 x 2.0 x 0.8",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     52.8,
+     40.5
+    ]
+   ]
   },
   {
    "id": "S01.K6",
@@ -976,7 +1398,18 @@
    "truth": "maker",
    "dims": "5 x 6 (SON)",
    "source": "ti.com CSD18540Q5B page: 60 V N-channel, SON 5 x 6 mm. Read 7 Dec 2026.",
-   "page": "csd18540q5b"
+   "page": "csd18540q5b",
+   "on": 1,
+   "s": [
+    [
+     47.6,
+     43.4
+    ],
+    [
+     52.1,
+     43.3
+    ]
+   ]
   },
   {
    "id": "S01.K7",
@@ -988,7 +1421,14 @@
    "truth": "verify",
    "dims": "6.1 x 2.6 x 2.6",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     42.0,
+     40.5
+    ]
+   ]
   },
   {
    "id": "S01.K8",
@@ -1000,7 +1440,18 @@
    "truth": "verify",
    "dims": "D6.3 x 7.7",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     43.3,
+     44.6
+    ],
+    [
+     56.5,
+     44.3
+    ]
+   ]
   },
   {
    "id": "S01.K9",
@@ -1012,7 +1463,8 @@
    "truth": "none",
    "dims": "",
    "source": "open question 0-1: compute in the head or cameras streamed down the neck",
-   "page": ""
+   "page": "",
+   "on": 0
   },
   {
    "id": "S01.K10",
@@ -1024,7 +1476,8 @@
    "truth": "none",
    "dims": "",
    "source": "inside each servo, not sourced separately",
-   "page": ""
+   "page": "",
+   "on": 0
   },
   {
    "id": "S01.K11",
@@ -1036,7 +1489,8 @@
    "truth": "none",
    "dims": "",
    "source": "quantity 0 in this design",
-   "page": ""
+   "page": "",
+   "on": 0
   },
   {
    "id": "S01.L1",
@@ -1048,7 +1502,34 @@
    "truth": "verify",
    "dims": "D3 x 80 shown",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     48.6,
+     64.8
+    ],
+    [
+     46.7,
+     74.6
+    ],
+    [
+     60.5,
+     38.4
+    ],
+    [
+     29.2,
+     38.7
+    ],
+    [
+     52.9,
+     23.2
+    ],
+    [
+     36.7,
+     23.0
+    ]
+   ]
   },
   {
    "id": "S01.L2",
@@ -1060,7 +1541,14 @@
    "truth": "verify",
    "dims": "10 x 9.6 x 9.9",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     41.7,
+     61.4
+    ]
+   ]
   },
   {
    "id": "S01.L3",
@@ -1072,7 +1560,14 @@
    "truth": "verify",
    "dims": "12 x 8 x 6",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     47.3,
+     61.1
+    ]
+   ]
   },
   {
    "id": "S01.L4",
@@ -1083,8 +1578,23 @@
    "mass_g": 2.42,
    "truth": "verify",
    "dims": "D2.5 x 60 shown",
-   "source": "",
-   "page": ""
+   "source": "Five wires per microphone since the T5848 choice of 21 Dec 2026: 1.8 V, ground, clock, word select and data. Its wake output and threshold input stay unconnected, which the data sheet allows when acoustic activity detect is not used (page 10). The JST GH part number is not checked yet.",
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     44.9,
+     26.7
+    ],
+    [
+     34.9,
+     38.6
+    ],
+    [
+     56.2,
+     38.4
+    ]
+   ]
   },
   {
    "id": "S01.L5",
@@ -1096,7 +1606,8 @@
    "truth": "none",
    "dims": "",
    "source": "the same cable as D9, counted once there",
-   "page": ""
+   "page": "",
+   "on": 0
   },
   {
    "id": "S01.L6",
@@ -1108,7 +1619,14 @@
    "truth": "verify",
    "dims": "D1.8 x 90 shown",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     37.0,
+     51.4
+    ]
+   ]
   },
   {
    "id": "S01.L7",
@@ -1120,7 +1638,8 @@
    "truth": "design",
    "dims": "loop R30, cable bundle D5",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.L8",
@@ -1132,7 +1651,34 @@
    "truth": "verify",
    "dims": "6 x 3 x 4",
    "source": "",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     34.9,
+     48.9
+    ],
+    [
+     32.0,
+     28.1
+    ],
+    [
+     44.2,
+     58.7
+    ],
+    [
+     42.9,
+     18.0
+    ],
+    [
+     54.3,
+     48.3
+    ],
+    [
+     53.4,
+     28.2
+    ]
+   ]
   },
   {
    "id": "S01.M1",
@@ -1144,7 +1690,8 @@
    "truth": "verify",
    "dims": "head D3.8 x 2, M2 x 6",
    "source": "4 per servo on the side holes; size per ROBOTIS drawing to confirm",
-   "page": ""
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.M2",
@@ -1155,8 +1702,9 @@
    "mass_g": 33.44,
    "truth": "maker",
    "dims": "head D5.5 x 3, M3 x 8",
-   "source": "ISO 4762 nominal; placed by our design rule (; part per ISO standard",
-   "page": "iso-4762"
+   "source": "ISO 4762 nominal; placed by our design rule on the fitted outline; part per ISO standard",
+   "page": "iso-4762",
+   "on": 1
   },
   {
    "id": "S01.M3",
@@ -1167,8 +1715,9 @@
    "mass_g": 20.5,
    "truth": "maker",
    "dims": "head D5.5 x 3, M3 x 12",
-   "source": "ISO 4762 nominal; placed by our design rule (; part per ISO standard",
-   "page": "iso-4762"
+   "source": "ISO 4762 nominal; placed by our design rule on the fitted outline; part per ISO standard",
+   "page": "iso-4762",
+   "on": 1
   },
   {
    "id": "S01.M4",
@@ -1179,8 +1728,23 @@
    "mass_g": 14.63,
    "truth": "maker",
    "dims": "head D7 x 4, M4 x 10",
-   "source": "ISO 4762 nominal; placed by our design rule (; part per ISO standard",
-   "page": "iso-4762"
+   "source": "ISO 4762 nominal; placed by our design rule on the fitted outline; part per ISO standard",
+   "page": "iso-4762",
+   "on": 1,
+   "s": [
+    [
+     60.0,
+     88.3
+    ],
+    [
+     38.6,
+     88.5
+    ],
+    [
+     49.4,
+     88.6
+    ]
+   ]
   },
   {
    "id": "S01.M5",
@@ -1191,8 +1755,43 @@
    "mass_g": 9.76,
    "truth": "maker",
    "dims": "head D5.7 x 1.65, M3 x 6",
-   "source": "ISO 7380-1 nominal; placed by our design rule (; part per ISO standard",
-   "page": ""
+   "source": "ISO 7380-1 nominal; placed by our design rule on the fitted outline; part per ISO standard",
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     70.5,
+     37.9
+    ],
+    [
+     62.6,
+     59.6
+    ],
+    [
+     36.7,
+     40.5
+    ],
+    [
+     42.6,
+     59.1
+    ],
+    [
+     35.8,
+     30.3
+    ],
+    [
+     56.6,
+     13.7
+    ],
+    [
+     51.2,
+     63.9
+    ],
+    [
+     50.9,
+     13.5
+    ]
+   ]
   },
   {
    "id": "S01.M6",
@@ -1203,8 +1802,43 @@
    "mass_g": 5.95,
    "truth": "maker",
    "dims": "head D6.72, M3 x 8",
-   "source": "ISO 10642 nominal; placed by our design rule (; part per ISO standard",
-   "page": ""
+   "source": "ISO 10642 nominal; placed by our design rule on the fitted outline; part per ISO standard",
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     66.7,
+     24.9
+    ],
+    [
+     51.7,
+     33.1
+    ],
+    [
+     46.4,
+     55.9
+    ],
+    [
+     46.5,
+     42.9
+    ],
+    [
+     57.2,
+     26.0
+    ],
+    [
+     74.1,
+     33.4
+    ],
+    [
+     74.0,
+     42.5
+    ],
+    [
+     72.5,
+     54.9
+    ]
+   ]
   },
   {
    "id": "S01.M7",
@@ -1215,8 +1849,9 @@
    "mass_g": 9.04,
    "truth": "maker",
    "dims": "head D4.5 x 2.5, M2.5 x 6",
-   "source": "ISO 4762 nominal; placed by our design rule (; part per ISO standard",
-   "page": "iso-4762"
+   "source": "ISO 4762 nominal; placed by our design rule on the fitted outline; part per ISO standard",
+   "page": "iso-4762",
+   "on": 1
   },
   {
    "id": "S01.M8",
@@ -1227,8 +1862,9 @@
    "mass_g": 2.38,
    "truth": "maker",
    "dims": "ID 3.2, OD 7, 0.5",
-   "source": "ISO 7089 nominal; placed by our design rule (; part per ISO standard",
-   "page": ""
+   "source": "ISO 7089 nominal; placed by our design rule on the fitted outline; part per ISO standard",
+   "page": "",
+   "on": 1
   },
   {
    "id": "S01.M9",
@@ -1239,8 +1875,43 @@
    "mass_g": 3.24,
    "truth": "maker",
    "dims": "s5.5 x m2.4",
-   "source": "ISO 4032 nominal; placed by our design rule (; part per ISO standard",
-   "page": ""
+   "source": "ISO 4032 nominal; placed by our design rule on the fitted outline; part per ISO standard",
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     66.4,
+     56.0
+    ],
+    [
+     39.6,
+     48.3
+    ],
+    [
+     40.7,
+     54.0
+    ],
+    [
+     41.9,
+     58.0
+    ],
+    [
+     47.8,
+     57.8
+    ],
+    [
+     53.8,
+     57.5
+    ],
+    [
+     59.6,
+     57.2
+    ],
+    [
+     68.4,
+     49.3
+    ]
+   ]
   },
   {
    "id": "S01.M10",
@@ -1252,7 +1923,26 @@
    "truth": "verify",
    "dims": "s4.0 x m2.5",
    "source": "ISO 10511 M2 sizes to verify",
-   "page": ""
+   "page": "",
+   "on": 1,
+   "s": [
+    [
+     37.5,
+     40.4
+    ],
+    [
+     40.5,
+     48.5
+    ],
+    [
+     68.4,
+     40.0
+    ],
+    [
+     65.6,
+     47.9
+    ]
+   ]
   },
   {
    "id": "S01.M11",
@@ -1264,7 +1954,8 @@
    "truth": "none",
    "dims": "",
    "source": "consumable",
-   "page": ""
+   "page": "",
+   "on": 0
   }
  ],
  "parts": [
@@ -1294,11 +1985,11 @@
    ],
    "source_name": "st.com, STM32G474RE product page",
    "source_url": "https://www.st.com/en/microcontrollers-microprocessors/stm32g474re.html",
-   "checked": "2026-12-07",
+   "checked": "2026-12-21",
    "facts": [
     [
      "Core",
-     "Arm Cortex-M4, up to 170 MHz",
+     "Arm Cortex-M4 with FPU, up to 170 MHz, 213 DMIPS",
      "maker"
     ],
     [
@@ -1317,18 +2008,43 @@
      "maker"
     ],
     [
+     "I/O pins",
+     "52 in this 64-pin part (up to 107 in the family)",
+     "maker"
+    ],
+    [
      "Serial ports",
      "3 USART, 2 UART, 1 LPUART",
      "maker"
     ],
     [
      "CAN",
-     "3 FDCAN",
+     "3 FDCAN (one shop listing read on 21 Dec 2026 shows 2)",
+     "maker"
+    ],
+    [
+     "SPI and I2S",
+     "3 SPI in this 64-pin part (4 in the family), 2 I2S",
      "maker"
     ],
     [
      "Other interfaces",
-     "USB device, 4 I2C, 4 SPI",
+     "USB 2.0 full-speed device, USB Type-C power delivery controller (UCPD), 1 SAI; 4 I2C in the family overview",
+     "maker"
+    ],
+    [
+     "Analog",
+     "5 x 12-bit ADC, 7 x 12-bit DAC channels, 7 comparators, 6 op-amps",
+     "maker"
+    ],
+    [
+     "Timers",
+     "11 x 16-bit and 2 x 32-bit, plus a high-resolution timer at 184 ps; 17 timers in the maker's list",
+     "maker"
+    ],
+    [
+     "Math accelerators",
+     "CORDIC for trigonometry, FMAC for filters",
      "maker"
     ],
     [
@@ -1337,13 +2053,28 @@
      "maker"
     ],
     [
-     "Ordering code read",
-     "STM32G474RET6TR (tape and reel), status Active",
+     "Ordering codes read",
+     "STM32G474RET6 (tray) and STM32G474RET6TR (tape and reel), both Active",
      "maker"
     ],
     [
      "Temperature range",
      "-40 to 85 °C",
+     "maker"
+    ],
+    [
+     "RoHS grade",
+     "Ecopack2, industrial grade",
+     "maker"
+    ],
+    [
+     "Export code",
+     "ECCN (US) 3A991.a.2, ECCN (EU) NEC; country of origin Taiwan",
+     "maker"
+    ],
+    [
+     "Budgetary price on the maker's page",
+     "US$ 4.5719 each, at 10,000 pieces (budgetary, not a quote)",
      "maker"
     ],
     [
@@ -1363,6 +2094,10 @@
     [
      "STM32G474RET6TR",
      "tape and reel packing of the same part: stays on this page"
+    ],
+    [
+     "STM32G474RET3",
+     "the same chip rated -40 to 125 °C on the maker's table: a different part number, not used in our robots"
     ]
    ],
    "used": [
@@ -1375,7 +2110,113 @@
     ]
    ],
    "job": "Two UARTs drive the two servo buses of the face and neck motors; FDCAN or USB links the head to the torso. The part has enough serial ports for both, with room to spare.",
-   "url": "/parts/stm32g474ret6/"
+   "url": "/parts/stm32g474ret6/",
+   "short": "STM32G474RET6",
+   "pic": "stm32g474ret6.webp",
+   "lit": [
+    "S01.K2"
+   ],
+   "spots": [
+    [
+     "S01.K2",
+     49.8,
+     37.3
+    ]
+   ],
+   "modelled": 1,
+   "count": 1,
+   "groups": [
+    [
+     "K",
+     "Electronics",
+     "electronics"
+    ]
+   ],
+   "inside": [
+    [
+     "Core",
+     "Arm Cortex-M4, 170 MHz",
+     "maker"
+    ],
+    [
+     "Flash",
+     "512 KB",
+     "maker"
+    ],
+    [
+     "SRAM",
+     "96 KB, plus 32 KB next to the core",
+     "maker"
+    ],
+    [
+     "Bus controllers",
+     "3 FDCAN, 5 USART/UART",
+     "maker"
+    ],
+    [
+     "Package",
+     "LQFP64, 64 leads",
+     "maker"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "cyc",
+     "t": "Is there time to run every motor?",
+     "in": [
+      {
+       "k": "h",
+       "l": "Control loop",
+       "min": 100,
+       "max": 10000,
+       "step": 100,
+       "v": 1000,
+       "u": "Hz"
+      },
+      {
+       "k": "n",
+       "l": "Motors",
+       "min": 1,
+       "max": 48,
+       "step": 1,
+       "v": 24,
+       "u": ""
+      }
+     ],
+     "big": "7,083",
+     "unit": "clock cycles per motor, per loop",
+     "share": 0.1411764705882353,
+     "rule": 0.7,
+     "say": "Plenty. A position loop takes a few hundred to a few thousand cycles.",
+     "rows": [
+      [
+       "Clock",
+       "170 MHz"
+      ],
+      [
+       "Elin’s head today",
+       "24 motors"
+      ]
+     ]
+    }
+   ],
+   "where": "One in Elin's head, 0.26 g in our model.",
+   "faq": [
+    {
+     "q": "How much time does one chip have for 24 motors?",
+     "a": "At 170 MHz and a control loop of 1,000 Hz, each of the 24 motors in Elin's head gets about 7,083 clock cycles per loop."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From st.com, STM32G474RE product page, read on 21 Dec 2026. 18 of the 19 values are the maker's own; the other one is marked as our design or still to verify."
+    },
+    {
+     "q": "Can I buy the STM32G474RET6 here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
   },
   {
    "slug": "bmi270",
@@ -1403,11 +2244,11 @@
    ],
    "source_name": "bosch-sensortec.com, BMI270 product page",
    "source_url": "https://www.bosch-sensortec.com/en/products/motion-sensors/imus/bmi270",
-   "checked": "2026-12-07",
+   "checked": "2026-12-21",
    "facts": [
     [
      "Package",
-     "LGA, 14 pins, 2.5 x 3.0 x 0.83 mm",
+     "LGA, 14 pins, 2.5 x 3.0 x 0.83 mm (the page's table rounds the height to 0.8)",
      "maker"
     ],
     [
@@ -1427,12 +2268,52 @@
     ],
     [
      "Gyroscope range",
-     "±125 to ±2000 dps",
+     "±125, ±250, ±500, ±1000, ±2000 dps",
+     "maker"
+    ],
+    [
+     "Resolution",
+     "16 bit: accelerometer 0.06 mg/LSB, gyroscope 0.004 dps/LSB",
+     "maker"
+    ],
+    [
+     "Sensitivity",
+     "accelerometer 16384 LSB/g at ±2 g to 2048 LSB/g at ±16 g; gyroscope 262.1 LSB/dps at ±125 dps to 16.4 LSB/dps at ±2000 dps",
+     "maker"
+    ],
+    [
+     "Noise density",
+     "accelerometer 160 µg/√Hz, gyroscope 0.007 dps/√Hz",
+     "maker"
+    ],
+    [
+     "Zero-g and zero-rate offset",
+     "accelerometer ±20 mg, gyroscope ±0.5 dps",
+     "maker"
+    ],
+    [
+     "Sensitivity error",
+     "accelerometer ±0.4%, gyroscope ±0.4% (with CRT)",
+     "maker"
+    ],
+    [
+     "Drift with temperature",
+     "accelerometer ±0.25 mg/K offset, ±0.004 %/K sensitivity; gyroscope ±0.02 dps/K, ±0.02 %/K",
+     "maker"
+    ],
+    [
+     "Offset with board strain",
+     "accelerometer ±0.01 mg/µε, gyroscope ±1.5 mdps/µε",
+     "maker"
+    ],
+    [
+     "Filter bandwidth",
+     "accelerometer 5 to 684 Hz, gyroscope 11 to 751 Hz (programmable)",
      "maker"
     ],
     [
      "Output data rate, accelerometer",
-     "12.5 Hz to 1.6 kHz",
+     "12.5 Hz to 1.6 kHz in the page's table; the page's structured data says from 0.78 Hz",
      "maker"
     ],
     [
@@ -1441,13 +2322,23 @@
      "maker"
     ],
     [
+     "FIFO",
+     "2 KB on chip",
+     "maker"
+    ],
+    [
      "Current",
-     "685 µA at full output data rate",
+     "685 µA, accelerometer and gyroscope in normal mode at the highest output data rate",
      "maker"
     ],
     [
      "Interfaces",
-     "SPI, I2C",
+     "2 x SPI, 2 x I2C, an auxiliary interface and an OIS interface; 2 digital interrupts",
+     "maker"
+    ],
+    [
+     "On-chip features",
+     "step counter; activity, context and gesture recognition",
      "maker"
     ],
     [
@@ -1457,7 +2348,7 @@
     ],
     [
      "Data sheet",
-     "BST-BMI270-DS000 (named on the maker's page)",
+     "BST-BMI270-DS000 (named on the maker's page, not read)",
      "verify"
     ]
    ],
@@ -1479,7 +2370,163 @@
     ]
    ],
    "job": "The IMU tells the controller how the head is moving, so the neck motors can hold the head steady and the eyes can counter-rotate.",
-   "url": "/parts/bmi270/"
+   "url": "/parts/bmi270/",
+   "short": "BMI270",
+   "pic": "bmi270.webp",
+   "lit": [
+    "S01.J1"
+   ],
+   "spots": [
+    [
+     "S01.J1",
+     43.6,
+     33.9
+    ]
+   ],
+   "modelled": 1,
+   "count": 1,
+   "groups": [
+    [
+     "J",
+     "Motion and heat sensors",
+     "sensors"
+    ]
+   ],
+   "inside": [
+    [
+     "Accelerometer",
+     "3 axes, ±2 to ±16 g",
+     "maker"
+    ],
+    [
+     "Gyroscope",
+     "3 axes, ±125 to ±2000 °/s",
+     "maker"
+    ],
+    [
+     "Digital port",
+     "SPI and I2C",
+     "maker"
+    ],
+    [
+     "Package",
+     "LGA, 14 pads",
+     "maker"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "raw",
+     "t": "Turn a raw reading into g",
+     "in": [
+      {
+       "k": "r",
+       "l": "Raw 16-bit value",
+       "min": -32768,
+       "max": 32767,
+       "step": 1,
+       "v": 8192,
+       "u": ""
+      },
+      {
+       "k": "g",
+       "l": "Range",
+       "opts": [
+        [
+         "±2 g",
+         2
+        ],
+        [
+         "±4 g",
+         4
+        ],
+        [
+         "±8 g",
+         8
+        ],
+        [
+         "±16 g",
+         16
+        ]
+       ],
+       "v": 2
+      }
+     ],
+     "big": "0.5",
+     "unit": "g",
+     "say": "Held still, that is a head tilt of 30°.",
+     "rows": [
+      [
+       "One step",
+       "0.061 mg"
+      ],
+      [
+       "In m/s²",
+       "4.9"
+      ]
+     ]
+    },
+    {
+     "id": "dps",
+     "t": "Turn a raw reading into °/s",
+     "in": [
+      {
+       "k": "r",
+       "l": "Raw 16-bit value",
+       "min": -32768,
+       "max": 32767,
+       "step": 1,
+       "v": 1640,
+       "u": ""
+      },
+      {
+       "k": "g",
+       "l": "Range",
+       "opts": [
+        [
+         "±125",
+         125
+        ],
+        [
+         "±500",
+         500
+        ],
+        [
+         "±2000",
+         2000
+        ]
+       ],
+       "v": 2000
+      }
+     ],
+     "big": "100.1",
+     "unit": "° per second",
+     "say": "16.7 rpm. The neck motor tops out at 46 rpm with no load.",
+     "rows": [
+      [
+       "One step",
+       "0.061 °/s"
+      ]
+     ]
+    }
+   ],
+   "where": "One in Elin's head, under 0.1 g in our model.",
+   "faq": [
+    {
+     "q": "What does one step of a BMI270 reading mean?",
+     "a": "In the ±2 g range one step is 0.061 mg, so a raw value of 16,384 is exactly 1 g. In the ±2000 °/s range one step is 0.061 °/s."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From bosch-sensortec.com, BMI270 product page, read on 21 Dec 2026. 20 of the 21 values are the maker's own; the other one is marked as our design or still to verify."
+    },
+    {
+     "q": "Can I buy the BMI270 here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
   },
   {
    "slug": "tps56c215",
@@ -1505,9 +2552,9 @@
      "QFN body"
     ]
    ],
-   "source_name": "ti.com, TPS56C215 product page and data sheet SLVSD05H (HTML)",
+   "source_name": "ti.com, TPS56C215 product page and data sheet SLVSD05 (HTML)",
    "source_url": "https://www.ti.com/product/TPS56C215",
-   "checked": "2026-12-07",
+   "checked": "2026-12-21",
    "facts": [
     [
      "Input voltage",
@@ -1515,8 +2562,18 @@
      "maker"
     ],
     [
+     "Start-up",
+     "from 4.5 V without an external 5 V bias; an optional external 5 V bias raises efficiency",
+     "maker"
+    ],
+    [
      "Output voltage",
      "0.6 to 5.5 V",
+     "maker"
+    ],
+    [
+     "Reference voltage",
+     "0.6 V, ±1% across the full temperature range (594 to 606 mV at a junction of -40 to 150 °C)",
      "maker"
     ],
     [
@@ -1536,7 +2593,67 @@
     ],
     [
      "Switching frequency",
-     "400 kHz, 800 kHz or 1.2 MHz",
+     "400 kHz, 800 kHz or 1.2 MHz (selectable)",
+     "maker"
+    ],
+    [
+     "Light-load mode",
+     "selectable: forced continuous conduction for low ripple, or auto-skip Eco-mode for light-load efficiency",
+     "maker"
+    ],
+    [
+     "Current limit",
+     "two settings, valley current 11.5 A or 13.8 A typical; 4 A negative limit; hiccup restart",
+     "maker"
+    ],
+    [
+     "Soft start",
+     "adjustable, 1 ms by default",
+     "maker"
+    ],
+    [
+     "Enable threshold",
+     "on at 1.225 V typical, off at 1.104 V typical",
+     "maker"
+    ],
+    [
+     "Internal regulator",
+     "4.7 V typical (4.58 to 4.83 V), current limit 150 mA typical",
+     "maker"
+    ],
+    [
+     "Power good",
+     "good when the output rises to 93%; fault below 84% or above 116%",
+     "maker"
+    ],
+    [
+     "Protection",
+     "output overvoltage at 121%, undervoltage hiccup at 70%; thermal shutdown at 160 °C with 15 °C hysteresis",
+     "maker"
+    ],
+    [
+     "Undervoltage lockout",
+     "internal 5 V rail: on at 4.25 V, off at 3.52 V; with an external 4.7 V bias, input on at 3.32 V, off at 3.24 V",
+     "maker"
+    ],
+    [
+     "Other functions",
+     "enable, power good, monotonic start into a pre-biased output, works with ceramic output capacitors",
+     "maker"
+    ],
+    [
+     "Quiescent current",
+     "0.6 mA typical in the product page's table; the data sheet gives 146 µA input current when not switching and 9.3 µA in shutdown (25 °C, 12 V in)",
+     "maker"
+    ],
+    [
+     "Maximum duty cycle",
+     "90%",
+     "maker"
+    ],
+    [
+     "Thermal resistance, RNN package",
+     "junction to ambient 29.5 °C/W, junction to board 8.6 °C/W, junction to case bottom 0.5 °C/W, top 17.0 °C/W",
      "maker"
     ],
     [
@@ -1545,18 +2662,48 @@
      "maker"
     ],
     [
+     "Operating temperature range in the ordering table",
+     "-40 to 125 °C",
+     "maker"
+    ],
+    [
      "Package",
-     "HotRod QFN (RNN), 18 pins, 3.5 x 3.5 mm",
+     "HotRod QFN (VQFN-HR, RNN), 18 pins, 3.5 x 3.5 mm",
+     "maker"
+    ],
+    [
+     "Ordering codes read",
+     "TPS56C215RNNR (reel of 3,000) and TPS56C215RNNT (reel of 250), both Active",
+     "maker"
+    ],
+    [
+     "Lead finish and moisture rating",
+     "tin (Sn); MSL level 2, 260 °C peak, 1 year",
+     "maker"
+    ],
+    [
+     "RoHS and REACH",
+     "yes and yes, per TI's ordering table",
+     "maker"
+    ],
+    [
+     "Price on ti.com, 21 Dec 2026",
+     "TPS56C215RNNR: US$ 3.221 each at 1 to 99, US$ 1.438 at 1,000 or more; shown out of stock on ti.com that day",
      "maker"
     ],
     [
      "Pin-compatible part",
-     "TPS568215, 8 A",
+     "TPS568215, 8 A, 4.5 to 17 V in",
+     "maker"
+    ],
+    [
+     "Evaluation board",
+     "TPS56C215EVM-762, 3.8 to 17 V in, 1.2 V out, up to 12 A (shown as not available on ti.com, 21 Dec 2026)",
      "maker"
     ],
     [
      "Package height",
-     "not read",
+     "not in TI's HTML data sheet (its drawings are in the PDF only), not read",
      "verify"
     ]
    ],
@@ -1571,6 +2718,10 @@
     [
      "TPS568215",
      "8 A part in the same footprint: its own part number, its own page when used"
+    ],
+    [
+     "TPS56C230",
+     "TI's similar 12 A part, 4.5 to 18 V in, built for lower cost: a different part, not used in our robots"
     ]
    ],
    "used": [
@@ -1583,7 +2734,141 @@
     ]
    ],
    "job": "The head takes 12 V from the torso. The XM430 neck and jaw motors run on 12 V directly; the twenty small face, eye and mouth motors (sixteen XL330-M288-T and four XC330-M288-T) run on 5 V from this converter.",
-   "url": "/parts/tps56c215/"
+   "url": "/parts/tps56c215/",
+   "short": "TPS56C215",
+   "pic": "tps56c215.webp",
+   "lit": [
+    "S01.K4"
+   ],
+   "spots": [
+    [
+     "S01.K4",
+     55.8,
+     41.7
+    ]
+   ],
+   "modelled": 1,
+   "count": 1,
+   "groups": [
+    [
+     "K",
+     "Electronics",
+     "electronics"
+    ]
+   ],
+   "inside": [
+    [
+     "High-side switch",
+     "7.8 mΩ",
+     "maker"
+    ],
+    [
+     "Low-side switch",
+     "3.2 mΩ",
+     "maker"
+    ],
+    [
+     "Control loop",
+     "D-CAP3",
+     "maker"
+    ],
+    [
+     "Package",
+     "HotRod QFN, 18 pins",
+     "maker"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "bud",
+     "t": "Can one converter feed the whole face?",
+     "in": [
+      {
+       "k": "a",
+       "l": "XL330 motors pulling",
+       "min": 0,
+       "max": 16,
+       "step": 1,
+       "v": 16,
+       "u": ""
+      },
+      {
+       "k": "b",
+       "l": "XC330 motors pulling",
+       "min": 0,
+       "max": 4,
+       "step": 1,
+       "v": 4,
+       "u": ""
+      },
+      {
+       "k": "q",
+       "l": "Share of stall current",
+       "min": 5,
+       "max": 100,
+       "step": 5,
+       "v": 30,
+       "u": "%"
+      }
+     ],
+     "big": "9.2",
+     "unit": "A of 12 A",
+     "share": 0.7679999999999999,
+     "rule": 0.8,
+     "say": "Room to spare on the 5 V rail.",
+     "rows": [
+      [
+       "All twenty at full stall",
+       "30.7 A"
+      ],
+      [
+       "From 12 V, at an assumed 90%",
+       "4.3 A"
+      ]
+     ]
+    },
+    {
+     "id": "heat",
+     "t": "How much heat in the switches?",
+     "in": [
+      {
+       "k": "i",
+       "l": "Output current",
+       "min": 1,
+       "max": 12,
+       "step": 0.5,
+       "v": 8,
+       "u": "A"
+      }
+     ],
+     "big": "0.33",
+     "unit": "W, conduction only",
+     "say": "From the maker’s 7.8 and 3.2 mΩ at 12 V in, 5 V out. Switching loss comes on top.",
+     "rows": [
+      [
+       "High side conducts",
+       "42% of the time"
+      ]
+     ]
+    }
+   ],
+   "where": "One in Elin's head, under 0.1 g in our model.",
+   "faq": [
+    {
+     "q": "Can one TPS56C215 feed all twenty face motors?",
+     "a": "At 30% of their stall current, yes: 9.2 A of its 12 A. All twenty at full stall would ask for 30.7 A, so the head software has to stagger the movements."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From ti.com, TPS56C215 product page and data sheet SLVSD05 (HTML), read on 21 Dec 2026. 29 of the 30 values are the maker's own; the other one is marked as our design or still to verify."
+    },
+    {
+     "q": "Can I buy the TPS56C215 here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
   },
   {
    "slug": "csd18540q5b",
@@ -1609,13 +2894,13 @@
      "SON body"
     ]
    ],
-   "source_name": "ti.com, CSD18540Q5B product page",
+   "source_name": "ti.com, CSD18540Q5B product page and data sheet SLPS488B (HTML)",
    "source_url": "https://www.ti.com/product/CSD18540Q5B",
-   "checked": "2026-12-07",
+   "checked": "2026-12-21",
    "facts": [
     [
      "Type",
-     "N-channel NexFET power MOSFET",
+     "N-channel NexFET power MOSFET, single, logic level",
      "maker"
     ],
     [
@@ -1624,28 +2909,53 @@
      "maker"
     ],
     [
-     "On-resistance, max",
-     "2.2 mΩ at VGS 10 V; 3.3 mΩ at VGS 4.5 V",
+     "On-resistance",
+     "at VGS 10 V and 28 A: 1.8 mΩ typical, 2.2 mΩ max; at VGS 4.5 V: 2.6 mΩ typical, 3.3 mΩ max (the 1.8 mΩ in the maker's one-line description is the typical value)",
      "maker"
     ],
     [
      "Gate to source voltage",
-     "±20 V",
+     "20 V, as the maker's table gives it",
      "maker"
     ],
     [
-     "Gate threshold, typical",
-     "1.9 V (logic level)",
+     "Gate threshold",
+     "1.5 V min, 1.9 V typical, 2.3 V max (logic level)",
      "maker"
     ],
     [
-     "Gate charge",
-     "41 nC",
+     "Gate charge, typical",
+     "41 nC total at 10 V (53 max), 20 nC at 4.5 V; 6.7 nC gate to drain; 8.8 nC gate to source",
+     "maker"
+    ],
+    [
+     "Capacitance, typical",
+     "input 3250 pF, output 622 pF, reverse transfer 15 pF (VDS 30 V, 1 MHz)",
+     "maker"
+    ],
+    [
+     "Switching times, typical",
+     "turn-on delay 6 ns, rise 9 ns, turn-off delay 20 ns, fall 3 ns (VDS 30 V, 28 A)",
+     "maker"
+    ],
+    [
+     "Body diode",
+     "0.8 V typical, 1 V max at 28 A; reverse recovery 145 nC, 82 ns",
+     "maker"
+    ],
+    [
+     "Leakage, max",
+     "drain 1 µA at 48 V; gate 100 nA at 20 V",
+     "maker"
+    ],
+    [
+     "Thermal resistance, max",
+     "junction to case 0.8 °C/W; junction to ambient 50 °C/W on 1 in² of 2 oz copper, 125 °C/W on the minimum pad",
      "maker"
     ],
     [
      "Drain current",
-     "221 A silicon limited, 100 A package limited",
+     "221 A silicon limited at a case temperature of 25 °C, 100 A package limited",
      "maker"
     ],
     [
@@ -1655,28 +2965,62 @@
     ],
     [
      "Package",
-     "SON 5 x 6 mm",
+     "VSON-CLIP (DNK), 8 pins, 6 x 5 mm (30 mm²); pin pitch 1.27 mm",
      "maker"
     ],
     [
      "Package height",
-     "not read",
+     "1.00 mm nominal (0.80 min, 1.05 max)",
+     "maker"
+    ],
+    [
+     "Other features",
+     "low gate charge, low thermal resistance, avalanche rated, lead-free terminal plating, halogen free",
+     "maker"
+    ],
+    [
+     "Ordering codes read",
+     "CSD18540Q5B and CSD18540Q5BG4 (reels of 2,500), CSD18540Q5BT (reel of 250), all Active",
+     "maker"
+    ],
+    [
+     "Lead finish and moisture rating",
+     "NiPdAu or Sn (G4: NiPdAu); MSL level 1, 260 °C peak, unlimited",
+     "maker"
+    ],
+    [
+     "Price on ti.com, 21 Dec 2026",
+     "CSD18540Q5B: US$ 2.161 each at 1 to 99, US$ 1.070 at 1,000 or more; shown out of stock on ti.com that day",
+     "maker"
+    ],
+    [
+     "RoHS and REACH",
+     "the features list says RoHS compliant; the ordering table shows a dash in its RoHS column and 'Affected' in its REACH column, and the page does not explain either; TI's materials report needs a TI account login (21 Dec 2026)",
      "verify"
     ],
     [
      "Data sheet",
-     "SLPS488B (named on the maker's page)",
-     "verify"
+     "SLPS488B, revision B, dated 20 Apr 2017; read as TI's HTML page on 21 Dec 2026",
+     "maker"
     ]
    ],
    "drawing": {
     "w": 6.0,
     "d": 5.0,
-    "h": null,
+    "h": 1.0,
     "pins": 8,
     "label": "SON 5 x 6"
    },
-   "codes": [],
+   "codes": [
+    [
+     "CSD18540Q5BT",
+     "an ordering code on the same product page: reel of 250"
+    ],
+    [
+     "CSD18540Q5BG4",
+     "an ordering code on the same product page: reel of 2,500, NiPdAu finish only"
+    ]
+   ],
    "used": [
     [
      "Elin",
@@ -1687,7 +3031,109 @@
     ]
    ],
    "job": "One MOSFET blocks a reversed 12 V supply; the other lets the controller cut power to the motors. At a few amperes the loss in each is a few hundredths of a watt.",
-   "url": "/parts/csd18540q5b/"
+   "url": "/parts/csd18540q5b/",
+   "short": "CSD18540Q5B",
+   "pic": "csd18540q5b.webp",
+   "lit": [
+    "S01.K6"
+   ],
+   "spots": [
+    [
+     "S01.K6",
+     47.6,
+     43.4
+    ],
+    [
+     "S01.K6",
+     52.1,
+     43.3
+    ]
+   ],
+   "modelled": 1,
+   "count": 2,
+   "groups": [
+    [
+     "K",
+     "Electronics",
+     "electronics"
+    ]
+   ],
+   "inside": [
+    [
+     "Silicon",
+     "NexFET N-channel, good for 221 A",
+     "maker"
+    ],
+    [
+     "Package",
+     "SON 5 x 6 mm, good for 100 A",
+     "maker"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "loss",
+     "t": "How warm does it get?",
+     "in": [
+      {
+       "k": "i",
+       "l": "Current",
+       "min": 1,
+       "max": 60,
+       "step": 1,
+       "v": 15,
+       "u": "A"
+      },
+      {
+       "k": "g",
+       "l": "Gate drive",
+       "opts": [
+        [
+         "10 V",
+         2.2
+        ],
+        [
+         "4.5 V",
+         3.3
+        ]
+       ],
+       "v": 2.2
+      }
+     ],
+     "big": "0.5",
+     "unit": "W lost",
+     "share": 0.16500000000000004,
+     "rule": 0.5,
+     "say": "About 25 °C above the air on TI’s test board (50 °C/W).",
+     "rows": [
+      [
+       "On-resistance, max at 25 °C",
+       "2.2 mΩ"
+      ],
+      [
+       "Voltage drop",
+       "33 mV"
+      ]
+     ]
+    }
+   ],
+   "where": "2 in Elin's head, 0.12 g in our model.",
+   "faq": [
+    {
+     "q": "How warm does a CSD18540Q5B get at 15 A?",
+     "a": "With a 10 V gate drive it loses about 0.5 W, roughly 25 °C above the air on TI's test board."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From ti.com, CSD18540Q5B product page and data sheet SLPS488B (HTML), read on 21 Dec 2026. 20 of the 21 values are the maker's own; the other one is marked as our design or still to verify."
+    },
+    {
+     "q": "Can I buy the CSD18540Q5B here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
   },
   {
    "slug": "max98357a",
@@ -1833,7 +3279,105 @@
     ]
    ],
    "job": "The controller sends speech as an I2S stream; the amplifier turns it into speaker drive with no separate clock line and no audio codec in between. One part, one bypass capacitor.",
-   "url": "/parts/max98357a/"
+   "url": "/parts/max98357a/",
+   "short": "MAX98357A",
+   "pic": "max98357a.webp",
+   "lit": [
+    "S01.H4"
+   ],
+   "spots": [
+    [
+     "S01.H4",
+     43.5,
+     48.5
+    ]
+   ],
+   "modelled": 1,
+   "count": 1,
+   "groups": [
+    [
+     "H",
+     "Voice and hearing",
+     "voice"
+    ]
+   ],
+   "inside": [
+    [
+     "Digital input",
+     "I2S and TDM",
+     "maker"
+    ],
+    [
+     "Class D output",
+     "3.2 W into 4 Ω",
+     "maker"
+    ],
+    [
+     "Package",
+     "TQFN, 16 pads",
+     "maker"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "pow",
+     "t": "How loud can it drive the speaker?",
+     "in": [
+      {
+       "k": "v",
+       "l": "Supply",
+       "min": 2.5,
+       "max": 5.5,
+       "step": 0.1,
+       "v": 5,
+       "u": "V"
+      },
+      {
+       "k": "r",
+       "l": "Speaker",
+       "opts": [
+        [
+         "4 Ω",
+         4
+        ],
+        [
+         "8 Ω",
+         8
+        ]
+       ],
+       "v": 8
+      }
+     ],
+     "big": "1.56",
+     "unit": "W, clean sine",
+     "share": 0.48828125,
+     "rule": 1,
+     "say": "Elin’s speaker is 8 Ω. Speech at arm’s length needs a small part of this.",
+     "rows": [
+      [
+       "Peak current",
+       "0.63 A"
+      ]
+     ]
+    }
+   ],
+   "where": "One in Elin's head, under 0.1 g in our model.",
+   "faq": [
+    {
+     "q": "How much power does a MAX98357A give into an 8 Ω speaker?",
+     "a": "At 5 V a clean sine into 8 Ω tops out at 1.56 W. The 3.2 W in the maker's headline is for a 4 Ω speaker."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From analog.com, MAX98357A product page, read on 21 Dec 2026. 15 of the 16 values are the maker's own; the other one is marked as our design or still to verify."
+    },
+    {
+     "q": "Can I buy the MAX98357A here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
   },
   {
    "slug": "xm430-w350-t",
@@ -1981,7 +3525,217 @@
     ]
    ],
    "job": "The jaw and neck carry the weight of the head, so they get the 4 N·m class of servo, fed straight from the 12 V input. Our model asks up to 1.84 N·m of the neck; how that compares with continuous output is shown on Elin's page as our estimate.",
-   "url": "/parts/xm430-w350-t/"
+   "url": "/parts/xm430-w350-t/",
+   "short": "XM430-W350-T",
+   "pic": "xm430-w350-t.webp",
+   "lit": [
+    "S01.F1",
+    "S01.G1",
+    "S01.G2"
+   ],
+   "spots": [],
+   "modelled": 1,
+   "count": 4,
+   "groups": [
+    [
+     "F",
+     "Jaw",
+     "jaw"
+    ],
+    [
+     "G",
+     "Neck",
+     "neck"
+    ]
+   ],
+   "inside": [
+    [
+     "Position sensor",
+     "ams AS5045, 12-bit contactless encoder",
+     "maker"
+    ],
+    [
+     "Controller",
+     "Arm Cortex-M3 at 72 MHz",
+     "maker"
+    ],
+    [
+     "Gear train",
+     "Full metal, 353.5 : 1",
+     "maker"
+    ],
+    [
+     "Case",
+     "Metal front and middle, plastic back",
+     "maker"
+    ],
+    [
+     "Bus port",
+     "TTL, up to 4.5 Mbps",
+     "maker"
+    ],
+    [
+     "Motor",
+     "Maker's type still to be read",
+     "read"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "lift",
+     "t": "Can it hold my load?",
+     "in": [
+      {
+       "k": "m",
+       "l": "Load",
+       "min": 5,
+       "max": 5000,
+       "step": 5,
+       "v": 900,
+       "u": "g"
+      },
+      {
+       "k": "a",
+       "l": "Arm length",
+       "min": 5,
+       "max": 400,
+       "step": 1,
+       "v": 120,
+       "u": "mm"
+      },
+      {
+       "k": "v",
+       "l": "Supply",
+       "min": 11.1,
+       "max": 14.8,
+       "step": 0.1,
+       "v": 12,
+       "u": "V"
+      }
+     ],
+     "big": "26",
+     "unit": "% of stall torque",
+     "share": 0.258409756097561,
+     "rule": 0.2,
+     "say": "Fine for a short move. To hold it for long, shorten the arm or use a stronger motor.",
+     "rows": [
+      [
+       "The load asks for",
+       "1.059 N·m"
+      ],
+      [
+       "Stall torque at 12 V",
+       "4.1 N·m"
+      ]
+     ]
+    },
+    {
+     "id": "speed",
+     "t": "How fast is the move?",
+     "in": [
+      {
+       "k": "d",
+       "l": "Turn",
+       "min": 5,
+       "max": 180,
+       "step": 1,
+       "v": 60,
+       "u": "°"
+      },
+      {
+       "k": "v",
+       "l": "Supply",
+       "min": 11.1,
+       "max": 14.8,
+       "step": 0.1,
+       "v": 12,
+       "u": "V"
+      }
+     ],
+     "big": "217",
+     "unit": "ms, no load",
+     "say": "At 46 rpm. A loaded arm is slower, so read this as the best case.",
+     "rows": [
+      [
+       "Speed",
+       "276 °/s"
+      ]
+     ]
+    },
+    {
+     "id": "fine",
+     "t": "How exact is the fingertip?",
+     "in": [
+      {
+       "k": "a",
+       "l": "Distance from the shaft",
+       "min": 5,
+       "max": 600,
+       "step": 5,
+       "v": 120,
+       "u": "mm"
+      }
+     ],
+     "big": "0.184",
+     "unit": "mm per encoder step",
+     "say": "The gears add up to 0.52 mm of play at that distance, so the gears set the limit, not the encoder.",
+     "rows": [
+      [
+       "Encoder",
+       "4,096 steps a turn"
+      ],
+      [
+       "Backlash",
+       "15 arcmin"
+      ]
+     ]
+    }
+   ],
+   "where": "4 in Elin's head, 328 g in our model, 14% of the head.",
+   "faq": [
+    {
+     "q": "How much weight can an XM430-W350-T hold on an arm?",
+     "a": "On a 120 mm arm at 12 V, 900 g asks for 1.06 N·m. That is 26% of its 4.1 N·m stall torque: fine for a move, more than our 20% rule for holding a load for hours."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From docs.robotis.com, XM430-W350-T reference page, read on 21 Dec 2026. All 15 values are the maker's own."
+    },
+    {
+     "q": "Can I buy the XM430-W350-T here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": {
+    "title": "Strength for its weight",
+    "sub": "Stall torque divided by mass, at the voltage each maker page recommends. All three work in Elin's head.",
+    "unit": "mN·m per gram",
+    "rows": [
+     [
+      "XM430-W350-T",
+      50,
+      100.0,
+      "xm430-w350-t"
+     ],
+     [
+      "XC330-M288-T",
+      40,
+      80.9,
+      "xc330-m288-t"
+     ],
+     [
+      "XL330-M288-T",
+      29,
+      57.8,
+      "xl330-m288-t"
+     ]
+    ]
+   },
+   "urdf": {
+    "text": "<link name=\"xm430_w350_t\">\n  <inertial>\n    <mass value=\"0.082\"/>\n    <inertia ixx=\"2.267e-05\" iyy=\"1.345e-05\" izz=\"2.033e-05\"\n             ixy=\"0\" ixz=\"0\" iyz=\"0\"/>\n  </inertial>\n</link>\n<limit effort=\"4.1\" velocity=\"4.82\"/>",
+    "shape": "box",
+    "limits": true
+   }
   },
   {
    "slug": "xl330-m288-t",
@@ -2147,7 +3901,222 @@
     ]
    ],
    "job": "A face needs many light, quiet movements rather than force. Sixteen of these share one 5 V bus with the controller, each with its own address, so a smile is one command to many motors.",
-   "url": "/parts/xl330-m288-t/"
+   "url": "/parts/xl330-m288-t/",
+   "short": "XL330-M288-T",
+   "pic": "xl330-m288-t.webp",
+   "lit": [
+    "S01.C1",
+    "S01.C2",
+    "S01.C3",
+    "S01.D4",
+    "S01.D5",
+    "S01.E1",
+    "S01.E2"
+   ],
+   "spots": [],
+   "modelled": 1,
+   "count": 16,
+   "groups": [
+    [
+     "C",
+     "Face motors",
+     "face-motors"
+    ],
+    [
+     "D",
+     "Eyes",
+     "eyes"
+    ],
+    [
+     "E",
+     "Eyelids",
+     "eyelids"
+    ]
+   ],
+   "inside": [
+    [
+     "Position sensor",
+     "ams AS5601, 12-bit contactless encoder",
+     "maker"
+    ],
+    [
+     "Controller",
+     "Arm Cortex-M0+ at 64 MHz",
+     "maker"
+    ],
+    [
+     "Gear train",
+     "Engineering plastic, 288.4 : 1",
+     "maker"
+    ],
+    [
+     "Motor",
+     "Cored DC motor",
+     "maker"
+    ],
+    [
+     "Case",
+     "Engineering plastic",
+     "maker"
+    ],
+    [
+     "Bus port",
+     "TTL, up to 4 Mbps",
+     "maker"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "lift",
+     "t": "Can it hold my load?",
+     "in": [
+      {
+       "k": "m",
+       "l": "Load",
+       "min": 5,
+       "max": 600,
+       "step": 5,
+       "v": 60,
+       "u": "g"
+      },
+      {
+       "k": "a",
+       "l": "Arm length",
+       "min": 5,
+       "max": 120,
+       "step": 1,
+       "v": 30,
+       "u": "mm"
+      },
+      {
+       "k": "v",
+       "l": "Supply",
+       "min": 3.7,
+       "max": 6,
+       "step": 0.1,
+       "v": 5,
+       "u": "V"
+      }
+     ],
+     "big": "3.4",
+     "unit": "% of stall torque",
+     "share": 0.03395769230769231,
+     "rule": 0.2,
+     "say": "Inside our rule for holding a load for hours: 20% of stall.",
+     "rows": [
+      [
+       "The load asks for",
+       "0.018 N·m"
+      ],
+      [
+       "Stall torque at 5 V",
+       "0.52 N·m"
+      ]
+     ]
+    },
+    {
+     "id": "speed",
+     "t": "How fast is the move?",
+     "in": [
+      {
+       "k": "d",
+       "l": "Turn",
+       "min": 5,
+       "max": 180,
+       "step": 1,
+       "v": 60,
+       "u": "°"
+      },
+      {
+       "k": "v",
+       "l": "Supply",
+       "min": 3.7,
+       "max": 6,
+       "step": 0.1,
+       "v": 5,
+       "u": "V"
+      }
+     ],
+     "big": "97",
+     "unit": "ms, no load",
+     "say": "At 103 rpm. A loaded arm is slower, so read this as the best case.",
+     "rows": [
+      [
+       "Speed",
+       "618 °/s"
+      ]
+     ]
+    },
+    {
+     "id": "fine",
+     "t": "How exact is the fingertip?",
+     "in": [
+      {
+       "k": "a",
+       "l": "Distance from the shaft",
+       "min": 5,
+       "max": 600,
+       "step": 5,
+       "v": 30,
+       "u": "mm"
+      }
+     ],
+     "big": "0.046",
+     "unit": "mm per encoder step",
+     "say": "The maker page we read gives no backlash figure for this model, so gear play is left out.",
+     "rows": [
+      [
+       "Encoder",
+       "4,096 steps a turn"
+      ]
+     ]
+    }
+   ],
+   "where": "16 in Elin's head, 288 g in our model, 12% of the head.",
+   "faq": [
+    {
+     "q": "How much weight can an XL330-M288-T hold on an arm?",
+     "a": "On a 30 mm arm at 5 V, 60 g asks for 0.018 N·m. That is 3.4% of its 0.52 N·m stall torque, a load it can hold for hours by our 20% rule."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From docs.robotis.com, XL330-M288-T reference page, read on 21 Dec 2026. All 13 values are the maker's own."
+    },
+    {
+     "q": "Can I buy the XL330-M288-T here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": {
+    "title": "Strength for its weight",
+    "sub": "Stall torque divided by mass, at the voltage each maker page recommends. All three work in Elin's head.",
+    "unit": "mN·m per gram",
+    "rows": [
+     [
+      "XM430-W350-T",
+      50,
+      100.0,
+      "xm430-w350-t"
+     ],
+     [
+      "XC330-M288-T",
+      40,
+      80.9,
+      "xc330-m288-t"
+     ],
+     [
+      "XL330-M288-T",
+      29,
+      57.8,
+      "xl330-m288-t"
+     ]
+    ]
+   },
+   "urdf": {
+    "text": "<link name=\"xl330_m288_t\">\n  <inertial>\n    <mass value=\"0.018\"/>\n    <inertia ixx=\"2.748e-06\" iyy=\"1.614e-06\" izz=\"2.334e-06\"\n             ixy=\"0\" ixz=\"0\" iyz=\"0\"/>\n  </inertial>\n</link>\n<limit effort=\"0.52\" velocity=\"10.79\"/>",
+    "shape": "box",
+    "limits": true
+   }
   },
   {
    "slug": "xc330-m288-t",
@@ -2261,7 +4230,201 @@
     ]
    ],
    "job": "Our first design named the XC330-T288-T here. When we read the maker's table on 21 Dec 2026 it needs 6.5 to 12.0 V, and these motors sit on the 5 V rail, so we changed the design to this 5 V twin. Same case, same mounting.",
-   "url": "/parts/xc330-m288-t/"
+   "url": "/parts/xc330-m288-t/",
+   "short": "XC330-M288-T",
+   "pic": "xc330-m288-t.webp",
+   "lit": [
+    "S01.C4"
+   ],
+   "spots": [],
+   "modelled": 1,
+   "count": 4,
+   "groups": [
+    [
+     "C",
+     "Face motors",
+     "face-motors"
+    ]
+   ],
+   "inside": [
+    [
+     "Gear train",
+     "Full metal, 288.35 : 1",
+     "maker"
+    ],
+    [
+     "Shaft bearings",
+     "Two",
+     "maker"
+    ],
+    [
+     "Bus port",
+     "TTL, 3.3 V logic",
+     "maker"
+    ],
+    [
+     "Position sensor",
+     "Still to be read",
+     "read"
+    ],
+    [
+     "Controller",
+     "Still to be read",
+     "read"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "lift",
+     "t": "Can it hold my load?",
+     "in": [
+      {
+       "k": "m",
+       "l": "Load",
+       "min": 5,
+       "max": 600,
+       "step": 5,
+       "v": 100,
+       "u": "g"
+      },
+      {
+       "k": "a",
+       "l": "Arm length",
+       "min": 5,
+       "max": 120,
+       "step": 1,
+       "v": 40,
+       "u": "mm"
+      },
+      {
+       "k": "v",
+       "l": "Supply",
+       "min": 3.7,
+       "max": 6,
+       "step": 0.1,
+       "v": 5,
+       "u": "V"
+      }
+     ],
+     "big": "4.2",
+     "unit": "% of stall torque",
+     "share": 0.042193548387096776,
+     "rule": 0.2,
+     "say": "Inside our rule for holding a load for hours: 20% of stall.",
+     "rows": [
+      [
+       "The load asks for",
+       "0.039 N·m"
+      ],
+      [
+       "Stall torque at 5 V",
+       "0.93 N·m"
+      ]
+     ]
+    },
+    {
+     "id": "speed",
+     "t": "How fast is the move?",
+     "in": [
+      {
+       "k": "d",
+       "l": "Turn",
+       "min": 5,
+       "max": 180,
+       "step": 1,
+       "v": 60,
+       "u": "°"
+      },
+      {
+       "k": "v",
+       "l": "Supply",
+       "min": 3.7,
+       "max": 6,
+       "step": 0.1,
+       "v": 5,
+       "u": "V"
+      }
+     ],
+     "big": "123",
+     "unit": "ms, no load",
+     "say": "At 81 rpm. A loaded arm is slower, so read this as the best case.",
+     "rows": [
+      [
+       "Speed",
+       "486 °/s"
+      ]
+     ]
+    },
+    {
+     "id": "fine",
+     "t": "How exact is the fingertip?",
+     "in": [
+      {
+       "k": "a",
+       "l": "Distance from the shaft",
+       "min": 5,
+       "max": 600,
+       "step": 5,
+       "v": 40,
+       "u": "mm"
+      }
+     ],
+     "big": "0.061",
+     "unit": "mm per encoder step",
+     "say": "The maker page we read gives no backlash figure for this model, so gear play is left out.",
+     "rows": [
+      [
+       "Encoder",
+       "4,096 steps a turn"
+      ]
+     ]
+    }
+   ],
+   "where": "4 in Elin's head, 92 g in our model, 4% of the head.",
+   "faq": [
+    {
+     "q": "XL330 or XC330: what is the difference?",
+     "a": "Same case size, same 5 V supply. The XC330-M288-T gives 0.93 N·m at stall where the XL330-M288-T gives 0.52, turns at 81 rpm where the other reaches 103, has metal gears instead of plastic ones, and weighs 23 g against 18 g."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From docs.robotis.com, XC330-M288-T reference page, read on 21 Dec 2026. All 11 values are the maker's own."
+    },
+    {
+     "q": "Can I buy the XC330-M288-T here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": {
+    "title": "Strength for its weight",
+    "sub": "Stall torque divided by mass, at the voltage each maker page recommends. All three work in Elin's head.",
+    "unit": "mN·m per gram",
+    "rows": [
+     [
+      "XM430-W350-T",
+      50,
+      100.0,
+      "xm430-w350-t"
+     ],
+     [
+      "XC330-M288-T",
+      40,
+      80.9,
+      "xc330-m288-t"
+     ],
+     [
+      "XL330-M288-T",
+      29,
+      57.8,
+      "xl330-m288-t"
+     ]
+    ]
+   },
+   "urdf": {
+    "text": "<link name=\"xc330_m288_t\">\n  <inertial>\n    <mass value=\"0.023\"/>\n    <inertia ixx=\"3.511e-06\" iyy=\"2.062e-06\" izz=\"2.982e-06\"\n             ixy=\"0\" ixz=\"0\" iyz=\"0\"/>\n  </inertial>\n</link>\n<limit effort=\"0.93\" velocity=\"8.48\"/>",
+    "shape": "box",
+    "limits": true
+   }
   },
   {
    "slug": "61804-2rs1",
@@ -2377,7 +4540,172 @@
     ]
    ],
    "job": "The neck turns on two of these, one above the other, so the head can be pushed sideways without loading the motor. The 20 mm bore is our reason for this size: the head's cables run through it.",
-   "url": "/parts/61804-2rs1/"
+   "url": "/parts/61804-2rs1/",
+   "short": "61804-2RS1",
+   "pic": "61804-2rs1.webp",
+   "lit": [
+    "S01.G3"
+   ],
+   "spots": [],
+   "modelled": 1,
+   "count": 2,
+   "groups": [
+    [
+     "G",
+     "Neck",
+     "neck"
+    ]
+   ],
+   "inside": [
+    [
+     "Outer ring",
+     "Bearing steel",
+     "maker"
+    ],
+    [
+     "Inner ring",
+     "Bearing steel",
+     "maker"
+    ],
+    [
+     "Balls",
+     "One row, deep groove",
+     "type"
+    ],
+    [
+     "Cage",
+     "Sheet metal",
+     "maker"
+    ],
+    [
+     "Contact seals",
+     "Both sides, touching",
+     "maker"
+    ],
+    [
+     "Grease",
+     "Filled at the factory",
+     "maker"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "life",
+     "t": "How long will it last?",
+     "in": [
+      {
+       "k": "F",
+       "l": "Load on the bearing",
+       "min": 5,
+       "max": 1855,
+       "step": 5,
+       "v": 100,
+       "u": "N"
+      },
+      {
+       "k": "n",
+       "l": "Speed",
+       "min": 1,
+       "max": 3000,
+       "step": 1,
+       "v": 46,
+       "u": "r/min"
+      }
+     ],
+     "big": "over 1 million",
+     "unit": "hours, basic rating life L10",
+     "share": 0.04310344827586207,
+     "rule": 0.5,
+     "say": "Life is not the limit here. The bore and the static load decide the size.",
+     "rows": [
+      [
+       "Static safety, C0 / load",
+       "23.2"
+      ],
+      [
+       "Formula",
+       "(C / P)³ · 10⁶ turns"
+      ]
+     ]
+    },
+    {
+     "id": "lim",
+     "t": "How far from its top speed?",
+     "in": [
+      {
+       "k": "n",
+       "l": "Speed",
+       "min": 1,
+       "max": 13000,
+       "step": 1,
+       "v": 46,
+       "u": "r/min"
+      }
+     ],
+     "big": "0.35",
+     "unit": "% of the speed the maker states",
+     "share": 0.0035384615384615385,
+     "rule": 1,
+     "say": "A robot joint turns slowly, so speed is rarely the limit.",
+     "rows": [
+      [
+       "Speed the maker states",
+       "13,000 r/min"
+      ]
+     ]
+    }
+   ],
+   "where": "2 in Elin's head, 34 g in our model, 1% of the head.",
+   "faq": [
+    {
+     "q": "Will a 61804-2RS1 wear out in a robot neck?",
+     "a": "At 100 N and 46 r/min the basic rating life comes out above one million hours. In a neck the bore for the cables decides the size, not wear."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From skf.com, 61804-2RS1 product page, read on 21 Dec 2026. All 12 values are the maker's own."
+    },
+    {
+     "q": "Can I buy the 61804-2RS1 here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": {
+    "title": "Load rating for its weight",
+    "sub": "Basic dynamic load rating divided by weight, from each maker's page. All four turn in Elin's head.",
+    "unit": "N per gram",
+    "rows": [
+     [
+      "683ZZ",
+      944,
+      100.0,
+      "683zz"
+     ],
+     [
+      "MR52ZZ",
+      896,
+      94.8,
+      "mr52zz"
+     ],
+     [
+      "61800-2RS1",
+      319,
+      33.7,
+      "61800-2rs1"
+     ],
+     [
+      "61804-2RS1",
+      224,
+      23.7,
+      "61804-2rs1"
+     ]
+    ]
+   },
+   "urdf": {
+    "text": "<link name=\"61804_2rs1\">\n  <inertial>\n    <mass value=\"0.018\"/>\n    <inertia ixx=\"1.675e-06\" iyy=\"1.675e-06\" izz=\"3.204e-06\"\n             ixy=\"0\" ixz=\"0\" iyz=\"0\"/>\n  </inertial>\n</link>",
+    "shape": "ring",
+    "limits": false
+   }
   },
   {
    "slug": "61800-2rs1",
@@ -2493,7 +4821,183 @@
     ]
    ],
    "job": "Two XM430 motors tilt and roll the head together through a small differential. Its cross shaft turns on a pair of these, one on each side, so the motors drive and the bearings take the load.",
-   "url": "/parts/61800-2rs1/"
+   "url": "/parts/61800-2rs1/",
+   "short": "61800-2RS1",
+   "pic": "61800-2rs1.webp",
+   "lit": [
+    "S01.G4"
+   ],
+   "spots": [
+    [
+     "S01.G4",
+     44.8,
+     77.8
+    ],
+    [
+     "S01.G4",
+     52.5,
+     77.4
+    ]
+   ],
+   "modelled": 1,
+   "count": 2,
+   "groups": [
+    [
+     "G",
+     "Neck",
+     "neck"
+    ]
+   ],
+   "inside": [
+    [
+     "Outer ring",
+     "Bearing steel",
+     "maker"
+    ],
+    [
+     "Inner ring",
+     "Bearing steel",
+     "maker"
+    ],
+    [
+     "Balls",
+     "One row, deep groove",
+     "type"
+    ],
+    [
+     "Cage",
+     "Sheet metal",
+     "maker"
+    ],
+    [
+     "Contact seals",
+     "Both sides, touching",
+     "maker"
+    ],
+    [
+     "Grease",
+     "Filled at the factory",
+     "maker"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "life",
+     "t": "How long will it last?",
+     "in": [
+      {
+       "k": "F",
+       "l": "Load on the bearing",
+       "min": 5,
+       "max": 665,
+       "step": 5,
+       "v": 80,
+       "u": "N"
+      },
+      {
+       "k": "n",
+       "l": "Speed",
+       "min": 1,
+       "max": 3000,
+       "step": 1,
+       "v": 46,
+       "u": "r/min"
+      }
+     ],
+     "big": "over 1 million",
+     "unit": "hours, basic rating life L10",
+     "share": 0.0963855421686747,
+     "rule": 0.5,
+     "say": "Life is not the limit here. The bore and the static load decide the size.",
+     "rows": [
+      [
+       "Static safety, C0 / load",
+       "10.4"
+      ],
+      [
+       "Formula",
+       "(C / P)³ · 10⁶ turns"
+      ]
+     ]
+    },
+    {
+     "id": "lim",
+     "t": "How far from its top speed?",
+     "in": [
+      {
+       "k": "n",
+       "l": "Speed",
+       "min": 1,
+       "max": 22000,
+       "step": 1,
+       "v": 46,
+       "u": "r/min"
+      }
+     ],
+     "big": "0.21",
+     "unit": "% of the speed the maker states",
+     "share": 0.0020909090909090908,
+     "rule": 1,
+     "say": "A robot joint turns slowly, so speed is rarely the limit.",
+     "rows": [
+      [
+       "Speed the maker states",
+       "22,000 r/min"
+      ]
+     ]
+    }
+   ],
+   "where": "2 in Elin's head, 10 g in our model.",
+   "faq": [
+    {
+     "q": "How much load can a 61800-2RS1 take while standing still?",
+     "a": "SKF gives a static load rating of 0.83 kN. At the 80 N we start from, that leaves a static safety of about 10."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From skf.com, 61800-2RS1 product page, read on 21 Dec 2026. All 12 values are the maker's own."
+    },
+    {
+     "q": "Can I buy the 61800-2RS1 here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": {
+    "title": "Load rating for its weight",
+    "sub": "Basic dynamic load rating divided by weight, from each maker's page. All four turn in Elin's head.",
+    "unit": "N per gram",
+    "rows": [
+     [
+      "683ZZ",
+      944,
+      100.0,
+      "683zz"
+     ],
+     [
+      "MR52ZZ",
+      896,
+      94.8,
+      "mr52zz"
+     ],
+     [
+      "61800-2RS1",
+      319,
+      33.7,
+      "61800-2rs1"
+     ],
+     [
+      "61804-2RS1",
+      224,
+      23.7,
+      "61804-2rs1"
+     ]
+    ]
+   },
+   "urdf": {
+    "text": "<link name=\"61800_2rs1\">\n  <inertial>\n    <mass value=\"0.0054\"/>\n    <inertia ixx=\"1.668e-07\" iyy=\"1.668e-07\" izz=\"3.112e-07\"\n             ixy=\"0\" ixz=\"0\" iyz=\"0\"/>\n  </inertial>\n</link>",
+    "shape": "ring",
+    "limits": false
+   }
   },
   {
    "slug": "684-2z",
@@ -2603,7 +5107,1016 @@
     ]
    ],
    "job": "The jaw swings on a d4 shoulder screw. A 684-2Z sits on each side of the hinge, so the XM430 jaw motor turns the jaw and the two bearings carry it.",
-   "url": "/parts/684-2z/"
+   "url": "/parts/684-2z/",
+   "short": "684ZZ",
+   "pic": "684-2z.webp",
+   "lit": [
+    "S01.F3"
+   ],
+   "spots": [
+    [
+     "S01.F3",
+     38.7,
+     58.8
+    ],
+    [
+     "S01.F3",
+     61.1,
+     57.9
+    ]
+   ],
+   "modelled": 1,
+   "count": 2,
+   "groups": [
+    [
+     "F",
+     "Jaw",
+     "jaw"
+    ]
+   ],
+   "inside": [
+    [
+     "Outer ring",
+     "Steel",
+     "type"
+    ],
+    [
+     "Inner ring",
+     "Steel, 4 mm bore",
+     "type"
+    ],
+    [
+     "Balls",
+     "One row, deep groove",
+     "type"
+    ],
+    [
+     "Shields",
+     "Both sides, no contact",
+     "maker"
+    ],
+    [
+     "Grease",
+     "Filled at the factory",
+     "maker"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "life",
+     "t": "How long will it last?",
+     "in": [
+      {
+       "k": "F",
+       "l": "Load on the bearing",
+       "min": 1,
+       "max": 93,
+       "step": 1,
+       "v": 30,
+       "u": "N"
+      },
+      {
+       "k": "n",
+       "l": "Speed",
+       "min": 1,
+       "max": 3000,
+       "step": 1,
+       "v": 40,
+       "u": "r/min"
+      }
+     ],
+     "big": "over 1 million",
+     "unit": "hours, basic rating life L10",
+     "share": 0.25862068965517243,
+     "rule": 0.5,
+     "say": "Life is not the limit here. The bore and the static load decide the size.",
+     "rows": [
+      [
+       "Static safety, C0 / load",
+       "3.9"
+      ],
+      [
+       "Formula",
+       "(C / P)³ · 10⁶ turns"
+      ]
+     ]
+    },
+    {
+     "id": "lim",
+     "t": "How far from its top speed?",
+     "in": [
+      {
+       "k": "n",
+       "l": "Speed",
+       "min": 1,
+       "max": 70000,
+       "step": 1,
+       "v": 40,
+       "u": "r/min"
+      }
+     ],
+     "big": "0.06",
+     "unit": "% of the speed the maker states",
+     "share": 0.0005714285714285715,
+     "rule": 1,
+     "say": "A robot joint turns slowly, so speed is rarely the limit.",
+     "rows": [
+      [
+       "Speed the maker states",
+       "70,000 r/min"
+      ]
+     ]
+    }
+   ],
+   "where": "2 in Elin's head, 2.2 g in our model.",
+   "faq": [
+    {
+     "q": "Is 684ZZ the same bearing as 638/4-2Z?",
+     "a": "Yes, the same size and shielding: 4 mm bore, 9 mm outside, 4 mm wide, a shield on each side. 684ZZ and 684-2Z are the common names, 638/4-2Z is SKF's own."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From skf.com, 638/4-2Z product page, read on 21 Dec 2026. 8 of the 9 values are the maker's own; the other one is marked as our design or still to verify."
+    },
+    {
+     "q": "Can I buy the 684ZZ here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
+  },
+  {
+   "slug": "ecoflex-00-30",
+   "mpn": "Ecoflex 00-30",
+   "maker": "Smooth-On",
+   "maker_short": "Smooth-On",
+   "kind": "Platinum-cure silicone rubber",
+   "family": "Ecoflex series, super-soft addition-cure silicone",
+   "title": "Ecoflex 00-30: shore hardness, cure time, modulus and a robot face skin",
+   "description": "Ecoflex 00-30 from Smooth-On: Shore 00-30 hardness, 1A:1B mix, 45 min pot life, 4 hour cure, 900% elongation, 100% modulus 10 psi, specific gravity 1.07. Why it is the material of the 2 mm face skin of Elin's robot head.",
+   "lede": "A super-soft platinum-cure silicone: Shore 00-30, mixed 1:1, cured in 4 hours at room temperature, stretching to 900% before it breaks. Elin's face skin is a 2 mm wall of it over a hard face carrier.",
+   "kpis": [
+    [
+     "00-30",
+     "Shore 00 hardness"
+    ],
+    [
+     "900 %",
+     "elongation at break"
+    ],
+    [
+     "4 h",
+     "cure at room temperature"
+    ]
+   ],
+   "source_name": "smooth-on.com, Ecoflex 00-30 product page",
+   "source_url": "https://www.smooth-on.com/products/ecoflex-00-30/",
+   "checked": "2026-12-21",
+   "facts": [
+    [
+     "Shore hardness",
+     "Shore 00-30",
+     "maker"
+    ],
+    [
+     "Mix ratio",
+     "1A:1B by weight or by volume",
+     "maker"
+    ],
+    [
+     "Pot life",
+     "45 minutes",
+     "maker"
+    ],
+    [
+     "Cure time",
+     "4 hours at room temperature",
+     "maker"
+    ],
+    [
+     "Mixed viscosity",
+     "3,000 cps (3 Pa s, our conversion)",
+     "maker"
+    ],
+    [
+     "Specific gravity",
+     "1.07 g/cc",
+     "maker"
+    ],
+    [
+     "Tensile strength",
+     "200 psi (1.38 MPa, our conversion)",
+     "maker"
+    ],
+    [
+     "100% modulus",
+     "10 psi (69 kPa, our conversion)",
+     "maker"
+    ],
+    [
+     "Elongation at break",
+     "900 %",
+     "maker"
+    ],
+    [
+     "Die B tear strength",
+     "38 pli (6.7 N/mm, our conversion)",
+     "maker"
+    ],
+    [
+     "Shrinkage",
+     "less than 0.001 in./in.",
+     "maker"
+    ],
+    [
+     "Useful temperature",
+     "-65 to 450 F (-54 to 232 C, our conversion)",
+     "maker"
+    ],
+    [
+     "Catalyst and colour",
+     "Platinum; translucent, takes Silc Pig pigments",
+     "maker"
+    ],
+    [
+     "Skin contact",
+     "The maker calls it \"Certified Skin Safe\"; its page also says \"For Industrial Use Only\"",
+     "maker"
+    ]
+   ],
+   "drawing": {
+    "w": 100.0,
+    "d": 100.0,
+    "h": null,
+    "pins": 0,
+    "label": "Platinum-cure silicone, Shore 00-30",
+    "type": "material",
+    "shore": 30,
+    "wall": 2.0
+   },
+   "codes": [
+    [
+     "Ecoflex 00-30",
+     "the maker's name; 00-30 is its Shore 00 hardness: the material in Elin's design"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.B1",
+     "Facial skin",
+     1,
+     "/robots/elin/head/#skin"
+    ]
+   ],
+   "job": "The face skin is one piece of this silicone, 2 mm thick on average (our design), stretched over the hard face carrier. The motors under it pull at anchor points, so the skin has to stretch far and come back without tearing: that is why a super-soft, high-elongation silicone. The shape and colour on the site are an illustration.",
+   "url": "/parts/ecoflex-00-30/",
+   "short": "Ecoflex 00-30",
+   "pic": "ecoflex-00-30.webp",
+   "lit": [
+    "S01.B1"
+   ],
+   "spots": [],
+   "modelled": 1,
+   "count": 1,
+   "groups": [
+    [
+     "B",
+     "Skin, hair and neck cover",
+     "skin"
+    ]
+   ],
+   "inside": [
+    [
+     "Part A",
+     "Half of the mix",
+     "maker"
+    ],
+    [
+     "Part B",
+     "Half of the mix",
+     "maker"
+    ],
+    [
+     "Catalyst",
+     "Platinum",
+     "maker"
+    ],
+    [
+     "Pigment",
+     "Silc Pig, for the skin tone",
+     "maker"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "batch",
+     "t": "How much do I mix?",
+     "in": [
+      {
+       "k": "a",
+       "l": "Skin area",
+       "min": 50,
+       "max": 3000,
+       "step": 10,
+       "v": 600,
+       "u": "cm²"
+      },
+      {
+       "k": "h",
+       "l": "Thickness",
+       "min": 1,
+       "max": 6,
+       "step": 0.5,
+       "v": 2,
+       "u": "mm"
+      }
+     ],
+     "big": "128",
+     "unit": "g in all, before what stays in the cup",
+     "say": "Half from A and half from B. Once mixed you have 45 minutes to pour it.",
+     "rows": [
+      [
+       "Part A",
+       "64.2 g"
+      ],
+      [
+       "Part B",
+       "64.2 g"
+      ],
+      [
+       "Volume",
+       "120 ml"
+      ]
+     ]
+    },
+    {
+     "id": "pull",
+     "t": "How hard does the skin pull back?",
+     "in": [
+      {
+       "k": "s",
+       "l": "Stretch",
+       "min": 1,
+       "max": 100,
+       "step": 1,
+       "v": 20,
+       "u": "%"
+      },
+      {
+       "k": "w",
+       "l": "Width of the strip",
+       "min": 5,
+       "max": 60,
+       "step": 1,
+       "v": 20,
+       "u": "mm"
+      },
+      {
+       "k": "h",
+       "l": "Thickness",
+       "min": 1,
+       "max": 6,
+       "step": 0.5,
+       "v": 2,
+       "u": "mm"
+      }
+     ],
+     "big": "0.8",
+     "unit": "N",
+     "share": 0.022222222222222223,
+     "rule": 1,
+     "say": "The bar shows how little that is of the 900% the maker states at break.",
+     "rows": [
+      [
+       "One XL330 motor on a 10 mm arm, at stall",
+       "52 N"
+      ],
+      [
+       "Basis",
+       "maker’s 10 psi at 100% stretch, neo-Hookean rubber"
+      ]
+     ]
+    }
+   ],
+   "where": "Elin's facial skin, 143 g in our model, 6% of the head.",
+   "faq": [
+    {
+     "q": "How much Ecoflex 00-30 does a face skin need?",
+     "a": "For 600 cm² at 2 mm: 128 g in all, 64 g of part A and 64 g of part B. The skin in our model of Elin comes to 143 g."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From smooth-on.com, Ecoflex 00-30 product page, read on 21 Dec 2026. All 14 values are the maker's own."
+    },
+    {
+     "q": "Can I buy the Ecoflex 00-30 here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
+  },
+  {
+   "slug": "683zz",
+   "mpn": "683AZZ",
+   "name": "683ZZ",
+   "maker": "NSK",
+   "maker_short": "NSK",
+   "kind": "Deep groove ball bearing",
+   "family": "Miniature single row deep groove ball bearing, shielded both sides",
+   "title": "683ZZ bearing: 3 x 7 x 3 mm dimensions, weight, NSK 683AZZ",
+   "description": "683ZZ bearing dimensions from NSK, which sells this size as 683AZZ: 3 mm bore, 7 mm outside, 3 mm wide, 0.45 g, 425 N dynamic load rating, 63,000 r/min with grease, shields on both sides. Where four of them carry the eyes of Elin's robot head.",
+   "lede": "Miniature shielded ball bearing, 3 x 7 x 3 mm, 0.45 g. NSK sells this size as 683AZZ; its open 683A is only 2 mm wide. In Elin's head four of them carry the eyes as they turn left and right.",
+   "kpis": [
+    [
+     "ø3 mm",
+     "bore; 7 mm outside, 3 mm wide"
+    ],
+    [
+     "425 N",
+     "basic dynamic load rating"
+    ],
+    [
+     "63,000",
+     "r/min with grease"
+    ]
+   ],
+   "source_name": "nsk.com, 683AZZ Series page",
+   "source_url": "https://www.nsk.com/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/extra-small-ball-bearings-and-miniature-ball-bearings-metric-series/683azz-esm-md.html",
+   "checked": "2026-12-21",
+   "facts": [
+    [
+     "Bore diameter",
+     "3 mm",
+     "maker"
+    ],
+    [
+     "Outside diameter",
+     "7 mm",
+     "maker"
+    ],
+    [
+     "Width",
+     "3 mm",
+     "maker"
+    ],
+    [
+     "Basic dynamic load rating",
+     "425 N",
+     "maker"
+    ],
+    [
+     "Basic static load rating",
+     "130 N",
+     "maker"
+    ],
+    [
+     "Speed, grease lubrication",
+     "63,000 r/min",
+     "maker"
+    ],
+    [
+     "Weight",
+     "0.45 g (approx.)",
+     "maker"
+    ],
+    [
+     "Sealing",
+     "Shield on both sides (ZZ), pressed steel cage",
+     "maker"
+    ],
+    [
+     "Open version",
+     "NSK 683A: 3 x 7 x 2 mm, same load ratings",
+     "maker"
+    ]
+   ],
+   "drawing": {
+    "w": 7.0,
+    "d": 7.0,
+    "h": 3.0,
+    "bore": 3.0,
+    "pins": 0,
+    "label": "Deep groove ball bearing",
+    "type": "bearing"
+   },
+   "codes": [
+    [
+     "683ZZ",
+     "common name for this size, shields on both sides: the code in Elin's design"
+    ],
+    [
+     "683-2Z",
+     "the same size and shielding under its other common name"
+    ],
+    [
+     "683AZZ",
+     "NSK's own designation for this size with shields"
+    ],
+    [
+     "683A",
+     "NSK's open version: 2 mm wide, not the part on this page"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.D6",
+     "Eye gimbal bearings",
+     4,
+     "/robots/elin/head/#eyes"
+    ]
+   ],
+   "job": "Each eye turns left and right inside an aluminium gimbal yoke. A 683ZZ sits at the top and at the bottom of that axis, so the XL330 eye motor turns the eye and the bearings carry it: two per eye, four in the head.",
+   "url": "/parts/683zz/",
+   "short": "683ZZ",
+   "pic": "683zz.webp",
+   "lit": [
+    "S01.D6"
+   ],
+   "spots": [
+    [
+     "S01.D6",
+     48.9,
+     43.9
+    ],
+    [
+     "S01.D6",
+     48.9,
+     34.4
+    ],
+    [
+     "S01.D6",
+     67.2,
+     43.5
+    ],
+    [
+     "S01.D6",
+     67.3,
+     34.3
+    ]
+   ],
+   "modelled": 1,
+   "count": 4,
+   "groups": [
+    [
+     "D",
+     "Eyes",
+     "eyes"
+    ]
+   ],
+   "inside": [
+    [
+     "Outer ring",
+     "Steel",
+     "type"
+    ],
+    [
+     "Inner ring",
+     "Steel, 3 mm bore",
+     "type"
+    ],
+    [
+     "Balls",
+     "One row, deep groove",
+     "type"
+    ],
+    [
+     "Cage",
+     "Pressed steel",
+     "maker"
+    ],
+    [
+     "Shields",
+     "Both sides, no contact",
+     "maker"
+    ],
+    [
+     "Grease",
+     "Still to be read",
+     "read"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "life",
+     "t": "How long will it last?",
+     "in": [
+      {
+       "k": "F",
+       "l": "Load on the bearing",
+       "min": 1,
+       "max": 104,
+       "step": 1,
+       "v": 5,
+       "u": "N"
+      },
+      {
+       "k": "n",
+       "l": "Speed",
+       "min": 1,
+       "max": 3000,
+       "step": 1,
+       "v": 30,
+       "u": "r/min"
+      }
+     ],
+     "big": "over 1 million",
+     "unit": "hours, basic rating life L10",
+     "share": 0.038461538461538464,
+     "rule": 0.5,
+     "say": "Life is not the limit here. The bore and the static load decide the size.",
+     "rows": [
+      [
+       "Static safety, C0 / load",
+       "26"
+      ],
+      [
+       "Formula",
+       "(C / P)³ · 10⁶ turns"
+      ]
+     ]
+    },
+    {
+     "id": "lim",
+     "t": "How far from its top speed?",
+     "in": [
+      {
+       "k": "n",
+       "l": "Speed",
+       "min": 1,
+       "max": 63000,
+       "step": 1,
+       "v": 30,
+       "u": "r/min"
+      }
+     ],
+     "big": "0.05",
+     "unit": "% of the speed the maker states",
+     "share": 0.0004761904761904762,
+     "rule": 1,
+     "say": "A robot joint turns slowly, so speed is rarely the limit.",
+     "rows": [
+      [
+       "Speed the maker states",
+       "63,000 r/min"
+      ]
+     ]
+    }
+   ],
+   "where": "4 in Elin's head, 2.1 g in our model.",
+   "faq": [
+    {
+     "q": "Is 683ZZ the same bearing as NSK 683AZZ?",
+     "a": "Yes, 683AZZ is NSK's own name for this size with shields. Watch the open version: NSK 683A is only 2 mm wide, while the shielded one is 3 mm."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From nsk.com, 683AZZ Series page, read on 21 Dec 2026. All 9 values are the maker's own."
+    },
+    {
+     "q": "Can I buy the 683ZZ here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": {
+    "title": "Load rating for its weight",
+    "sub": "Basic dynamic load rating divided by weight, from each maker's page. All four turn in Elin's head.",
+    "unit": "N per gram",
+    "rows": [
+     [
+      "683ZZ",
+      944,
+      100.0,
+      "683zz"
+     ],
+     [
+      "MR52ZZ",
+      896,
+      94.8,
+      "mr52zz"
+     ],
+     [
+      "61800-2RS1",
+      319,
+      33.7,
+      "61800-2rs1"
+     ],
+     [
+      "61804-2RS1",
+      224,
+      23.7,
+      "61804-2rs1"
+     ]
+    ]
+   },
+   "urdf": {
+    "text": "<link name=\"683zz\">\n  <inertial>\n    <mass value=\"0.00045\"/>\n    <inertia ixx=\"1.969e-09\" iyy=\"1.969e-09\" izz=\"3.263e-09\"\n             ixy=\"0\" ixz=\"0\" iyz=\"0\"/>\n  </inertial>\n</link>",
+    "shape": "ring",
+    "limits": false
+   }
+  },
+  {
+   "slug": "mr52zz",
+   "mpn": "MR52BZZ",
+   "name": "MR52ZZ",
+   "maker": "NSK",
+   "maker_short": "NSK",
+   "kind": "Deep groove ball bearing",
+   "family": "Miniature single row deep groove ball bearing, shielded both sides",
+   "title": "MR52ZZ bearing: 2 x 5 x 2.5 mm dimensions, weight, NSK MR52BZZ",
+   "description": "MR52ZZ bearing dimensions from NSK, which sells this size as MR52BZZ: 2 mm bore, 5 mm outside, 2.5 mm wide, 0.23 g, 206 N dynamic load rating, 85,000 r/min with grease, shields on both sides. Where four of them carry the eyelids of Elin's robot head.",
+   "lede": "Miniature shielded ball bearing, 2 x 5 x 2.5 mm, 0.23 g. NSK sells this size as MR52BZZ; its open MR52B is 2 mm wide. In Elin's head four of them carry the eyelid pivots.",
+   "kpis": [
+    [
+     "ø2 mm",
+     "bore; 5 mm outside, 2.5 mm wide"
+    ],
+    [
+     "206 N",
+     "basic dynamic load rating"
+    ],
+    [
+     "85,000",
+     "r/min with grease"
+    ]
+   ],
+   "source_name": "nsk.com, MR52BZZ Series page",
+   "source_url": "https://www.nsk.com/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/extra-small-ball-bearings-and-miniature-ball-bearings-metric-series/mr52bzz-esm-md.html",
+   "checked": "2026-12-21",
+   "facts": [
+    [
+     "Bore diameter",
+     "2 mm",
+     "maker"
+    ],
+    [
+     "Outside diameter",
+     "5 mm",
+     "maker"
+    ],
+    [
+     "Width",
+     "2.5 mm",
+     "maker"
+    ],
+    [
+     "Basic dynamic load rating",
+     "206 N",
+     "maker"
+    ],
+    [
+     "Basic static load rating",
+     "58 N",
+     "maker"
+    ],
+    [
+     "Speed, grease lubrication",
+     "85,000 r/min",
+     "maker"
+    ],
+    [
+     "Weight",
+     "0.23 g (approx.)",
+     "maker"
+    ],
+    [
+     "Sealing",
+     "Shield on both sides (ZZ), pressed steel cage",
+     "maker"
+    ],
+    [
+     "Open version",
+     "NSK MR52B: 2 x 5 x 2 mm, same load ratings",
+     "maker"
+    ]
+   ],
+   "drawing": {
+    "w": 5.0,
+    "d": 5.0,
+    "h": 2.5,
+    "bore": 2.0,
+    "pins": 0,
+    "label": "Deep groove ball bearing",
+    "type": "bearing"
+   },
+   "codes": [
+    [
+     "MR52ZZ",
+     "common name for this size, shields on both sides: the code in Elin's design"
+    ],
+    [
+     "MR52-2Z",
+     "the same size and shielding under its other common name"
+    ],
+    [
+     "MR52BZZ",
+     "NSK's own designation for this size with shields"
+    ],
+    [
+     "MR52B",
+     "NSK's open version: 2 mm wide, not the part on this page"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.E4",
+     "Eyelid pivot bearings",
+     4,
+     "/robots/elin/head/#eyelids"
+    ]
+   ],
+   "job": "The upper and lower lids of each eye swing on a pivot across the eye, driven by two XL330 motors. An MR52ZZ sits at each end of that pivot: two per eye, four in the head.",
+   "url": "/parts/mr52zz/",
+   "short": "MR52ZZ",
+   "pic": "mr52zz.webp",
+   "lit": [
+    "S01.E4"
+   ],
+   "spots": [
+    [
+     "S01.E4",
+     46.5,
+     39.2
+    ],
+    [
+     "S01.E4",
+     54.8,
+     39.1
+    ],
+    [
+     "S01.E4",
+     65.1,
+     39.0
+    ],
+    [
+     "S01.E4",
+     73.0,
+     39.0
+    ]
+   ],
+   "modelled": 1,
+   "count": 4,
+   "groups": [
+    [
+     "E",
+     "Eyelids",
+     "eyelids"
+    ]
+   ],
+   "inside": [
+    [
+     "Outer ring",
+     "Steel",
+     "type"
+    ],
+    [
+     "Inner ring",
+     "Steel, 2 mm bore",
+     "type"
+    ],
+    [
+     "Balls",
+     "One row, deep groove",
+     "type"
+    ],
+    [
+     "Cage",
+     "Pressed steel",
+     "maker"
+    ],
+    [
+     "Shields",
+     "Both sides, no contact",
+     "maker"
+    ],
+    [
+     "Grease",
+     "Still to be read",
+     "read"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "life",
+     "t": "How long will it last?",
+     "in": [
+      {
+       "k": "F",
+       "l": "Load on the bearing",
+       "min": 1,
+       "max": 46,
+       "step": 1,
+       "v": 3,
+       "u": "N"
+      },
+      {
+       "k": "n",
+       "l": "Speed",
+       "min": 1,
+       "max": 3000,
+       "step": 1,
+       "v": 30,
+       "u": "r/min"
+      }
+     ],
+     "big": "over 1 million",
+     "unit": "hours, basic rating life L10",
+     "share": 0.05172413793103448,
+     "rule": 0.5,
+     "say": "Life is not the limit here. The bore and the static load decide the size.",
+     "rows": [
+      [
+       "Static safety, C0 / load",
+       "19.3"
+      ],
+      [
+       "Formula",
+       "(C / P)³ · 10⁶ turns"
+      ]
+     ]
+    },
+    {
+     "id": "lim",
+     "t": "How far from its top speed?",
+     "in": [
+      {
+       "k": "n",
+       "l": "Speed",
+       "min": 1,
+       "max": 85000,
+       "step": 1,
+       "v": 30,
+       "u": "r/min"
+      }
+     ],
+     "big": "0.04",
+     "unit": "% of the speed the maker states",
+     "share": 0.00035294117647058826,
+     "rule": 1,
+     "say": "A robot joint turns slowly, so speed is rarely the limit.",
+     "rows": [
+      [
+       "Speed the maker states",
+       "85,000 r/min"
+      ]
+     ]
+    }
+   ],
+   "where": "4 in Elin's head, 0.99 g in our model.",
+   "faq": [
+    {
+     "q": "Is MR52ZZ the same bearing as NSK MR52BZZ?",
+     "a": "Yes, MR52BZZ is NSK's own name for this size with shields. The open MR52B is 2 mm wide, while the shielded one is 2.5 mm."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From nsk.com, MR52BZZ Series page, read on 21 Dec 2026. All 9 values are the maker's own."
+    },
+    {
+     "q": "Can I buy the MR52ZZ here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": {
+    "title": "Load rating for its weight",
+    "sub": "Basic dynamic load rating divided by weight, from each maker's page. All four turn in Elin's head.",
+    "unit": "N per gram",
+    "rows": [
+     [
+      "683ZZ",
+      944,
+      100.0,
+      "683zz"
+     ],
+     [
+      "MR52ZZ",
+      896,
+      94.8,
+      "mr52zz"
+     ],
+     [
+      "61800-2RS1",
+      319,
+      33.7,
+      "61800-2rs1"
+     ],
+     [
+      "61804-2RS1",
+      224,
+      23.7,
+      "61804-2rs1"
+     ]
+    ]
+   },
+   "urdf": {
+    "text": "<link name=\"mr52zz\">\n  <inertial>\n    <mass value=\"0.00023\"/>\n    <inertia ixx=\"5.367e-10\" iyy=\"5.367e-10\" izz=\"8.338e-10\"\n             ixy=\"0\" ixz=\"0\" iyz=\"0\"/>\n  </inertial>\n</link>",
+    "shape": "ring",
+    "limits": false
+   }
   },
   {
    "slug": "sn74lvc2g241",
@@ -2629,7 +6142,7 @@
      "output drive"
     ]
    ],
-   "source_name": "ti.com, SN74LVC2G241 product page",
+   "source_name": "ti.com, SN74LVC2G241 product page and data sheet SCES210P (HTML)",
    "source_url": "https://www.ti.com/product/SN74LVC2G241",
    "checked": "2026-12-21",
    "facts": [
@@ -2674,13 +6187,38 @@
      "maker"
     ],
     [
-     "Data sheet",
-     "Rev. P (named on the maker's page)",
+     "Pins, from the data sheet table",
+     "1: 1OE, output enable, active low; 2: 1A in; 3: 2Y out; 4: GND; 5: 2A in; 6: 1Y out; 7: 2OE, output enable, active high; 8: VCC",
      "maker"
     ],
     [
-     "Pinout and timing tables",
-     "In the data sheet, not read yet",
+     "Propagation delay A to Y, max",
+     "4.3 ns at 3.3 V, 4.0 ns at 5 V (-40 to 85 °C); 5.3 ns and 4.2 ns (-40 to 125 °C)",
+     "maker"
+    ],
+    [
+     "Enable and disable time, max",
+     "enable 4.7 ns, disable 4.6 ns at 3.3 V (-40 to 85 °C)",
+     "maker"
+    ],
+    [
+     "Absolute maximum ratings",
+     "supply and inputs -0.5 to 6.5 V; output current ±50 mA continuous, ±100 mA through VCC or GND; junction 150 °C; storage -65 to 150 °C",
+     "maker"
+    ],
+    [
+     "Power dissipation capacitance",
+     "20 pF per buffer at 3.3 V with outputs enabled, 2 pF with outputs disabled (10 MHz, 25 °C)",
+     "maker"
+    ],
+    [
+     "Data sheet",
+     "SCES210, revision P, read as TI's HTML page on 21 Dec 2026",
+     "maker"
+    ],
+    [
+     "Package height",
+     "the package drawings are only in the PDF data sheet, not read",
      "verify"
     ]
    ],
@@ -2715,7 +6253,886 @@
     ]
    ],
    "job": "The servos talk on one shared wire. The controller sends on one pin and listens on another; this buffer joins them and lets the controller switch the wire between talking and listening, one enable line per direction.",
-   "url": "/parts/sn74lvc2g241/"
+   "url": "/parts/sn74lvc2g241/",
+   "short": "SN74LVC2G241",
+   "pic": "sn74lvc2g241.webp",
+   "lit": [
+    "S01.K3"
+   ],
+   "spots": [
+    [
+     "S01.K3",
+     46.5,
+     33.5
+    ],
+    [
+     "S01.K3",
+     52.9,
+     33.5
+    ]
+   ],
+   "modelled": 1,
+   "count": 2,
+   "groups": [
+    [
+     "K",
+     "Electronics",
+     "electronics"
+    ]
+   ],
+   "inside": [
+    [
+     "Buffer 1",
+     "3-state output",
+     "maker"
+    ],
+    [
+     "Buffer 2",
+     "3-state output",
+     "maker"
+    ],
+    [
+     "Package",
+     "VSSOP, 8 leads",
+     "maker"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "bus",
+     "t": "Is it quick enough for the servo bus?",
+     "in": [
+      {
+       "k": "b",
+       "l": "Bus speed",
+       "opts": [
+        [
+         "57.6 kbps",
+         57600
+        ],
+        [
+         "1 Mbps",
+         1000000
+        ],
+        [
+         "4 Mbps",
+         4000000
+        ],
+        [
+         "4.5 Mbps",
+         4500000
+        ]
+       ],
+       "v": 4000000
+      }
+     ],
+     "big": "4",
+     "unit": "% of one bit",
+     "share": 0.04,
+     "rule": 0.25,
+     "say": "The buffer’s worst delay is 10 ns, a sliver of a bit even at full speed.",
+     "rows": [
+      [
+       "One bit lasts",
+       "250 ns"
+      ]
+     ]
+    }
+   ],
+   "where": "2 in Elin's head, under 0.1 g in our model.",
+   "faq": [
+    {
+     "q": "Is an SN74LVC2G241 quick enough for a 4 Mbps servo bus?",
+     "a": "Yes. One bit lasts 250 ns at 4 Mbps and the buffer's worst delay is 10 ns, 4% of a bit."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From ti.com, SN74LVC2G241 product page and data sheet SCES210P (HTML), read on 21 Dec 2026. 14 of the 15 values are the maker's own; the other one is marked as our design or still to verify."
+    },
+    {
+     "q": "Can I buy the SN74LVC2G241 here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
+  },
+  {
+   "slug": "t5848",
+   "mpn": "T5848",
+   "maker": "TDK InvenSense",
+   "maker_short": "TDK",
+   "kind": "I2S MEMS microphone",
+   "family": "SmartSound bottom-port digital microphone, multi-mode",
+   "title": "T5848 microphone: TDK InvenSense I2S MEMS mic specs, 1.8 V, 3.5 x 2.65 mm",
+   "description": "T5848 microphone specs from TDK InvenSense: I2S MEMS mic, 1.8 V, 68 dBA SNR, 133 dB SPL overload, 3.5 x 2.65 x 0.98 mm. Four hear for Elin's robot head.",
+   "lede": "Digital MEMS microphone with an I2S output, so it talks straight to a microcontroller without an audio codec. It runs at 1.8 V. In Elin's head four of them listen, in two left and right pairs.",
+   "kpis": [
+    [
+     "68 dBA",
+     "signal-to-noise, high quality mode"
+    ],
+    [
+     "133 dB SPL",
+     "acoustic overload point"
+    ],
+    [
+     "1.8 V",
+     "supply, 1.62 to 1.98 V"
+    ]
+   ],
+   "source_name": "TDK InvenSense, T5848 data sheet DS-000479 rev 1.0",
+   "source_url": "https://invensense.tdk.com/documents/mems-microphones/datasheet-product-brief/ds-000479-t5848-datasheet.pdf",
+   "checked": "2026-12-21",
+   "facts": [
+    [
+     "Interface",
+     "I2S, 24-bit word with 20-bit data",
+     "maker"
+    ],
+    [
+     "Supply voltage",
+     "1.62 to 1.98 V, 1.8 V typical",
+     "maker"
+    ],
+    [
+     "Sensitivity",
+     "-37 dBFS ±1 dB (high quality); -26 dBFS (low power)",
+     "maker"
+    ],
+    [
+     "Signal-to-noise ratio",
+     "68 dBA (high quality); 64 dBA (low power)",
+     "maker"
+    ],
+    [
+     "Acoustic overload point",
+     "133 dB SPL (high quality); 119 dB SPL (low power)",
+     "maker"
+    ],
+    [
+     "Current",
+     "310 µA (high quality); 120 µA (low power); 9 µA asleep",
+     "maker"
+    ],
+    [
+     "Clock",
+     "2.0 to 3.7 MHz (high quality); 600 to 800 kHz (low power)",
+     "maker"
+    ],
+    [
+     "Frequency response",
+     "27 Hz to 18 kHz",
+     "maker"
+    ],
+    [
+     "Package",
+     "3.5 x 2.65 x 0.98 mm surface mount, sound port underneath, 8 pads",
+     "maker"
+    ],
+    [
+     "Temperature range",
+     "-40 to 85 °C",
+     "maker"
+    ],
+    [
+     "Data sheet status",
+     "Revision 1.0 of 18 Mar 2024, marked as preproduction information that may change",
+     "maker"
+    ]
+   ],
+   "drawing": {
+    "w": 3.5,
+    "d": 2.65,
+    "h": 0.98,
+    "pins": 8,
+    "label": "8-pad surface mount, bottom port"
+   },
+   "codes": [
+    [
+     "MMICT5848-00-012",
+     "the orderable part on a 13 inch reel, -40 to 85 °C: the code in Elin's design"
+    ],
+    [
+     "EV_T5848-FX2",
+     "TDK's flex evaluation board for the microphone, not the part itself"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.H1",
+     "Microphones, two left and right pairs",
+     4,
+     "/robots/elin/head/#voice"
+    ]
+   ],
+   "job": "Four microphones let the head hear where a voice comes from. Two share each data line: one strapped to the left channel, one to the right. They take 1.8 V from their own regulator, and a level shifter joins them to the 3.3 V controller.",
+   "url": "/parts/t5848/",
+   "short": "T5848",
+   "pic": "t5848.webp",
+   "lit": [
+    "S01.H1"
+   ],
+   "spots": [
+    [
+     "S01.H1",
+     34.6,
+     19.8
+    ],
+    [
+     "S01.H1",
+     31.2,
+     38.5
+    ],
+    [
+     "S01.H1",
+     62.1,
+     20.5
+    ],
+    [
+     "S01.H1",
+     65.7,
+     38.5
+    ]
+   ],
+   "modelled": 1,
+   "count": 4,
+   "groups": [
+    [
+     "H",
+     "Voice and hearing",
+     "voice"
+    ]
+   ],
+   "inside": [
+    [
+     "Sound port",
+     "Underneath, through the board",
+     "maker"
+    ],
+    [
+     "Membrane",
+     "Moves with the sound",
+     "type"
+    ],
+    [
+     "Converter",
+     "20-bit data in a 24-bit word",
+     "maker"
+    ],
+    [
+     "Digital port",
+     "I2S",
+     "maker"
+    ],
+    [
+     "Package",
+     "3.5 x 2.65 mm, 8 pads",
+     "maker"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "level",
+     "t": "What will the microphone read?",
+     "in": [
+      {
+       "k": "s",
+       "l": "Sound at the microphone",
+       "min": 30,
+       "max": 135,
+       "step": 1,
+       "v": 65,
+       "u": "dB SPL"
+      },
+      {
+       "k": "m",
+       "l": "Mode",
+       "opts": [
+        [
+         "High quality",
+         "hq"
+        ],
+        [
+         "Low power",
+         "lp"
+        ]
+       ],
+       "v": "hq"
+      }
+     ],
+     "big": "-66",
+     "unit": "dBFS",
+     "share": 0.48872180451127817,
+     "rule": 1,
+     "say": "That is 39 dB above the microphone’s own noise.",
+     "rows": [
+      [
+       "Its own noise",
+       "26 dBA SPL"
+      ],
+      [
+       "Overload point",
+       "133 dB SPL"
+      ],
+      [
+       "Current",
+       "310 µA"
+      ]
+     ]
+    },
+    {
+     "id": "side",
+     "t": "Which side is the voice on?",
+     "in": [
+      {
+       "k": "d",
+       "l": "Distance between two microphones",
+       "min": 10,
+       "max": 200,
+       "step": 1,
+       "v": 120,
+       "u": "mm"
+      },
+      {
+       "k": "a",
+       "l": "Angle of the voice from straight ahead",
+       "min": 0,
+       "max": 90,
+       "step": 1,
+       "v": 30,
+       "u": "°"
+      }
+     ],
+     "big": "175",
+     "unit": "µs later at the far microphone",
+     "share": 0.49999983786263447,
+     "rule": 1,
+     "say": "At 48,000 samples a second that is 8.4 samples, enough to tell the side.",
+     "rows": [
+      [
+       "Speed of sound in air at 20 °C",
+       "343 m/s"
+      ],
+      [
+       "Most it can be at this distance",
+       "350 µs"
+      ]
+     ]
+    }
+   ],
+   "where": "4 in Elin's head, under 0.1 g in our model.",
+   "faq": [
+    {
+     "q": "How loud a sound can a T5848 take?",
+     "a": "133 dB SPL in high quality mode and 119 dB SPL in low power mode, before the point the maker calls acoustic overload."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From TDK InvenSense, T5848 data sheet DS-000479 rev 1.0, read on 21 Dec 2026. All 11 values are the maker's own."
+    },
+    {
+     "q": "Can I buy the T5848 here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
+  },
+  {
+   "slug": "txu0204",
+   "mpn": "TXU0204",
+   "maker": "Texas Instruments",
+   "maker_short": "TI",
+   "kind": "Voltage level translator",
+   "family": "4-bit fixed-direction level shifter, 1.1 to 5.5 V on each side",
+   "title": "TXU0204 level shifter: 4-bit fixed direction, TSSOP-14 TXU0204PWR specs",
+   "description": "TXU0204 specs from TI: 4-bit fixed-direction level shifter, 1.1 to 5.5 V each side, 200 Mbps, Schmitt-trigger inputs. It joins Elin's 1.8 V mics to 3.3 V.",
+   "lede": "Four one-way channels between two supply voltages: two go from side A to side B and two come back. In Elin's head it joins the 1.8 V microphones to the 3.3 V controller.",
+   "kpis": [
+    [
+     "4",
+     "fixed-direction channels, 2 each way"
+    ],
+    [
+     "1.1 to 5.5 V",
+     "on each side"
+    ],
+    [
+     "200 Mbps",
+     "max, 3.3 to 5 V"
+    ]
+   ],
+   "source_name": "ti.com, TXU0204 product page and data sheet SCES936A",
+   "source_url": "https://www.ti.com/product/TXU0204",
+   "checked": "2026-12-21",
+   "facts": [
+    [
+     "Function",
+     "4-bit noninverting fixed-direction level translator: A1, A2 in to B1Y, B2Y out; B3, B4 in to A3Y, A4Y out",
+     "maker"
+    ],
+    [
+     "Supply, each side",
+     "1.1 to 5.5 V",
+     "maker"
+    ],
+    [
+     "Data rate",
+     "up to 200 Mbps (3.3 to 5.0 V)",
+     "maker"
+    ],
+    [
+     "Inputs",
+     "Schmitt trigger, with 5 MOhm typical pull-downs built in",
+     "maker"
+    ],
+    [
+     "Outputs",
+     "push-pull; OE low puts every output in high impedance",
+     "maker"
+    ],
+    [
+     "Supply current",
+     "2.5 µA max at 25 °C",
+     "maker"
+    ],
+    [
+     "Power-off behaviour",
+     "partial power down (Ioff) and supply isolation, as named on the maker's page",
+     "maker"
+    ],
+    [
+     "Packages",
+     "TSSOP-14 5.0 x 4.4 mm; VQFN-14 3.0 x 2.5 mm; UQFN-12 2.0 x 1.7 mm; X2SON-12 1.7 x 1.0 mm",
+     "maker"
+    ],
+    [
+     "Temperature range",
+     "-40 to 125 °C",
+     "maker"
+    ]
+   ],
+   "drawing": {
+    "w": 5.0,
+    "d": 4.4,
+    "h": null,
+    "pins": 14,
+    "label": "TSSOP-14 (PW)"
+   },
+   "codes": [
+    [
+     "TXU0204PWR",
+     "TSSOP-14 on a reel of 2,000: chosen for Elin's head board on 21 Dec 2026, easy to solder and inspect by hand"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.K1",
+     "Microphone level shifter on the head controller board (chosen, not in the 3D model yet)",
+     1,
+     "/robots/elin/head/#electronics"
+    ]
+   ],
+   "job": "The microphones run at 1.8 V and the controller at 3.3 V. Two channels carry the clock and word select down to the microphones; the other two bring the two data lines up to the controller. Its built-in pull-downs are too weak for the microphone data lines, so each data line also gets a 100 kOhm resistor to ground, as TDK asks.",
+   "url": "/parts/txu0204/",
+   "short": "TXU0204",
+   "pic": "",
+   "lit": [
+    "S01.K1"
+   ],
+   "spots": [],
+   "modelled": 0,
+   "count": 1,
+   "groups": [
+    [
+     "K",
+     "Electronics",
+     "electronics"
+    ]
+   ],
+   "inside": [
+    [
+     "Two channels A to B",
+     "Schmitt-trigger input, push-pull output",
+     "maker"
+    ],
+    [
+     "Two channels B to A",
+     "Schmitt-trigger input, push-pull output",
+     "maker"
+    ],
+    [
+     "Pull-downs",
+     "5 MΩ typical at each input",
+     "maker"
+    ],
+    [
+     "Package",
+     "TSSOP, 14 leads",
+     "maker"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "idle",
+     "t": "How fast does an idle line fall?",
+     "in": [
+      {
+       "k": "c",
+       "l": "Wire and pin capacitance",
+       "min": 5,
+       "max": 100,
+       "step": 1,
+       "v": 20,
+       "u": "pF"
+      },
+      {
+       "k": "r",
+       "l": "Added resistor to ground",
+       "opts": [
+        [
+         "None",
+         0
+        ],
+        [
+         "1 MΩ",
+         1000000
+        ],
+        [
+         "100 kΩ",
+         100000
+        ]
+       ],
+       "v": 100000
+      }
+     ],
+     "big": "4.3",
+     "unit": "µs from 90% to 10%",
+     "say": "With the resistor added, beside the 5 MΩ inside the chip.",
+     "rows": [
+      [
+       "Resistance to ground",
+       "98 kΩ"
+      ],
+      [
+       "One clock period at 3.072 MHz",
+       "0.33 µs"
+      ]
+     ]
+    },
+    {
+     "id": "clk",
+     "t": "Is it quick enough for the microphones?",
+     "in": [
+      {
+       "k": "s",
+       "l": "Sample rate",
+       "opts": [
+        [
+         "32 kHz",
+         32000
+        ],
+        [
+         "48 kHz",
+         48000
+        ]
+       ],
+       "v": 48000
+      }
+     ],
+     "big": "3.072",
+     "unit": "MHz bit clock, 64 bits per sample pair",
+     "share": 0.01536,
+     "rule": 1,
+     "say": "The maker’s 200 Mbps is stated between 3.3 and 5 V. We have not read the figure for a 1.8 V side yet.",
+     "rows": [
+      [
+       "The T5848 takes",
+       "2.0 to 3.7 MHz, high quality mode"
+      ]
+     ]
+    }
+   ],
+   "where": "Chosen for the head controller board, which is lit here. It is not in our 3D model yet.",
+   "faq": [
+    {
+     "q": "Why add a 100 kΩ resistor to each microphone line?",
+     "a": "The pull-downs inside the chip are about 5 MΩ. With 20 pF on the wire an idle line takes about 220 µs to fall through them, and about 4.3 µs with the extra 100 kΩ."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From ti.com, TXU0204 product page and data sheet SCES936A, read on 21 Dec 2026. All 9 values are the maker's own."
+    },
+    {
+     "q": "Can I buy the TXU0204 here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
+  },
+  {
+   "slug": "tlv775",
+   "mpn": "TLV775",
+   "maker": "Texas Instruments",
+   "maker_short": "TI",
+   "kind": "LDO voltage regulator",
+   "family": "500 mA low-dropout regulator with enable, fixed outputs 0.6 to 3.3 V",
+   "title": "TLV775 LDO regulator: 500 mA, 1.8 V TLV77518PDBVR specs, SOT-23-5",
+   "description": "TLV775 specs from TI: 500 mA LDO regulator, 1.5 to 5.5 V in, fixed outputs to 3.3 V, 2 % accuracy, SOT-23-5. The 1.8 V TLV77518PDBVR feeds Elin's mics.",
+   "lede": "A small linear regulator that gives a fixed voltage up to 500 mA from a 1.5 to 5.5 V input. In Elin's head the 1.8 V version feeds the four microphones from the 3.3 V rail.",
+   "kpis": [
+    [
+     "500 mA",
+     "output current"
+    ],
+    [
+     "1.5 to 5.5 V",
+     "input"
+    ],
+    [
+     "±2 %",
+     "output accuracy"
+    ]
+   ],
+   "source_name": "ti.com, TLV775 product page and data sheet SBVS471B",
+   "source_url": "https://www.ti.com/product/TLV775",
+   "checked": "2026-12-21",
+   "facts": [
+    [
+     "Output current",
+     "up to 500 mA",
+     "maker"
+    ],
+    [
+     "Input voltage",
+     "1.5 to 5.5 V",
+     "maker"
+    ],
+    [
+     "Fixed outputs",
+     "0.8, 1, 1.05, 1.2, 1.5, 1.8, 2.5, 2.8, 3 and 3.3 V",
+     "maker"
+    ],
+    [
+     "Accuracy",
+     "±2 %",
+     "maker"
+    ],
+    [
+     "Dropout",
+     "225 mV typical",
+     "maker"
+    ],
+    [
+     "Ripple rejection (PSRR)",
+     "56 dB at 100 kHz",
+     "maker"
+    ],
+    [
+     "Output noise",
+     "90 µVrms",
+     "maker"
+    ],
+    [
+     "Quiescent current",
+     "89 µA typical",
+     "maker"
+    ],
+    [
+     "Capacitors",
+     "output 0.47 to 40 µF effective; input 1 µF nominal",
+     "maker"
+    ],
+    [
+     "Package for Elin",
+     "SOT-23, 5 pins (DBV), 2.9 x 2.8 mm",
+     "maker"
+    ],
+    [
+     "Temperature range",
+     "-40 to 125 °C",
+     "maker"
+    ]
+   ],
+   "drawing": {
+    "w": 2.9,
+    "d": 2.8,
+    "h": null,
+    "pins": 5,
+    "label": "SOT-23-5 (DBV)"
+   },
+   "codes": [
+    [
+     "TLV77518PDBVR",
+     "1.8 V output, active output discharge (P), SOT-23-5, reel of 3,000: the part in Elin's head"
+    ],
+    [
+     "TLV775xx(x)(P)yyyz",
+     "how TI names the family: xx is the voltage (18 = 1.8 V), P the output discharge, yyy the package, z the reel"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.K1",
+     "1.8 V supply for the four microphones on the head controller board (chosen, not in the 3D model yet)",
+     1,
+     "/robots/elin/head/#electronics"
+    ]
+   ],
+   "job": "It takes the head board's 3.3 V rail down to 1.8 V for the four T5848 microphones, which draw about 1.24 mA together (4 x 310 µA). 1 µF capacitors sit at its input and output, because TI warns that the working value of a capacitor is often half its marked value.",
+   "url": "/parts/tlv775/",
+   "short": "TLV775",
+   "pic": "",
+   "lit": [
+    "S01.K1"
+   ],
+   "spots": [],
+   "modelled": 0,
+   "count": 1,
+   "groups": [
+    [
+     "K",
+     "Electronics",
+     "electronics"
+    ]
+   ],
+   "inside": [
+    [
+     "Pass transistor",
+     "Carries up to 500 mA",
+     "maker"
+    ],
+    [
+     "Control loop",
+     "Holds the output within 2 %",
+     "maker"
+    ],
+    [
+     "Enable",
+     "Turns the output on and off",
+     "maker"
+    ],
+    [
+     "Output discharge",
+     "In the P version, the one in Elin",
+     "maker"
+    ],
+    [
+     "Package",
+     "SOT-23, 5 leads",
+     "maker"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "heat",
+     "t": "How much turns into heat?",
+     "in": [
+      {
+       "k": "v",
+       "l": "Input",
+       "min": 1.9,
+       "max": 5.5,
+       "step": 0.1,
+       "v": 3.3,
+       "u": "V"
+      },
+      {
+       "k": "i",
+       "l": "Current",
+       "min": 1,
+       "max": 500,
+       "step": 1,
+       "v": 50,
+       "u": "mA"
+      }
+     ],
+     "big": "75",
+     "unit": "mW of heat, 1.8 V out",
+     "say": "Everything above 1.8 V turns into heat in a linear regulator.",
+     "rows": [
+      [
+       "Room above the output",
+       "1,500 mV"
+      ],
+      [
+       "Reaches the load",
+       "55%"
+      ]
+     ]
+    },
+    {
+     "id": "mics",
+     "t": "How many microphones can it feed?",
+     "in": [
+      {
+       "k": "n",
+       "l": "T5848 microphones",
+       "min": 1,
+       "max": 64,
+       "step": 1,
+       "v": 4,
+       "u": ""
+      },
+      {
+       "k": "m",
+       "l": "Mode",
+       "opts": [
+        [
+         "High quality",
+         310
+        ],
+        [
+         "Low power",
+         120
+        ],
+        [
+         "Asleep",
+         9
+        ]
+       ],
+       "v": 310
+      }
+     ],
+     "big": "1.24",
+     "unit": "mA of 500 mA",
+     "share": 0.00248,
+     "rule": 1,
+     "say": "The regulator is far from its limit. It is chosen for its small size and quiet output.",
+     "rows": [
+      [
+       "Each microphone",
+       "310 µA"
+      ],
+      [
+       "The regulator itself",
+       "89 µA typical"
+      ]
+     ]
+    }
+   ],
+   "where": "Chosen for the head controller board, which is lit here. It is not in our 3D model yet.",
+   "faq": [
+    {
+     "q": "Does a TLV775 get warm feeding four microphones?",
+     "a": "No. Four T5848 draw 1.24 mA together, so going from 3.3 V to 1.8 V turns under 2 mW into heat."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From ti.com, TLV775 product page and data sheet SBVS471B, read on 21 Dec 2026. All 11 values are the maker's own."
+    },
+    {
+     "q": "Can I buy the TLV775 here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
   },
   {
    "slug": "iso-4762",
@@ -2848,7 +7265,122 @@
     ]
    ],
    "job": "One screw family in three sizes. A socket head sits in a counterbore and is turned from straight above, which matters inside a crowded head; sixty of the eighty-eight take the same 2.5 mm key.",
-   "url": "/parts/iso-4762/"
+   "url": "/parts/iso-4762/",
+   "short": "ISO 4762",
+   "pic": "iso-4762.webp",
+   "lit": [
+    "S01.M2",
+    "S01.M3",
+    "S01.M4",
+    "S01.M7"
+   ],
+   "spots": [],
+   "modelled": 1,
+   "count": 88,
+   "groups": [
+    [
+     "M",
+     "Fasteners",
+     "fasteners"
+    ]
+   ],
+   "inside": [
+    [
+     "Head",
+     "Cylinder with a hexagon socket",
+     "maker"
+    ],
+    [
+     "Thread",
+     "Metric coarse, M2.5 to M4 here",
+     "maker"
+    ],
+    [
+     "Finish",
+     "Black oxide in Elin",
+     "design"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "tor",
+     "t": "How tight should it be?",
+     "in": [
+      {
+       "k": "d",
+       "l": "Size",
+       "opts": [
+        [
+         "M2.5",
+         "2.5,3.39,2"
+        ],
+        [
+         "M3",
+         "3,5.03,2.5"
+        ],
+        [
+         "M4",
+         "4,8.78,3"
+        ]
+       ],
+       "v": "3,5.03,2.5"
+      },
+      {
+       "k": "c",
+       "l": "Class",
+       "opts": [
+        [
+         "8.8",
+         580
+        ],
+        [
+         "10.9",
+         830
+        ],
+        [
+         "12.9",
+         970
+        ]
+       ],
+       "v": 970
+      }
+     ],
+     "big": "2.2",
+     "unit": "N·m, dry, in steel",
+     "say": "Into brass inserts in printed plastic use far less: the insert gives before the screw.",
+     "rows": [
+      [
+       "Clamp force",
+       "3,659 N"
+      ],
+      [
+       "Hex key",
+       "2.5 mm"
+      ],
+      [
+       "Basis",
+       "75% of proof load, friction factor 0.2"
+      ]
+     ]
+    }
+   ],
+   "where": "88 in Elin's head, 78 g in our model, 3% of the head.",
+   "faq": [
+    {
+     "q": "How tight should an M3 socket head screw be?",
+     "a": "Dry, in steel, class 12.9: about 2.2 N·m, for a clamp force near 3,700 N. Brass inserts in printed plastic take far less."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From fasteners.eu, dimension table according to ISO 4762, read on 21 Dec 2026. 6 of the 8 values come from the standard's table; the other 2 are marked as our design or still to verify."
+    },
+    {
+     "q": "Can I buy the ISO 4762 here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the dimension table is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
   }
  ],
  "robots": [
@@ -2866,21 +7398,21 @@
    "slug": "tavor",
    "name": "Tavor",
    "code": "",
-   "purpose": "Character",
-   "status": "Character study",
+   "purpose": "Factory and logistics",
+   "status": "Concept, 4 real robots compared",
    "img": "portrait-tavor",
-   "url": "",
-   "summary": "An adult male character for a later robot. Shown as an illustration; no parts record is published."
+   "url": "/robots/tavor/",
+   "summary": "Our humanoid robot for warehouse and factory work, not built yet. The page sets his six jobs and measures each against a real industrial humanoid."
   },
   {
    "slug": "kaia",
    "name": "Kaia",
    "code": "",
-   "purpose": "Character",
-   "status": "Character study",
+   "purpose": "Elderly care assistant",
+   "status": "Concept, 4 real robots compared",
    "img": "portrait-kaia",
-   "url": "",
-   "summary": "An adult female character for a later robot. Shown as an illustration; no parts record is published."
+   "url": "/robots/kaia/",
+   "summary": "Our humanoid robot for elderly care, not built yet. Her page sets five jobs and measures each against a real care robot."
   }
  ],
  "hub": [
@@ -2904,7 +7436,7 @@
    ],
    "qty": 1,
    "truth": "illustration",
-   "page": "",
+   "page": "ecoflex-00-30",
    "group": "B",
    "anchor": "skin"
   },
@@ -2951,14 +7483,14 @@
    "anchor": "eyes"
   },
   {
-   "pn": "683ZZ",
+   "pn": "NSK 683AZZ",
    "what": "Bearing",
    "lines": [
     "S01.D6"
    ],
    "qty": 4,
    "truth": "maker",
-   "page": "",
+   "page": "683zz",
    "group": "D",
    "anchor": "eyes"
   },
@@ -2975,14 +7507,14 @@
    "anchor": "eyes"
   },
   {
-   "pn": "MR52ZZ",
+   "pn": "NSK MR52BZZ",
    "what": "Bearing",
    "lines": [
     "S01.E4"
    ],
    "qty": 4,
    "truth": "maker",
-   "page": "",
+   "page": "mr52zz",
    "group": "E",
    "anchor": "eyelids"
   },
@@ -3013,6 +7545,18 @@
    "anchor": "jaw"
   },
   {
+   "pn": "Ganter ISO 7379-4-M3",
+   "what": "Shoulder screw, 4 mm shoulder",
+   "lines": [
+    "S01.F4"
+   ],
+   "qty": 2,
+   "truth": "verify",
+   "page": "",
+   "group": "F",
+   "anchor": "jaw"
+  },
+  {
    "pn": "SKF 61804-2RS1",
    "what": "Bearing",
    "lines": [
@@ -3037,14 +7581,14 @@
    "anchor": "neck"
   },
   {
-   "pn": "TDK ICS-43434",
+   "pn": "TDK T5848",
    "what": "MEMS microphone",
    "lines": [
     "S01.H1"
    ],
    "qty": 4,
-   "truth": "verify",
-   "page": "",
+   "truth": "maker",
+   "page": "t5848",
    "group": "H",
    "anchor": "voice"
   },
@@ -3344,7 +7888,7 @@
     {
      "file": "portrait-elin-720.webp",
      "w": 720,
-     "h": 642
+     "h": 641
     }
    ]
   },
@@ -3359,7 +7903,7 @@
     {
      "file": "portrait-tavor-720.webp",
      "w": 720,
-     "h": 642
+     "h": 641
     }
    ]
   },
@@ -3374,7 +7918,52 @@
     {
      "file": "portrait-kaia-720.webp",
      "w": 720,
-     "h": 642
+     "h": 641
+    }
+   ]
+  },
+  "figure-elin": {
+   "name": "figure-elin",
+   "files": [
+    {
+     "file": "figure-elin-400.webp",
+     "w": 400,
+     "h": 600
+    },
+    {
+     "file": "figure-elin-800.webp",
+     "w": 800,
+     "h": 1200
+    }
+   ]
+  },
+  "figure-tavor": {
+   "name": "figure-tavor",
+   "files": [
+    {
+     "file": "figure-tavor-400.webp",
+     "w": 400,
+     "h": 600
+    },
+    {
+     "file": "figure-tavor-800.webp",
+     "w": 800,
+     "h": 1200
+    }
+   ]
+  },
+  "figure-kaia": {
+   "name": "figure-kaia",
+   "files": [
+    {
+     "file": "figure-kaia-400.webp",
+     "w": 400,
+     "h": 600
+    },
+    {
+     "file": "figure-kaia-800.webp",
+     "w": 800,
+     "h": 1200
     }
    ]
   }
