@@ -1,0 +1,243 @@
+{
+ "schema": 1,
+ "pages": {
+  "/robots/elin/household-chores/": {
+   "robot": "elin",
+   "name": "Elin",
+   "robot_url": "/robots/elin/",
+   "film": "elin",
+   "crumb": "Household chores",
+   "title": "Robot doing chores: Elin makes the bed (concept film)",
+   "description": "Watch a robot doing household chores: Elin makes the bed, serves breakfast and catches a falling glass. A concept film, with what real home robots do today.",
+   "h1": "A robot doing household chores",
+   "lede": "Elin makes the bed, serves breakfast and catches a falling glass.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "card": "Elin does the household chores",
+   "ask": "Is there a robot that can do housework?",
+   "answer": [
+    "For some chores, yes. In May 2026 Figure showed two of its robots tidying a bedroom and making the bed in under two minutes.",
+    "1X takes orders for NEO, a robot for the home. Its maker says that NEO works alone by default, and that a person at 1X can guide it through a chore it does not know.",
+    "Elin, the robot in this film, is our own concept. So far only her head is modelled, part by part."
+   ],
+   "sources": [
+    [
+     "Figure, Helix-02 Bedroom Tidy",
+     "https://www.figure.ai/news/helix-02-bedroom-tidy",
+     "2026-05-08",
+     "2026-12-23"
+    ],
+    [
+     "1X, NEO Home Robot",
+     "https://www.1x.tech/neo",
+     "",
+     "2026-12-23"
+    ]
+   ],
+   "scenes": [
+    {
+     "p": "Her eyelids open and her eyes look straight at you.",
+     "part": [
+      "Eleven small motors move her eyelids, eyes and brows.",
+      "XL330-M288-T motor",
+      "/parts/xl330-m288-t/"
+     ],
+     "pic": "scene-elin-1.webp"
+    },
+    {
+     "p": "She folds a sheet beside a person and copies each move.",
+     "real": [
+      "When two Figure robots make a bed, each one reads the other's movement through its own cameras.",
+      0
+     ],
+     "pic": "scene-elin-2.webp"
+    },
+    {
+     "p": "A person's hand closes, and her hand closes at the same moment.",
+     "part": [
+      "Her hands are not designed yet. Her head is the first system we designed.",
+      "Open her head in 3D",
+      "/robots/elin/head/"
+     ],
+     "pic": "scene-elin-3.webp"
+    },
+    {
+     "p": "She carries six glasses past a swinging bag and keeps the tray level.",
+     "part": [
+      "A motion sensor in her head tells the controller which way is up.",
+      "BMI270 motion sensor",
+      "/parts/bmi270/"
+     ],
+     "pic": "scene-elin-4.webp"
+    },
+    {
+     "p": "She spreads the cover, pulls the corner and smooths it flat.",
+     "real": [
+      "Two Figure robots lift, spread and smooth a comforter together, one on each side of the bed.",
+      0
+     ],
+     "pic": "scene-elin-5.webp"
+    },
+    {
+     "p": "The tray is on the table, and she smiles at the people around it.",
+     "part": [
+      "Four motors pull the corners of her mouth.",
+      "XC330-M288-T motor",
+      "/parts/xc330-m288-t/"
+     ],
+     "pic": "scene-elin-6.webp"
+    },
+    {
+     "p": "A glass slips off the table and she takes it out of the air.",
+     "part": [
+      "A glass falls from a table 75 cm high in 0.39 seconds. This chip commands every motor in her head.",
+      "STM32G474RET6 controller",
+      "/parts/stm32g474ret6/"
+     ],
+     "pic": "scene-elin-7.webp"
+    },
+    {
+     "p": "The power fails. She closes the window and lights a lamp.",
+     "part": [
+      "Her head takes 12 V from the robot, not from the wall.",
+      "TPS56C215 power converter",
+      "/parts/tps56c215/"
+     ],
+     "pic": "scene-elin-8.webp"
+    }
+   ],
+   "og": "og-watch-elin-1200.jpg",
+   "card_pic": "scene-elin-5.webp",
+   "robot_pic": "scene-elin-1.webp"
+  },
+  "/robots/tavor/plumbing/": {
+   "robot": "tavor",
+   "name": "Tavor",
+   "robot_url": "/robots/tavor/",
+   "film": "tavor",
+   "crumb": "Plumbing",
+   "title": "Robot doing plumbing: Tavor repairs a burst pipe (concept film)",
+   "description": "Watch a robot doing plumbing: Tavor stops a leak under a kitchen sink and repairs the pipe. A concept film, with what robots can and cannot do in plumbing today.",
+   "h1": "A robot doing plumbing",
+   "lede": "Tavor learns to lift beside a person, stops a leak and repairs the pipe.",
+   "note": "An illustration made with AI video. Tavor is a design concept and is not built yet.",
+   "card": "Tavor repairs a burst pipe",
+   "ask": "Is there a robot that can do plumbing?",
+   "answer": [
+    "Not the repair in this film. Anthropic's study of 30 September 2026 scored 24 physical plumbing tasks. Only one can be done by a robot on its own at the site: marking the layout.",
+    "Robots can inspect a pipe while a person controls them, and build pipe in a factory. They cannot join pipe in place or install fixtures.",
+    "Tavor, the robot in this film, is our own concept for warehouse, factory and repair work."
+   ],
+   "sources": [
+    [
+     "Homepros on the study",
+     "https://homepros.news/hvac-plumbing-work-still-well-out-of-robots-reach-study-finds/",
+     "2026-10-12",
+     "2026-12-23"
+    ],
+    [
+     "Anthropic, What work can robots do?",
+     "https://www.anthropic.com/research/what-work-can-robots-do",
+     "2026-09-30",
+     "2026-12-23"
+    ]
+   ],
+   "scenes": [
+    {
+     "p": "A person lifts a crate, and Tavor lifts his the same way.",
+     "part": [
+      "Six jobs are planned for him, each measured against a real robot.",
+      "Tavor's jobs",
+      "/robots/tavor/#jobs"
+     ],
+     "pic": "scene-tavor-1.webp"
+    },
+    {
+     "p": "Water sprays under the sink. He reaches through it and stops the leak.",
+     "real": [
+      "Robots inspect pipes today only while a person controls them.",
+      0
+     ],
+     "pic": "scene-tavor-2.webp"
+    },
+    {
+     "p": "He fits a new joint and checks that it holds.",
+     "real": [
+      "Joining pipe in place is still work that robots cannot do.",
+      0
+     ],
+     "pic": "scene-tavor-3.webp"
+    },
+    {
+     "p": "The work is done. He tells a child a story before sleep.",
+     "part": [
+      "In Elin's head this amplifier takes the voice to the speaker.",
+      "MAX98357A amplifier",
+      "/parts/max98357a/"
+     ],
+     "pic": "scene-tavor-4.webp"
+    }
+   ],
+   "og": "og-watch-tavor-1200.jpg",
+   "card_pic": "scene-tavor-3.webp",
+   "robot_pic": "scene-tavor-1.webp"
+  },
+  "/robots/kaia/helping-elderly/": {
+   "robot": "kaia",
+   "name": "Kaia",
+   "robot_url": "/robots/kaia/",
+   "film": "kaia",
+   "crumb": "Helping elderly people",
+   "title": "Robot helping an elderly person stand up: Kaia (concept film)",
+   "description": "Watch a robot helping an elderly person: Kaia helps a man out of his armchair and walks one hand away from him. A concept film, with a real robot that does it today.",
+   "h1": "A robot helping an elderly person stand up",
+   "lede": "Kaia gives him two hands to rise, then walks one hand away from him.",
+   "note": "An illustration made with AI video. Kaia is a design concept and is not built yet.",
+   "card": "Kaia helps a man stand up",
+   "ask": "Can a robot be a caregiver?",
+   "answer": [
+    "It can take over some of the lifting. MIT's E-BAR, shown in May 2025, lifts a person from sitting to standing and supports the full body weight.",
+    "E-BAR is a prototype, and a person drives it by remote control.",
+    "Kaia, the robot in this film, is our own concept for elderly care."
+   ],
+   "sources": [
+    [
+     "MIT News, E-BAR",
+     "https://news.mit.edu/2025/eldercare-robot-helps-people-sit-stand-catches-them-fall-0513",
+     "2025-05-13",
+     "2026-12-23"
+    ]
+   ],
+   "scenes": [
+    {
+     "p": "He leans on her arms and rises slowly, at his own pace.",
+     "real": [
+      "E-BAR raises a person along a natural path, from sitting to standing.",
+      0
+     ],
+     "pic": "scene-kaia-1.webp"
+    },
+    {
+     "p": "He walks with his frame. She stays beside him, ready if he loses his balance.",
+     "real": [
+      "E-BAR follows a person from behind. If the person starts to fall, airbags in its arms inflate and catch.",
+      0
+     ],
+     "pic": "scene-kaia-2.webp"
+    },
+    {
+     "p": "A soap bubble drifts past, and her eyes follow it.",
+     "part": [
+      "In Elin's head four of these bearings carry the eyes.",
+      "683ZZ bearing",
+      "/parts/683zz/"
+     ],
+     "pic": "scene-kaia-3.webp"
+    }
+   ],
+   "og": "og-watch-kaia-1200.jpg",
+   "card_pic": "scene-kaia-1.webp",
+   "robot_pic": "scene-kaia-3.webp"
+  }
+ },
+ "updated": "2026-12-23"
+}

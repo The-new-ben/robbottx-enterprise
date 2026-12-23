@@ -173,6 +173,15 @@
         });
       });
     }
+    if (cues.length) {
+      document.querySelectorAll('[data-scene]').forEach(function (scene) {
+        scene.addEventListener('click', function (event) {
+          event.preventDefault();
+          block.scrollIntoView({ block: 'start' });
+          live(Number(scene.getAttribute('data-scene')));
+        });
+      });
+    }
     if (preview && 'IntersectionObserver' in window) {
       new IntersectionObserver(function (entries) {
         seen = entries[entries.length - 1].isIntersecting;

@@ -81,6 +81,14 @@ final class Schema
                 $crumbs[] = array('Robots', home_url('/robots/'));
                 $crumbs[] = array((string) ($concept['name'] ?? ''), $canonical);
                 break;
+            case 'watch':
+                $own = (array) (Catalog::watch()['pages'][$meta['path']] ?? array());
+                $crumbs[] = array('Robots', home_url('/robots/'));
+                $crumbs[] = array((string) ($own['name'] ?? ''), home_url((string) ($own['robot_url'] ?? '/robots/')));
+                $crumbs[] = array((string) ($own['crumb'] ?? ''), $canonical);
+                $page['mainEntity'] = array('@id' => $canonical . '#film-' . $route['slug']);
+                $page['citation'] = array_map(static fn (array $source): array => array('@type' => 'CreativeWork', 'name' => (string) $source[0], 'url' => (string) $source[1]), (array) ($own['sources'] ?? array()));
+                break;
             case 'parts':
                 $crumbs[] = array('Parts', home_url('/parts/'));
                 $items = array();
@@ -120,11 +128,15 @@ final class Schema
                     $graph[$index]['video'] = array_map(static fn (array $film): array => array('@id' => $film['@id']), $films);
                 }
             }
-            array_push($graph, ...$films);
+            array_push($graph, ...array_values(array_filter($films, static fn (array $film): bool => isset($film['@type']))));
         }
 
         if ($route['type'] === 'prices') {
             $graph[] = self::faq(Catalog::market(), $canonical);
+        }
+        if ($route['type'] === 'watch') {
+            $own = (array) (Catalog::watch()['pages'][$meta['path']] ?? array());
+            $graph[] = self::faq(array('faq' => array(array('q' => $own['ask'], 'a' => implode(' ', (array) $own['answer'])))), $canonical);
         }
         if ($route['type'] === 'part') {
             $graph[] = self::faq(Catalog::part($route['slug']) ?? array(), $canonical);
@@ -151,6 +163,11 @@ final class Schema
         foreach ($keys as $key) {
             $film = Catalog::film($key);
             if ($film === null) {
+                continue;
+            }
+            $home = Catalog::watchPath($key);
+            if ($home !== '' && $home !== $path) {
+                $nodes[] = array('@id' => home_url($home) . '#film-' . $key);
                 continue;
             }
             $node = array(

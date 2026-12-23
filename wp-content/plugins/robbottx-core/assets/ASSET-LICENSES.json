@@ -1168,6 +1168,150 @@
       "public_revision": "catalog-r2-films-tavor",
       "bytes": 50888,
       "sha256": "d33bdf35cb032b34319dd54293dc756b3e9e2dd99c938ac7697953a379b2abb4"
+    },
+    {
+      "path": "assets/catalog/films/scene-elin-1.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-scene-elin-1",
+      "bytes": 11582,
+      "sha256": "56b1e2d8abf248b593be651ae292e6184fb7ea5361c2ffd21a67c28e6a0394b7"
+    },
+    {
+      "path": "assets/catalog/films/scene-elin-2.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-scene-elin-2",
+      "bytes": 7520,
+      "sha256": "a3b14068b93c2ca551761439e6a776cfdbd52577af6ed133159dc87b81f72e52"
+    },
+    {
+      "path": "assets/catalog/films/scene-elin-3.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-scene-elin-3",
+      "bytes": 8146,
+      "sha256": "5d5b609ac98437c871bc5659088ea33dab1f45aa771e34d3af349dea99dca9c2"
+    },
+    {
+      "path": "assets/catalog/films/scene-elin-4.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-scene-elin-4",
+      "bytes": 8796,
+      "sha256": "0b48e9cd4ed7ed7a7ef89fdd0ef9212ae2e3c81c6a503e588822cae47a71dbc2"
+    },
+    {
+      "path": "assets/catalog/films/scene-elin-5.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-scene-elin-5",
+      "bytes": 7440,
+      "sha256": "e7a4dd64eee9caaa6f75257106782152659c63efe9e02077a3152a0a4bf2c3c6"
+    },
+    {
+      "path": "assets/catalog/films/scene-elin-6.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-scene-elin-6",
+      "bytes": 13468,
+      "sha256": "2875a501b7b6181fe39da70203c337f4e8245bd02a077a69f77202a9465007bc"
+    },
+    {
+      "path": "assets/catalog/films/scene-elin-7.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-scene-elin-7",
+      "bytes": 16664,
+      "sha256": "e17eb45570719ecf127525ac4f6d905ec652461c76a6ab6e40a3e45bb293e62c"
+    },
+    {
+      "path": "assets/catalog/films/scene-elin-8.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-scene-elin-8",
+      "bytes": 8986,
+      "sha256": "98e0035c39936c6a09f9a3794d0ed65527cbc2b14b406317f14b66fa8cf6408d"
+    },
+    {
+      "path": "assets/catalog/films/scene-kaia-1.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-scene-kaia-1",
+      "bytes": 13402,
+      "sha256": "3886a40bd8d2351799e3d29e1cc81f8fa86d2a98f95d1ab4f0eae35239f3209c"
+    },
+    {
+      "path": "assets/catalog/films/scene-kaia-2.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-scene-kaia-2",
+      "bytes": 14008,
+      "sha256": "cedf34d14ac207743719f0ab2cbd2b63cc80e215a88133952d823cfac1c01218"
+    },
+    {
+      "path": "assets/catalog/films/scene-kaia-3.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-scene-kaia-3",
+      "bytes": 9206,
+      "sha256": "e3da0c5540902f69c4f41bdd7f69edaf37d5d41f6dc8b142b2377f7585131efc"
+    },
+    {
+      "path": "assets/catalog/films/scene-tavor-1.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-scene-tavor-1",
+      "bytes": 9556,
+      "sha256": "158bb071b02df4d6ec73129d25190f7a7bf6efef2ef54a0b3d2b876de18dbb7a"
+    },
+    {
+      "path": "assets/catalog/films/scene-tavor-2.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-scene-tavor-2",
+      "bytes": 14588,
+      "sha256": "5195ee7c0641615615912d873cdde112685c39868cb6a80d579b37159d70fc1b"
+    },
+    {
+      "path": "assets/catalog/films/scene-tavor-3.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-scene-tavor-3",
+      "bytes": 15728,
+      "sha256": "54b374bb7b759399288d9677808438aacbb1f1c090184e4b545ffab48a5061d1"
+    },
+    {
+      "path": "assets/catalog/films/scene-tavor-4.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-scene-tavor-4",
+      "bytes": 12196,
+      "sha256": "d520421bf329b91a7b3a92f278050a1e602deb1162a8e1b5f38d256bc54f8dca"
+    },
+    {
+      "path": "assets/catalog/img/og-watch-elin-1200.jpg",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-img-og-watch-elin-1200",
+      "bytes": 47364,
+      "sha256": "ec814ffce23b9d6ad68e661d440a91695f16dcc3abeb9579b774fde910c11c27"
+    },
+    {
+      "path": "assets/catalog/img/og-watch-kaia-1200.jpg",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-img-og-watch-kaia-1200",
+      "bytes": 65311,
+      "sha256": "670825d8dc0d21162d85c3eaa370f97cff9ba8eabe4c3aa3e08d34eb3180ba75"
+    },
+    {
+      "path": "assets/catalog/img/og-watch-tavor-1200.jpg",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-img-og-watch-tavor-1200",
+      "bytes": 74141,
+      "sha256": "b761604513f6ba51d20ef21e46365aba91298c253c85960f0b77514dee35dcdc"
     }
   ],
   "note": "The interactive system geometry, interface code, catalog pictures and concept artwork are original RobbottX release assets. No third-party robot model, CAD file, external font, or runtime library is included in the package. Catalog pages load IBM Plex fonts from Google Fonts and the three.js library from jsDelivr when they are viewed; the 3D model files are served from the site's uploads folder."

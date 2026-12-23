@@ -15,7 +15,7 @@ if (! defined('ABSPATH')) {
 }
 
 $rbtxRoute = Catalog::route() ?? array('type' => 'gate', 'slug' => '');
-$rbtxSection = in_array($rbtxRoute['type'], array('robots', 'robot', 'system', 'concept'), true)
+$rbtxSection = in_array($rbtxRoute['type'], array('robots', 'robot', 'system', 'concept', 'watch'), true)
     ? 'robots'
     : (in_array($rbtxRoute['type'], array('parts', 'part'), true) ? 'parts' : '');
 ?><!DOCTYPE html>

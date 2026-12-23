@@ -196,13 +196,19 @@ final class View
         }
         $mode = in_array($page['mode'] ?? '', array('wide', 'side', 'row'), true) ? (string) $page['mode'] : 'side';
         $link = static fn (mixed $to): string => is_array($to) ? ' <a href="' . esc_url(home_url((string) $to[1])) . '">' . self::e($to[0]) . '</a>' : '';
-        $heading = '<h2 id="rbtx-film-h">' . self::e($page['h']) . '</h2>';
-        $note = '<p class="rbtx-film-note">' . self::e($page['note']) . $link($page['link'] ?? null) . '</p>';
+        $own = (array) (Catalog::watch()['pages'][$path] ?? array());
+        $level = $own !== array() ? 'h1' : 'h2';
+        $heading = '<' . $level . ' id="rbtx-film-h">' . self::e($page['h']) . '</' . $level . '>';
+        $scenes = static function (mixed $film) use ($link): string {
+            $to = Catalog::watchPath((string) $film);
+            return $to !== '' ? $link(array(Catalog::watch()['pages'][$to]['card'] . ', scene by scene', $to)) : '';
+        };
+        $note = '<p class="rbtx-film-note">' . self::e($page['note']) . ($own === array() ? $scenes($page['film'] ?? '') : '') . $link($page['link'] ?? null) . '</p>';
 
         if ($mode === 'row') {
             $html = '<section class="rbtx-wrap rbtx-film is-row" id="film" aria-labelledby="rbtx-film-h">' . $heading . '<p class="rbtx-sub">' . self::e($page['note']) . '</p><ul>';
             foreach ((array) ($page['items'] ?? array()) as $item) {
-                $html .= '<li data-film>' . self::filmFrame((string) $item['film'], true) . '<h3>' . self::e($item['h']) . '</h3><p class="rbtx-film-note">' . self::e($item['p']) . $link($item['link'] ?? null) . '</p></li>';
+                $html .= '<li data-film>' . self::filmFrame((string) $item['film'], true) . '<h3>' . self::e($item['h']) . '</h3><p class="rbtx-film-note">' . self::e($item['p']) . $scenes($item['film']) . $link($item['link'] ?? null) . '</p></li>';
             }
 
             return $html . '</ul></section>';
@@ -224,7 +230,7 @@ final class View
         }
 
         return '<section class="rbtx-film is-wide" id="film" aria-labelledby="rbtx-film-h" data-film data-preview><div class="rbtx-film-body">'
-            . '<div class="rbtx-film-head">' . $heading . '<p>' . self::e($page['p']) . '</p></div>' . $frame
+            . ($own === array() ? '' : self::breadcrumbs(array(array('robbottx', '/'), array('Robots', '/robots/'), array((string) $own['name'], (string) $own['robot_url']), array((string) $own['crumb'], '')))) . '<div class="rbtx-film-head">' . $heading . '<p>' . self::e($page['p']) . '</p></div>' . $frame
             . '<ol class="rbtx-cues" style="--n:' . count($moments) . '" aria-label="Moments in the film">' . $cues . '</ol>' . $note . '</div></section>';
     }
 

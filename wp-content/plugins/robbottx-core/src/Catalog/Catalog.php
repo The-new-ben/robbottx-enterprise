@@ -15,6 +15,7 @@ final class Catalog
     private const DATA_FILE = 'resources/catalog/catalog.json';
     private const MARKET_FILE = 'resources/market/humanoid-prices.json';
     private const FILMS_FILE = 'resources/catalog/films.json';
+    private const WATCH_FILE = 'resources/catalog/watch.json';
     private const CONCEPT_DIR = 'resources/robots/';
     private const QUERY_VAR = 'rbtx_route';
 
@@ -29,6 +30,9 @@ final class Catalog
 
     /** @var array<string, mixed>|null */
     private static ?array $films = null;
+
+    /** @var array<string, mixed>|null */
+    private static ?array $watch = null;
 
     /** @var array{type: string, slug: string}|null */
     private static ?array $route = null;
@@ -128,8 +132,47 @@ final class Catalog
     public static function pageFilm(string $path): ?array
     {
         $page = self::films()['pages'][$path] ?? null;
+        if (is_array($page)) {
+            return $page;
+        }
+        $own = self::watch()['pages'][$path] ?? null;
 
-        return is_array($page) ? $page : null;
+        return is_array($own)
+            ? array('film' => (string) $own['film'], 'mode' => 'wide', 'h' => (string) $own['h1'], 'p' => (string) $own['lede'], 'note' => (string) $own['note'])
+            : null;
+    }
+
+    /**
+     * The pages that belong to one film each: the film, a short answer with its sources, and the film scene by scene.
+     *
+     * @return array<string, mixed>
+     */
+    public static function watch(): array
+    {
+        if (self::$watch !== null) {
+            return self::$watch;
+        }
+
+        $file = ROBBOTTX_CORE_DIR . self::WATCH_FILE;
+        $raw = is_readable($file) ? file_get_contents($file) : false;
+        $decoded = is_string($raw) ? json_decode($raw, true) : null;
+        self::$watch = is_array($decoded) ? $decoded : array();
+
+        return self::$watch;
+    }
+
+    /**
+     * The path of a film's own page, or an empty string for a film without one.
+     */
+    public static function watchPath(string $film): string
+    {
+        foreach ((array) (self::watch()['pages'] ?? array()) as $path => $page) {
+            if (($page['film'] ?? '') === $film) {
+                return (string) $path;
+            }
+        }
+
+        return '';
     }
 
     /**
@@ -221,6 +264,10 @@ final class Catalog
 
         if (isset($map[$path])) {
             return $map[$path];
+        }
+
+        if (isset(self::watch()['pages']['/' . $path])) {
+            return array('type' => 'watch', 'slug' => (string) self::watch()['pages']['/' . $path]['film']);
         }
 
         if (preg_match('#^parts/([a-z0-9-]{2,64})/$#', $path, $match) === 1 && self::part($match[1]) !== null) {
@@ -357,6 +404,15 @@ final class Catalog
                     'path' => (string) ($concept['path'] ?? '/robots/'),
                     'image' => preg_match('/^og-[a-z]{2,20}-1200\.jpg$/', (string) ($concept['og'] ?? '')) === 1 ? (string) $concept['og'] : $og,
                 );
+            case 'watch':
+                $path = self::watchPath($route['slug']);
+                $own = (array) (self::watch()['pages'][$path] ?? array());
+                return array(
+                    'title' => (string) ($own['title'] ?? ''),
+                    'description' => (string) ($own['description'] ?? ''),
+                    'path' => $path,
+                    'image' => (string) ($own['og'] ?? $og),
+                );
             case 'parts':
                 return array(
                     'title' => 'Humanoid robot parts list: specs and where each part is used',
@@ -440,7 +496,7 @@ final class Catalog
             'og:title' => $meta['title'],
             'og:description' => $meta['description'],
             'og:url' => $canonical,
-            'og:type' => 'website',
+            'og:type' => self::$route['type'] === 'watch' ? 'video.other' : 'website',
             'og:site_name' => 'RobbottX',
             'og:locale' => 'en_US',
             'og:image' => $image,
@@ -563,6 +619,7 @@ final class Catalog
     public static function publicPaths(): array
     {
         $paths = array('/robots/', '/robots/elin/', '/robots/elin/head/', '/robots/kaia/', '/robots/tavor/', '/parts/');
+        array_splice($paths, 5, 0, array_keys((array) (self::watch()['pages'] ?? array())));
         foreach ((array) (self::data()['parts'] ?? array()) as $part) {
             if (is_array($part) && isset($part['url'])) {
                 $paths[] = (string) $part['url'];
@@ -578,6 +635,9 @@ final class Catalog
      */
     public static function lastModified(string $path): string
     {
+        if (isset(self::watch()['pages'][$path])) {
+            return (string) (self::watch()['updated'] ?? '2026-12-23');
+        }
         // Release 0.2.22: a film on every page.
         if (self::pageFilm($path) !== null) {
             return '2026-12-23';
@@ -624,10 +684,10 @@ final class Catalog
         $lines[] = '';
         $lines[] = '## Films';
         $lines[] = '';
-        foreach (array('elin' => '/robots/elin/', 'tavor' => '/robots/tavor/', 'kaia' => '/robots/kaia/') as $key => $path) {
-            $film = self::film($key);
+        foreach ((array) (self::watch()['pages'] ?? array()) as $path => $own) {
+            $film = self::film((string) $own['film']);
             if ($film !== null) {
-                $lines[] = '- [' . $film['name'] . '](' . home_url($path) . '#film): ' . $film['description'];
+                $lines[] = '- [' . $own['h1'] . '](' . home_url((string) $path) . '): ' . $film['description'];
             }
         }
         $lines[] = '';
