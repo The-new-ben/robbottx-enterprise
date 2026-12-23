@@ -185,6 +185,62 @@ final class View
     }
 
     /**
+     * The film of a page: a wide band with its moments, a small one beside a short text, or one for each robot.
+     * Without JavaScript it is a plain video with controls; catalog.js adds the silent preview and the moments.
+     */
+    public static function film(string $path): string
+    {
+        $page = Catalog::pageFilm($path);
+        if ($page === null) {
+            return '';
+        }
+        $mode = in_array($page['mode'] ?? '', array('wide', 'side', 'row'), true) ? (string) $page['mode'] : 'side';
+        $link = static fn (mixed $to): string => is_array($to) ? ' <a href="' . esc_url(home_url((string) $to[1])) . '">' . self::e($to[0]) . '</a>' : '';
+        $heading = '<h2 id="rbtx-film-h">' . self::e($page['h']) . '</h2>';
+        $note = '<p class="rbtx-film-note">' . self::e($page['note']) . $link($page['link'] ?? null) . '</p>';
+
+        if ($mode === 'row') {
+            $html = '<section class="rbtx-wrap rbtx-film is-row" id="film" aria-labelledby="rbtx-film-h">' . $heading . '<p class="rbtx-sub">' . self::e($page['note']) . '</p><ul>';
+            foreach ((array) ($page['items'] ?? array()) as $item) {
+                $html .= '<li data-film>' . self::filmFrame((string) $item['film'], true) . '<h3>' . self::e($item['h']) . '</h3><p class="rbtx-film-note">' . self::e($item['p']) . $link($item['link'] ?? null) . '</p></li>';
+            }
+
+            return $html . '</ul></section>';
+        }
+
+        $frame = self::filmFrame((string) $page['film']);
+        if ($frame === '') {
+            return '';
+        }
+        if ($mode === 'side') {
+            return '<section class="rbtx-wrap rbtx-film is-side" id="film" aria-labelledby="rbtx-film-h" data-film data-preview><div class="rbtx-film-body">'
+                . $frame . '<div>' . $heading . '<p>' . self::e($page['p']) . '</p>' . $note . '</div></div></section>';
+        }
+
+        $moments = (array) (Catalog::film((string) $page['film'])['chapters'] ?? array());
+        $cues = '';
+        foreach ($moments as [$at, $label]) {
+            $cues .= '<li><button type="button" data-at="' . esc_attr((string) $at) . '"><span>' . self::e(sprintf('%d:%02d', intdiv((int) ceil((float) $at), 60), (int) ceil((float) $at) % 60)) . '</span>' . self::e($label) . '</button></li>';
+        }
+
+        return '<section class="rbtx-film is-wide" id="film" aria-labelledby="rbtx-film-h" data-film data-preview><div class="rbtx-film-body">'
+            . '<div class="rbtx-film-head">' . $heading . '<p>' . self::e($page['p']) . '</p></div>' . $frame
+            . '<ol class="rbtx-cues" style="--n:' . count($moments) . '" aria-label="Moments in the film">' . $cues . '</ol>' . $note . '</div></section>';
+    }
+
+    private static function filmFrame(string $key, bool $tile = false): string
+    {
+        $film = Catalog::film($key);
+        if ($film === null) {
+            return '';
+        }
+
+        return '<div class="rbtx-film-frame"><video controls muted playsinline preload="none" width="' . (int) $film['w'] . '" height="' . (int) $film['h'] . '" poster="' . esc_url($tile && isset($film['tile']) ? Catalog::asset('films/' . $film['tile']) : $film['poster_url']) . '" aria-label="' . esc_attr((string) $film['name']) . '">'
+            . '<source src="' . esc_url($film['url']) . '" type="video/mp4"></video>'
+            . '<div class="rbtx-film-keys"><button type="button" class="rbtx-film-hold" aria-pressed="false" aria-label="Pause the film"></button><button type="button" class="rbtx-film-play">Play with sound</button></div></div>';
+    }
+
+    /**
      * The 3D model. Until the reader opens it the picture is Elin as a person; the exploded diagram is one click away.
      */
     public static function viewer(string $diagramKey, string $diagramAlt, string $label): string

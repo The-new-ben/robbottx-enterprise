@@ -52,6 +52,8 @@ $rbtxNeck = (array) ($rbtxData['neck'] ?? array());
   <?php echo View::elin(); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 </section>
 
+<?php echo View::film('/robots/elin/'); // phpcs:ignore -- escaped in View::film ?>
+
 <section class="rbtx-wrap rbtx-block" id="model" aria-labelledby="rbtx-model">
   <h2 id="rbtx-model">Turn it, open it, click any part</h2>
   <p class="rbtx-sub">The model in the page is the same record as the parts list: the part you click is a row below. Drag to turn, scroll to zoom, use Explode to pull the parts apart.</p>

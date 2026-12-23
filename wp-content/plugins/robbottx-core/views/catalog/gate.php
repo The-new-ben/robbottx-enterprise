@@ -31,6 +31,8 @@ $rbtxSum = (array) ($rbtxData['summary'] ?? array());
   <?php echo View::elin(); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 </section>
 
+<?php echo View::film('/'); // phpcs:ignore -- escaped in View::film ?>
+
 <section class="rbtx-wrap rbtx-block" aria-labelledby="rbtx-robots">
   <h2 id="rbtx-robots">The robots</h2>
   <p class="rbtx-sub">Original adult characters. Elin comes first and is modelled part by part.</p>

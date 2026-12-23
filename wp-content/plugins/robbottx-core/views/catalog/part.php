@@ -144,6 +144,8 @@ $rbtxPicked = (array) ($rbtxPart['groups'] ?? array());
   </ul>
 </nav>
 
+<?php echo View::film((string) $rbtxPart['url']); // phpcs:ignore -- escaped in View::film ?>
+
 <div class="rbtx-wrap rbtx-pbody">
 <div class="rbtx-pmain">
 

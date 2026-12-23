@@ -14,6 +14,7 @@ final class Catalog
 {
     private const DATA_FILE = 'resources/catalog/catalog.json';
     private const MARKET_FILE = 'resources/market/humanoid-prices.json';
+    private const FILMS_FILE = 'resources/catalog/films.json';
     private const CONCEPT_DIR = 'resources/robots/';
     private const QUERY_VAR = 'rbtx_route';
 
@@ -25,6 +26,9 @@ final class Catalog
 
     /** @var array<string, array<string, mixed>> */
     private static array $concepts = array();
+
+    /** @var array<string, mixed>|null */
+    private static ?array $films = null;
 
     /** @var array{type: string, slug: string}|null */
     private static ?array $route = null;
@@ -79,6 +83,53 @@ final class Catalog
         self::$market = is_array($decoded) ? $decoded : array();
 
         return self::$market;
+    }
+
+    /**
+     * The films: each file with its length and moments, and which film stands on which page.
+     *
+     * @return array<string, mixed>
+     */
+    public static function films(): array
+    {
+        if (self::$films !== null) {
+            return self::$films;
+        }
+
+        $raw = file_get_contents(ROBBOTTX_CORE_DIR . self::FILMS_FILE);
+        $decoded = is_string($raw) ? json_decode($raw, true) : null;
+        self::$films = is_array($decoded) ? $decoded : array();
+
+        return self::$films;
+    }
+
+    /**
+     * One film with its public addresses.
+     *
+     * @return array<string, mixed>|null
+     */
+    public static function film(string $key): ?array
+    {
+        $film = self::films()['films'][$key] ?? null;
+        if (! is_array($film)) {
+            return null;
+        }
+        $film['url'] = home_url((string) (self::films()['base'] ?? '') . $film['file']);
+        $film['poster_url'] = self::asset('films/' . $film['poster']);
+
+        return $film;
+    }
+
+    /**
+     * What a page says about its film, or null.
+     *
+     * @return array<string, mixed>|null
+     */
+    public static function pageFilm(string $path): ?array
+    {
+        $page = self::films()['pages'][$path] ?? null;
+
+        return is_array($page) ? $page : null;
     }
 
     /**
@@ -396,6 +447,14 @@ final class Catalog
             'og:image:width' => '1200',
             'og:image:height' => '630',
         );
+        $pageFilm = self::pageFilm($meta['path']);
+        $film = ($pageFilm['mode'] ?? '') === 'wide' ? self::film((string) $pageFilm['film']) : null;
+        if ($film !== null) {
+            $og['og:video'] = $film['url'];
+            $og['og:video:type'] = 'video/mp4';
+            $og['og:video:width'] = (string) $film['w'];
+            $og['og:video:height'] = (string) $film['h'];
+        }
         foreach ($og as $property => $content) {
             echo '<meta property="' . esc_attr($property) . '" content="' . esc_attr($content) . '">' . "\n";
         }
@@ -519,8 +578,8 @@ final class Catalog
      */
     public static function lastModified(string $path): string
     {
-        // Releases 0.2.20 and 0.2.21: Elin as a person, the numbers row, the XC330 picture.
-        if (in_array($path, array('/', '/robots/elin/', '/robots/elin/head/', '/robots/tavor/', '/parts/xc330-m288-t/'), true)) {
+        // Release 0.2.22: a film on every page.
+        if (self::pageFilm($path) !== null) {
             return '2026-12-23';
         }
         // Release 0.2.19: the part pages and the pages that show the robots.
@@ -562,6 +621,15 @@ final class Catalog
         }
         $market = self::market();
         $lines[] = '- [Humanoid robot prices 2026](' . home_url((string) ($market['path'] ?? '/humanoid-prices/')) . '): ' . count((array) ($market['robots'] ?? array())) . ' humanoid robots by other makers, grouped by purpose. Only a price read on the maker\'s own page is shown as a price, with its source and date; press and reseller figures are labelled as not verified. RobbottX does not sell robots.';
+        $lines[] = '';
+        $lines[] = '## Films';
+        $lines[] = '';
+        foreach (array('elin' => '/robots/elin/', 'tavor' => '/robots/tavor/', 'kaia' => '/robots/kaia/') as $key => $path) {
+            $film = self::film($key);
+            if ($film !== null) {
+                $lines[] = '- [' . $film['name'] . '](' . home_url($path) . '#film): ' . $film['description'];
+            }
+        }
         $lines[] = '';
         $lines[] = 'Elin, Tavor and Kaia are original designs and characters, not products of another company. Real parts and the robots in the price guide belong to their makers; numbers are copied from the makers\' own pages with the date they were read.';
 

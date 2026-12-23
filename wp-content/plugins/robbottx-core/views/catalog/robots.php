@@ -24,6 +24,8 @@ $rbtxSum = (array) ($rbtxData['summary'] ?? array());
   <p class="rbtx-lede">Three original adult characters. Elin, RB-01, is our home humanoid and the robot we break down part by part: her head is modelled as <?php echo (int) ($rbtxSum['objects'] ?? 0); ?> parts in 3D. Kaia is our robot for elderly care and Tavor our robot for warehouse and factory work, each planned against four real robots.</p>
 </section>
 
+<?php echo View::film('/robots/'); // phpcs:ignore -- escaped in View::film ?>
+
 <section class="rbtx-wrap rbtx-block">
   <ul class="rbtx-robots">
     <?php foreach ((array) ($rbtxData['robots'] ?? array()) as $rbtxRobot) : ?>

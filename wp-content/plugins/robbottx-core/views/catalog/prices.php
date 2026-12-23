@@ -249,6 +249,8 @@ $rbtxTag = array(
   </div>
 </section>
 
+<?php echo View::film('/humanoid-prices/'); // phpcs:ignore -- escaped in View::film ?>
+
 <section class="rbtx-wrap rbtx-block" aria-labelledby="rbtx-own-h">
   <h2 id="rbtx-own-h">On robbottx</h2>
   <p class="rbtx-sub">Our own pages. We document robots part by part; we do not sell robots.</p>

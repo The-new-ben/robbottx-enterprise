@@ -53,6 +53,8 @@ $rbtxPages = (array) ($rbtxData['parts'] ?? array());
   </ul>
 </section>
 
+<?php echo View::film('/parts/'); // phpcs:ignore -- escaped in View::film ?>
+
 <section class="rbtx-wrap rbtx-block" aria-labelledby="rbtx-all">
   <h2 id="rbtx-all"><?php echo $rbtxQuery !== '' ? 'Parts matching “' . View::e($rbtxQuery) . '”' : 'Part numbers in Elin\'s head'; ?></h2>
   <p class="rbtx-sub" data-rbtx-count><?php echo count($rbtxRows); ?> of <?php echo count($rbtxHub); ?> part numbers. Tree IDs link to the line on the head page.</p>

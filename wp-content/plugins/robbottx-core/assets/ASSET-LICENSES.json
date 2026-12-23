@@ -1,5 +1,5 @@
 {
-  "version": "0.2.21",
+  "version": "0.2.22",
   "assets": [
     {
       "path": "assets/flagship-concept-v1.png",
@@ -1032,6 +1032,142 @@
       "public_revision": "catalog-r2-img-og-prices-1200",
       "bytes": 69275,
       "sha256": "95643eda2ad37371cd2a5217d57faf7b5c4574e24ed7fc9f821ea83629397949"
+    },
+    {
+      "path": "assets/catalog/films/clip-balance.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-clip-balance",
+      "bytes": 26984,
+      "sha256": "c97376c5438aa22178e30997c764f166311a2b409dbaec1a2597262b48c6d9d4"
+    },
+    {
+      "path": "assets/catalog/films/clip-bed.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-clip-bed",
+      "bytes": 25634,
+      "sha256": "e5cb8fa825d80c3b1692a02628b0048ad4eacd27200a8eb49f49a66d61c9707c"
+    },
+    {
+      "path": "assets/catalog/films/clip-bubble.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-clip-bubble",
+      "bytes": 32482,
+      "sha256": "19d9b782f640c53e812e032a3a2e3a9716c200a08c1c45d02f96203177d32aa1"
+    },
+    {
+      "path": "assets/catalog/films/clip-catch.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-clip-catch",
+      "bytes": 48216,
+      "sha256": "4f64cb93a315ca45bd633601ba072a837334e85efcf2be8397d39869f6526c5a"
+    },
+    {
+      "path": "assets/catalog/films/clip-lamp.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-clip-lamp",
+      "bytes": 30008,
+      "sha256": "058853507d26d6e8fc042b5af2439c91e9af1da29fc50ebefe41c36a1faa3fc5"
+    },
+    {
+      "path": "assets/catalog/films/clip-listen.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-clip-listen",
+      "bytes": 20806,
+      "sha256": "38f0aa6323e04f3569f7018ce98754ef3c5a8365d85dddcdb5a342c0aab95a1e"
+    },
+    {
+      "path": "assets/catalog/films/clip-screw.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-clip-screw",
+      "bytes": 27232,
+      "sha256": "c77d1d719ec6b37051473938bf2d05293dc490fe4c36f0596e042fe9bba9bf3c"
+    },
+    {
+      "path": "assets/catalog/films/clip-smile.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-clip-smile",
+      "bytes": 40162,
+      "sha256": "f031d5cd948e77a91b2722fbe2a18c22057f1a2bd82f4be8677dd16d311a60b5"
+    },
+    {
+      "path": "assets/catalog/films/clip-story.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-clip-story",
+      "bytes": 35824,
+      "sha256": "349e976e1bc221b11cc19a12e9a070aaa296671b3f915f22d36a47660f6a47d3"
+    },
+    {
+      "path": "assets/catalog/films/clip-turn.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-clip-turn",
+      "bytes": 24292,
+      "sha256": "91157a284229e02818c6beb5ad1bf2c9e8e0bb0da3428d19505131b7e867c250"
+    },
+    {
+      "path": "assets/catalog/films/clip-wake.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-clip-wake",
+      "bytes": 38866,
+      "sha256": "01726070ee2235fe87c5d62678fac983504c54066550ff617eb7992f581aebfa"
+    },
+    {
+      "path": "assets/catalog/films/elin-tile.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-elin-tile",
+      "bytes": 12130,
+      "sha256": "d7fae3b3f1a00ac0b73c5a0bea48a59eaddd30850cfaf34789cc476b6548f466"
+    },
+    {
+      "path": "assets/catalog/films/elin.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-elin",
+      "bytes": 26532,
+      "sha256": "383dff7c35fc2e03d9e7ec5a62b881033521f7e4387f36f82cb2ce66a58f300e"
+    },
+    {
+      "path": "assets/catalog/films/kaia-tile.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-kaia-tile",
+      "bytes": 21544,
+      "sha256": "370818ea44ff1fdac0374e2a0227c0818d3dca80a5ccd4d5a23b9d5e492918e6"
+    },
+    {
+      "path": "assets/catalog/films/kaia.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-kaia",
+      "bytes": 46328,
+      "sha256": "f343f4dace1796a54620b8d848129ba7dab9848e4eefa2a39e602c9a1eab6b6a"
+    },
+    {
+      "path": "assets/catalog/films/tavor-tile.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-tavor-tile",
+      "bytes": 25786,
+      "sha256": "f56606cd7be11aaa0a4a7bceb65037125353509cc0dd6c0c7bebfcf66ba976eb"
+    },
+    {
+      "path": "assets/catalog/films/tavor.webp",
+      "source": "One frame of a RobbottX film with our original characters (illustration made with AI video, not a real person or a real recording)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-films-tavor",
+      "bytes": 50888,
+      "sha256": "d33bdf35cb032b34319dd54293dc756b3e9e2dd99c938ac7697953a379b2abb4"
     }
   ],
   "note": "The interactive system geometry, interface code, catalog pictures and concept artwork are original RobbottX release assets. No third-party robot model, CAD file, external font, or runtime library is included in the package. Catalog pages load IBM Plex fonts from Google Fonts and the three.js library from jsDelivr when they are viewed; the 3D model files are served from the site's uploads folder."

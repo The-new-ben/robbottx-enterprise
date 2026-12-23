@@ -49,6 +49,8 @@ foreach ((array) ($rbtxData['lines'] ?? array()) as $rbtxLine) {
   <?php echo View::viewer('elin-exploded', 'Exploded diagram of Elin\'s head, the parts pulled apart along their axes', 'Open the head in 3D'); // phpcs:ignore ?>
 </section>
 
+<?php echo View::film('/robots/elin/head/'); // phpcs:ignore -- escaped in View::film ?>
+
 <section class="rbtx-wrap rbtx-block rbtx-inside">
   <div class="rbtx-inside-index">
     <h2>Inside the head</h2>

@@ -1,0 +1,561 @@
+{
+ "base": "/wp-content/uploads/2026/12/",
+ "films": {
+  "elin": {
+   "file": "robbottx-elin.mp4",
+   "poster": "elin.webp",
+   "w": 1280,
+   "h": 720,
+   "seconds": 47.3,
+   "bytes": 7143966,
+   "uploaded": "2026-12-23T21:00:00+02:00",
+   "name": "Humanoid robot doing household chores: Elin at home",
+   "description": "Elin, a humanoid robot character by RobbottX, wakes up, learns to fold a sheet from a person, trains with six glasses on a tray, makes the bed, serves breakfast, catches a falling glass and lights a lamp when the power fails. An illustration made with AI video: Elin is a design concept and is not built yet.",
+   "chapters": [
+    [
+     0,
+     "Elin wakes up"
+    ],
+    [
+     6.8,
+     "She learns from a person"
+    ],
+    [
+     12.2,
+     "Two hands move as one"
+    ],
+    [
+     16.6,
+     "She trains for surprises"
+    ],
+    [
+     20.8,
+     "She makes the bed"
+    ],
+    [
+     26.6,
+     "Breakfast is ready"
+    ],
+    [
+     29.9,
+     "She catches a falling glass"
+    ],
+    [
+     33.7,
+     "The lights go out"
+    ]
+   ],
+   "tile": "elin-tile.webp"
+  },
+  "tavor": {
+   "file": "robbottx-tavor.mp4",
+   "poster": "tavor.webp",
+   "w": 1280,
+   "h": 720,
+   "seconds": 23.5,
+   "bytes": 3683998,
+   "uploaded": "2026-12-23T21:00:00+02:00",
+   "name": "Humanoid robot plumber: Tavor stops a leak and repairs the pipe",
+   "description": "Tavor, a humanoid robot character by RobbottX, learns to lift crates beside a person, stops a burst pipe under a kitchen sink, repairs it, and ends the day telling a child a story. An illustration made with AI video: Tavor is a design concept and is not built yet.",
+   "chapters": [
+    [
+     0,
+     "Tavor learns to lift"
+    ],
+    [
+     5.1,
+     "He stops the leak"
+    ],
+    [
+     7.1,
+     "He repairs the pipe"
+    ],
+    [
+     13.1,
+     "A bedtime story"
+    ]
+   ],
+   "tile": "tavor-tile.webp"
+  },
+  "kaia": {
+   "file": "robbottx-kaia.mp4",
+   "poster": "kaia.webp",
+   "w": 1280,
+   "h": 720,
+   "seconds": 18.8,
+   "bytes": 3035340,
+   "uploaded": "2026-12-23T21:00:00+02:00",
+   "name": "Elderly care robot: Kaia helps a man stand up",
+   "description": "Kaia, a robot for elderly care designed by RobbottX, helps an older man out of his armchair with two hands, walks one hand away from him, and follows a soap bubble with her eyes. An illustration made with AI video: Kaia is a design concept and is not built yet.",
+   "chapters": [
+    [
+     0,
+     "Kaia helps him stand"
+    ],
+    [
+     3.7,
+     "She stays one hand away"
+    ],
+    [
+     7.4,
+     "She sees every small thing"
+    ]
+   ],
+   "tile": "kaia-tile.webp"
+  },
+  "clip-turn": {
+   "file": "robbottx-clip-turn.mp4",
+   "poster": "clip-turn.webp",
+   "w": 1280,
+   "h": 720,
+   "seconds": 5.3,
+   "bytes": 592188,
+   "uploaded": "2026-12-23T21:00:00+02:00",
+   "name": "Humanoid robot head turning: Elin's neck",
+   "description": "Elin, a humanoid robot character, turns her head towards the door and back. An illustration made with AI video; Elin is not built yet.",
+   "chapters": []
+  },
+  "clip-listen": {
+   "file": "robbottx-clip-listen.mp4",
+   "poster": "clip-listen.webp",
+   "w": 1280,
+   "h": 720,
+   "seconds": 5.3,
+   "bytes": 670543,
+   "uploaded": "2026-12-23T21:00:00+02:00",
+   "name": "Humanoid robot hears a knock and turns: Elin",
+   "description": "Somebody knocks on the door; Elin, a humanoid robot character, hears it and turns her head. An illustration made with AI video; Elin is not built yet.",
+   "chapters": []
+  },
+  "clip-wake": {
+   "file": "robbottx-clip-wake.mp4",
+   "poster": "clip-wake.webp",
+   "w": 1280,
+   "h": 720,
+   "seconds": 6.0,
+   "bytes": 659307,
+   "uploaded": "2026-12-23T21:00:00+02:00",
+   "name": "Humanoid robot face: Elin opens her eyes",
+   "description": "Close view of the face of Elin, a humanoid robot character, as her eyelids open and her eyes start to look around. An illustration made with AI video; Elin is not built yet.",
+   "chapters": []
+  },
+  "clip-bubble": {
+   "file": "robbottx-clip-bubble.mp4",
+   "poster": "clip-bubble.webp",
+   "w": 1280,
+   "h": 720,
+   "seconds": 6.5,
+   "bytes": 981009,
+   "uploaded": "2026-12-23T21:00:00+02:00",
+   "name": "Humanoid robot eyes: Kaia follows a soap bubble",
+   "description": "The eyes of Kaia, a humanoid robot character, follow a soap bubble across her face, and she smiles. An illustration made with AI video; Kaia is not built yet.",
+   "chapters": []
+  },
+  "clip-smile": {
+   "file": "robbottx-clip-smile.mp4",
+   "poster": "clip-smile.webp",
+   "w": 1280,
+   "h": 720,
+   "seconds": 3.3,
+   "bytes": 600472,
+   "uploaded": "2026-12-23T21:00:00+02:00",
+   "name": "Humanoid robot serving breakfast: Elin smiles",
+   "description": "Elin, a humanoid robot character, puts a breakfast tray in front of an older couple and smiles at them. An illustration made with AI video; Elin is not built yet.",
+   "chapters": []
+  },
+  "clip-story": {
+   "file": "robbottx-clip-story.mp4",
+   "poster": "clip-story.webp",
+   "w": 1280,
+   "h": 720,
+   "seconds": 7.1,
+   "bytes": 996308,
+   "uploaded": "2026-12-23T21:00:00+02:00",
+   "name": "Humanoid robot telling a bedtime story: Tavor",
+   "description": "Tavor, a humanoid robot character, tells a girl a bedtime story and draws a mountain in the air. An illustration made with AI video; Tavor is not built yet.",
+   "chapters": []
+  },
+  "clip-balance": {
+   "file": "robbottx-clip-balance.mp4",
+   "poster": "clip-balance.webp",
+   "w": 1280,
+   "h": 720,
+   "seconds": 5.5,
+   "bytes": 772192,
+   "uploaded": "2026-12-23T21:00:00+02:00",
+   "name": "Humanoid robot balance training: six glasses on a tray",
+   "description": "Elin, a humanoid robot character, carries six glasses on a tray past a swinging punching bag. An illustration made with AI video; Elin is not built yet.",
+   "chapters": []
+  },
+  "clip-catch": {
+   "file": "robbottx-clip-catch.mp4",
+   "poster": "clip-catch.webp",
+   "w": 1280,
+   "h": 720,
+   "seconds": 5.5,
+   "bytes": 905113,
+   "uploaded": "2026-12-23T21:00:00+02:00",
+   "name": "Humanoid robot catches a falling glass: Elin",
+   "description": "A boy pushes a glass off the table; Elin, a humanoid robot character, catches it and puts it back. An illustration made with AI video; Elin is not built yet.",
+   "chapters": []
+  },
+  "clip-lamp": {
+   "file": "robbottx-clip-lamp.mp4",
+   "poster": "clip-lamp.webp",
+   "w": 1280,
+   "h": 720,
+   "seconds": 7.6,
+   "bytes": 1570109,
+   "uploaded": "2026-12-23T21:00:00+02:00",
+   "name": "Humanoid robot in a power cut: Elin lights a lamp",
+   "description": "In a storm the lights go out; Elin, a humanoid robot character, closes the window, lights a lamp and covers an older woman with a blanket. An illustration made with AI video; Elin is not built yet.",
+   "chapters": []
+  },
+  "clip-screw": {
+   "file": "robbottx-clip-screw.mp4",
+   "poster": "clip-screw.webp",
+   "w": 1280,
+   "h": 720,
+   "seconds": 4.3,
+   "bytes": 568655,
+   "uploaded": "2026-12-23T21:00:00+02:00",
+   "name": "Turning a socket head cap screw with a hex key",
+   "description": "A hand turns a hexagon socket head cap screw with an L-shaped hex key while building a wooden cot. An illustration made with AI video.",
+   "chapters": []
+  },
+  "clip-bed": {
+   "file": "robbottx-clip-bed.mp4",
+   "poster": "clip-bed.webp",
+   "w": 1280,
+   "h": 720,
+   "seconds": 8.0,
+   "bytes": 940844,
+   "uploaded": "2026-12-23T21:00:00+02:00",
+   "name": "Humanoid robot making the bed: Elin",
+   "description": "Elin, a humanoid robot character, spreads a white cover over a bed, smooths it and steps back. An illustration made with AI video; Elin is not built yet.",
+   "chapters": []
+  }
+ },
+ "pages": {
+  "/": {
+   "film": "elin",
+   "mode": "wide",
+   "h": "A humanoid robot doing household chores",
+   "p": "Elin wakes up, learns from a person, trains for surprises and comes home.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Meet Elin",
+    "/robots/elin/"
+   ]
+  },
+  "/robots/": {
+   "mode": "row",
+   "h": "Watch them work",
+   "note": "An illustration made with AI video. The three robots are design concepts and are not built yet.",
+   "items": [
+    {
+     "film": "elin",
+     "h": "Elin does the household chores",
+     "p": "The bed, breakfast, and a glass that falls.",
+     "link": [
+      "Meet Elin",
+      "/robots/elin/"
+     ]
+    },
+    {
+     "film": "tavor",
+     "h": "Tavor repairs a burst pipe",
+     "p": "First he learns to lift, beside a person.",
+     "link": [
+      "Meet Tavor",
+      "/robots/tavor/"
+     ]
+    },
+    {
+     "film": "kaia",
+     "h": "Kaia helps a man stand up",
+     "p": "Two hands to rise, then one hand away.",
+     "link": [
+      "Meet Kaia",
+      "/robots/kaia/"
+     ]
+    }
+   ]
+  },
+  "/robots/elin/": {
+   "film": "elin",
+   "mode": "wide",
+   "h": "Elin at home: the bed, breakfast and a falling glass",
+   "p": "Before she comes home she learns from a person and trains for surprises.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Open her head, part by part",
+    "/robots/elin/head/"
+   ]
+  },
+  "/robots/elin/head/": {
+   "film": "clip-wake",
+   "mode": "side",
+   "h": "Elin opens her eyes",
+   "p": "Four motors move the eyelids, three turn the eyes and four move the brows. All eleven are in the head on this page, each with its own line in the list.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/robots/tavor/": {
+   "film": "tavor",
+   "mode": "wide",
+   "h": "Tavor stops a leak and repairs the pipe",
+   "p": "He learns to lift beside a person, goes out to a burst pipe, and ends the day with a story.",
+   "note": "An illustration made with AI video. Tavor is a design concept and is not built yet.",
+   "link": [
+    "See the jobs planned for Tavor",
+    "/robots/tavor/#jobs"
+   ]
+  },
+  "/robots/kaia/": {
+   "film": "kaia",
+   "mode": "wide",
+   "h": "Kaia helps a man stand up",
+   "p": "Two hands to rise, then she walks one hand away from him.",
+   "note": "An illustration made with AI video. Kaia is a design concept and is not built yet.",
+   "link": [
+    "See the jobs planned for Kaia",
+    "/robots/kaia/#jobs"
+   ]
+  },
+  "/parts/": {
+   "film": "clip-smile",
+   "mode": "side",
+   "h": "Nine motors behind one smile",
+   "p": "Two motors for the cheeks, three for the lips and four for the corners of the mouth. Each one is in the list below with its part number.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/humanoid-prices/": {
+   "film": "clip-bed",
+   "mode": "side",
+   "h": "Elin, our own robot, makes the bed",
+   "p": "Elin has no price and is not for sale. The robots in the price list belong to other makers and are not in this film.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/t5848/": {
+   "film": "clip-listen",
+   "mode": "side",
+   "h": "Elin hears a knock and turns",
+   "p": "Four T5848 microphones listen in two pairs, left and right. The small delay between the two sides tells the controller where the knock came from, and the neck turns to it.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/txu0204/": {
+   "film": "clip-listen",
+   "mode": "side",
+   "h": "From a knock on the door to a turn of the head",
+   "p": "The microphones work at 1.8 V and the controller at 3.3 V. The TXU0204 joins the two, so what the microphones hear reaches the controller.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/tlv775/": {
+   "film": "clip-listen",
+   "mode": "side",
+   "h": "Somebody knocks, and four microphones hear it",
+   "p": "The TLV775 feeds all four of them with a steady 1.8 V, taken from the 3.3 V rail of the head.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/xm430-w350-t/": {
+   "film": "clip-turn",
+   "mode": "side",
+   "h": "The motors that turn Elin's head",
+   "p": "One XM430 turns the neck and two more tilt and roll it. The fourth opens the jaw.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/61804-2rs1/": {
+   "film": "clip-turn",
+   "mode": "side",
+   "h": "Elin turns her head to the door",
+   "p": "Two 61804 bearings, one above the other, carry the head as it turns. The cables of the face pass through the 20 mm opening in the middle.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/61800-2rs1/": {
+   "film": "clip-turn",
+   "mode": "side",
+   "h": "A head that turns and tilts",
+   "p": "Two 61800 bearings carry the cross shaft of the neck differential, the part that tilts and rolls Elin's head.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/683zz/": {
+   "film": "clip-bubble",
+   "mode": "side",
+   "h": "Eyes that follow a soap bubble",
+   "p": "In Elin's head four 683ZZ bearings carry the eyes as they turn left and right. The robot in this film is Kaia, for elderly care.",
+   "note": "An illustration made with AI video. Kaia is a design concept and is not built yet.",
+   "link": [
+    "Watch Kaia's whole film",
+    "/robots/kaia/#film"
+   ]
+  },
+  "/parts/mr52zz/": {
+   "film": "clip-wake",
+   "mode": "side",
+   "h": "Elin opens her eyes",
+   "p": "Four MR52ZZ bearings, each 5 mm across, carry the pivots of her eyelids. Four small motors move the lids.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/xl330-m288-t/": {
+   "film": "clip-wake",
+   "mode": "side",
+   "h": "Sixteen motors in one face",
+   "p": "Four for the brows, two for the cheeks, three for the lips, three for the eyes and four for the eyelids: sixteen XL330 motors move Elin's face.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/ecoflex-00-30/": {
+   "film": "clip-wake",
+   "mode": "side",
+   "h": "Skin that moves with the face",
+   "p": "Elin's face skin is a 2 mm wall of Ecoflex 00-30 over a hard carrier. At the eyelids it has to fold and open again every time she blinks.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/xc330-m288-t/": {
+   "film": "clip-smile",
+   "mode": "side",
+   "h": "The four motors of Elin's smile",
+   "p": "Four XC330 motors pull the corners of the mouth, where the skin pulls back hardest.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/sn74lvc2g241/": {
+   "film": "clip-smile",
+   "mode": "side",
+   "h": "Many motors, one smile",
+   "p": "The cheeks, the lips and the corners of the mouth move together. One SN74LVC2G241 carries the controller's commands to the 5 V face bus they share.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/684-2z/": {
+   "film": "clip-story",
+   "mode": "side",
+   "h": "Every word opens the jaw",
+   "p": "In Elin's head two 684ZZ bearings carry the hinge pin of the jaw. The robot in this film is Tavor, telling a bedtime story.",
+   "note": "An illustration made with AI video. Tavor is a design concept and is not built yet.",
+   "link": [
+    "Watch Tavor's whole film",
+    "/robots/tavor/#film"
+   ]
+  },
+  "/parts/max98357a/": {
+   "film": "clip-story",
+   "mode": "side",
+   "h": "A robot that tells a story needs a voice",
+   "p": "In Elin's head the MAX98357A takes the voice from the controller and drives the speaker. The robot in this film is Tavor.",
+   "note": "An illustration made with AI video. Tavor is a design concept and is not built yet.",
+   "link": [
+    "Watch Tavor's whole film",
+    "/robots/tavor/#film"
+   ]
+  },
+  "/parts/bmi270/": {
+   "film": "clip-balance",
+   "mode": "side",
+   "h": "Six glasses on a tray",
+   "p": "The BMI270 reports how Elin's head moves and tilts, so the controller knows which way is up while she walks.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/stm32g474ret6/": {
+   "film": "clip-catch",
+   "mode": "side",
+   "h": "A glass falls. How much time is there?",
+   "p": "From a table 75 cm high a glass reaches the floor in 0.39 seconds. In that time the STM32G474RET6, at 170 MHz, runs through about 66 million clock cycles. In Elin's head it commands every motor.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/tps56c215/": {
+   "film": "clip-lamp",
+   "mode": "side",
+   "h": "The lights go out, and Elin keeps working",
+   "p": "In our design the head takes 12 V from the robot, not from the wall. The TPS56C215 turns it into the 5 V that the face motors use.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/csd18540q5b/": {
+   "film": "clip-lamp",
+   "mode": "side",
+   "h": "A power cut, and Elin lights the lamp",
+   "p": "Two CSD18540Q5B transistors stand at the 12 V input of her head. They guard it against a reversed connection and switch the motor power.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/iso-4762/": {
+   "film": "clip-screw",
+   "mode": "side",
+   "h": "One hex key, one screw",
+   "p": "The key goes into the hexagon socket and turns the screw from above, with no room needed at the sides. Elin's head holds 88 of them, in M2.5, M3 and M4.",
+   "note": "An illustration made with AI video.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  }
+ }
+}

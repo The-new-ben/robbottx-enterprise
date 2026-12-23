@@ -113,6 +113,16 @@ final class Schema
             $graph[count($graph) - 2]['breadcrumb'] = array('@id' => $canonical . '#breadcrumb');
         }
 
+        $films = self::films($meta['path'], $canonical);
+        if ($films !== array()) {
+            foreach ($graph as $index => $node) {
+                if (($node['@id'] ?? '') === $canonical . '#webpage') {
+                    $graph[$index]['video'] = array_map(static fn (array $film): array => array('@id' => $film['@id']), $films);
+                }
+            }
+            array_push($graph, ...$films);
+        }
+
         if ($route['type'] === 'prices') {
             $graph[] = self::faq(Catalog::market(), $canonical);
         }
@@ -121,6 +131,60 @@ final class Schema
         }
 
         return array('@context' => 'https://schema.org', '@graph' => $graph);
+    }
+
+    /**
+     * The films on a page, each with its moments. They are marked as made with AI video, as the page says.
+     *
+     * @return list<array<string, mixed>>
+     */
+    private static function films(string $path, string $canonical): array
+    {
+        $page = Catalog::pageFilm($path);
+        if ($page === null) {
+            return array();
+        }
+        $keys = ($page['mode'] ?? '') === 'row'
+            ? array_map(static fn (array $item): string => (string) $item['film'], (array) ($page['items'] ?? array()))
+            : array((string) $page['film']);
+        $nodes = array();
+        foreach ($keys as $key) {
+            $film = Catalog::film($key);
+            if ($film === null) {
+                continue;
+            }
+            $node = array(
+                '@type' => 'VideoObject',
+                '@id' => $canonical . '#film-' . $key,
+                'name' => (string) $film['name'],
+                'description' => (string) $film['description'],
+                'thumbnailUrl' => array((string) $film['poster_url']),
+                'uploadDate' => (string) $film['uploaded'],
+                'duration' => 'PT' . (int) round((float) $film['seconds']) . 'S',
+                'contentUrl' => (string) $film['url'],
+                'encodingFormat' => 'video/mp4',
+                'width' => (int) $film['w'],
+                'height' => (int) $film['h'],
+                'inLanguage' => 'en',
+                'isFamilyFriendly' => true,
+                'digitalSourceType' => 'https://schema.org/TrainedAlgorithmicMediaDigitalSource',
+                'creator' => array('@id' => home_url('/') . '#organization'),
+                'publisher' => array('@id' => home_url('/') . '#organization'),
+            );
+            $moments = ($page['mode'] ?? '') === 'wide' ? array_values((array) ($film['chapters'] ?? array())) : array();
+            foreach ($moments as $index => [$at, $label]) {
+                $node['hasPart'][] = array(
+                    '@type' => 'Clip',
+                    'name' => (string) $label,
+                    'startOffset' => (int) ceil((float) $at),
+                    'endOffset' => (int) (isset($moments[$index + 1]) ? ceil((float) $moments[$index + 1][0]) : round((float) $film['seconds'])),
+                    'url' => $canonical . '?t=' . (int) ceil((float) $at),
+                );
+            }
+            $nodes[] = $node;
+        }
+
+        return $nodes;
     }
 
     /**

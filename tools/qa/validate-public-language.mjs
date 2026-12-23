@@ -31,6 +31,7 @@ const publicFiles = [
   'wp-content/plugins/robbottx-core/assets/catalog/robot/lines.json',
   'wp-content/plugins/robbottx-core/assets/catalog/viewer.js',
   'wp-content/plugins/robbottx-core/resources/catalog/catalog.json',
+  'wp-content/plugins/robbottx-core/resources/catalog/films.json',
   'wp-content/plugins/robbottx-core/resources/market/humanoid-prices.json',
   'wp-content/plugins/robbottx-core/resources/robots/kaia.json',
   'wp-content/plugins/robbottx-core/resources/robots/tavor.json',

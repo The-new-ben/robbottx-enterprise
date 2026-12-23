@@ -71,6 +71,8 @@ foreach ((array) (Catalog::data()['robots'] ?? array()) as $rbtxRobot) {
   </figure>
 </section>
 
+<?php echo View::film((string) ($rbtxConcept['path'] ?? '')); // phpcs:ignore -- escaped in View::film ?>
+
 <section class="rbtx-wrap rbtx-block" id="jobs" aria-labelledby="rbtx-jobs">
   <h2 id="rbtx-jobs"><?php echo View::e($rbtxConcept['jobs_heading']); ?></h2>
   <p class="rbtx-sub">Each job is measured against a real robot, with its source and date.</p>
