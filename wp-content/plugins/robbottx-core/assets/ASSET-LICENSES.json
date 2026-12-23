@@ -1,5 +1,5 @@
 {
-  "version": "0.2.25",
+  "version": "0.2.26",
   "assets": [
     {
       "path": "assets/flagship-concept-v1.png",
@@ -1352,6 +1352,38 @@
       "public_revision": "catalog-r2-parts-washer-7089",
       "bytes": 18330,
       "sha256": "4d92b5c33e6817fe93ee4ece6620c6f5a0d8d4bb96591f4a029db6915a7c4c41"
+    },
+    {
+      "path": "assets/catalog/parts/jst-gh.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-jst-gh",
+      "bytes": 25974,
+      "sha256": "9f5b305b8839671efb9ab010ffdce8eb3d67a36f907c6389be5c3eb815ec0b5d"
+    },
+    {
+      "path": "assets/catalog/parts/molex-micro-fit.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-molex-micro-fit",
+      "bytes": 15862,
+      "sha256": "ab1e1dbbe622ec0727d71348491796a6c3e83ce650791205b96aece3ce730d04"
+    },
+    {
+      "path": "assets/catalog/parts/shoulder-bolt-7379.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-shoulder-bolt-7379",
+      "bytes": 15080,
+      "sha256": "d1b364ca2c829e2f05f99bd114ba48c786d71aa3c6d0f403ae6860ae222868f6"
+    },
+    {
+      "path": "assets/catalog/parts/x3p-cable.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-x3p-cable",
+      "bytes": 29378,
+      "sha256": "d8e24e2a5cd19ed15089dd59e839c37ccb6ac20987a51052b12e5de6503333e5"
     }
   ],
   "note": "The interactive system geometry, interface code, catalog pictures and concept artwork are original RobbottX release assets. No third-party robot model, CAD file, external font, or runtime library is included in the package. Catalog pages load IBM Plex fonts from Google Fonts and the three.js library from jsDelivr when they are viewed; the 3D model files are served from the site's uploads folder."

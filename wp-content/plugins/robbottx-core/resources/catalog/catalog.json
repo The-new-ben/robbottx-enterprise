@@ -900,7 +900,7 @@
    "truth": "verify",
    "dims": "head D8 x 4.5, shank M4 x 10",
    "source": "Maker chosen 21 Dec 2026: Ganter ISO 7379 shoulder screw, steel, property class 12.9, blackened, shoulder ground (ganternorm.com product page, read 21 Dec 2026). Size 4-M3: 4 mm shoulder, M3 thread 7 mm long, head 7 mm across and 3 mm high, 2 mm hex key. Ganter notes that 4-M3 is not in the official ISO 7379 sheet, which starts at M5. Shoulder lengths offered: 4 to 30 mm (order number ISO 7379-4-M3-length); ours is set when the 3D model is rebuilt. The model still shows a placeholder head D8 x 4.5 and an M4 thread.",
-   "page": "",
+   "page": "shoulder-bolt-7379",
    "on": 1,
    "s": [
     [
@@ -1502,7 +1502,7 @@
    "truth": "verify",
    "dims": "D3 x 80 shown",
    "source": "",
-   "page": "",
+   "page": "x3p-cable",
    "on": 1,
    "s": [
     [
@@ -1541,7 +1541,7 @@
    "truth": "verify",
    "dims": "10 x 9.6 x 9.9",
    "source": "",
-   "page": "",
+   "page": "molex-micro-fit",
    "on": 1,
    "s": [
     [
@@ -1579,7 +1579,7 @@
    "truth": "verify",
    "dims": "D2.5 x 60 shown",
    "source": "Five wires per microphone since the T5848 choice of 21 Dec 2026: 1.8 V, ground, clock, word select and data. Its wake output and threshold input stay unconnected, which the data sheet allows when acoustic activity detect is not used (page 10). The JST GH part number is not checked yet.",
-   "page": "",
+   "page": "jst-gh",
    "on": 1,
    "s": [
     [
@@ -9010,6 +9010,1203 @@
    ],
    "rel": null,
    "urdf": null
+  },
+  {
+   "slug": "shoulder-bolt-7379",
+   "mpn": "ISO 7379-4-M3",
+   "maker": "Ganter",
+   "maker_short": "Ganter",
+   "kind": "Shoulder screw, hardened steel",
+   "family": "Shoulder screws, 4 to 24 mm shoulder",
+   "title": "ISO 7379 shoulder screw (shoulder bolt): 4-M3 dimensions and sizes",
+   "description": "ISO 7379 shoulder screw 4-M3 from Ganter: 4 mm ground shoulder, M3 thread, head 7 mm, 2 mm hex key, shoulder lengths 4 to 30 mm. Two hinge Elin's jaw.",
+   "lede": "A screw with a smooth, ground shoulder that a joint can turn on. Two of them are the hinge pins of Elin's jaw.",
+   "kpis": [
+    [
+     "2",
+     "in Elin's jaw, left and right"
+    ],
+    [
+     "4 mm",
+     "ground shoulder, tolerance f9"
+    ],
+    [
+     "M3",
+     "thread, 7 mm long"
+    ]
+   ],
+   "source_name": "Ganter, ISO 7379 Shoulder Screws, Steel, with Collar",
+   "source_url": "https://www.ganternorm.com/en/products/3.2-Mounting-Positioning-Leveling-with-Retaining-Cables-Screws-Clamping-and-Supporting-Elements/Swing-bolts-Shoulder-screws-Thrust-bolts/ISO-7379-Shoulder-Screws-Steel-with-Collar",
+   "checked": "2026-12-23",
+   "facts": [
+    [
+     "4-M3",
+     "Shoulder 4 mm; thread M3, 7 mm long; head 7 mm across, 3 mm high; hex key 2 mm",
+     "maker"
+    ],
+    [
+     "Shoulder lengths, 4-M3",
+     "4, 5, 6, 8, 10, 12, 16, 20, 25 and 30 mm, each up to 0.25 mm longer",
+     "maker"
+    ],
+    [
+     "5-M4",
+     "Shoulder 5 mm; thread 8 mm long; head 9 mm across, 4 mm high; hex key 2.5 mm; lengths 5 to 40 mm",
+     "maker"
+    ],
+    [
+     "6-M5",
+     "Shoulder 6 mm; thread 9.5 mm long; head 10 mm across, 4.5 mm high; hex key 3 mm; lengths 10 to 80 mm",
+     "maker"
+    ],
+    [
+     "8-M6",
+     "Shoulder 8 mm; thread 11 mm long; head 13 mm across, 5.5 mm high; hex key 4 mm; lengths 16 to 100 mm",
+     "maker"
+    ],
+    [
+     "10-M8",
+     "Shoulder 10 mm; thread 13 mm long; head 16 mm across, 7 mm high; hex key 5 mm; lengths 16 to 100 mm",
+     "maker"
+    ],
+    [
+     "Material",
+     "Steel, property class 12.9, blackened, shoulder ground",
+     "maker"
+    ],
+    [
+     "Tightening",
+     "Ganter warns not to set the torque by class 12.9: the small faces under the shoulder and the grooves beside it are the limit",
+     "maker"
+    ],
+    [
+     "In the standard?",
+     "Ganter states that 4-M3 and 5-M4 are not in the official ISO 7379 sheet",
+     "maker"
+    ],
+    [
+     "Shoulder length in Elin",
+     "still open; it follows from the bearing and the parts beside it",
+     "design"
+    ],
+    [
+     "Our 3D model",
+     "still shows an older stand-in: head 8 mm across and an M4 thread",
+     "design"
+    ]
+   ],
+   "drawing": {
+    "type": "shoulder",
+    "w": 7.0,
+    "d": 20.0,
+    "h": 3.0,
+    "len": 10.0,
+    "dia": 4.0,
+    "thread": 3.0,
+    "tlen": 7.0,
+    "pitch": 0.5,
+    "socket": 2.0,
+    "socket_t": 1.6,
+    "pins": 0,
+    "label": "4-M3, shoulder 10",
+    "caption": "Our drawing of Ganter's 4-M3 size with a 10 mm shoulder, to scale. The groove, the thread and the depth of the socket are indicative."
+   },
+   "codes": [
+    [
+     "ISO 7379-4-M3-10",
+     "4 mm shoulder, 10 mm long"
+    ],
+    [
+     "ISO 7379-4-M3-30",
+     "4 mm shoulder, 30 mm long, the longest"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.F4",
+     "Hinge pins of the jaw, one on each side",
+     2,
+     "/robots/elin/head/#s01-f4"
+    ]
+   ],
+   "job": "Elin's jaw swings on two of these, one on each side. The inner ring of a 684-2Z bearing has a 4 mm hole and sits on the 4 mm shoulder, and the M3 thread behind it holds the screw in the frame. The shoulder stops against the frame when the screw is tight, so the bearing is not squeezed and the jaw keeps turning freely.",
+   "url": "/parts/shoulder-bolt-7379/",
+   "short": "ISO 7379-4-M3",
+   "pic": "shoulder-bolt-7379.webp",
+   "lit": [
+    "S01.F4"
+   ],
+   "spots": [
+    [
+     "S01.F4",
+     39.4,
+     58.7
+    ],
+    [
+     "S01.F4",
+     59.2,
+     57.9
+    ]
+   ],
+   "modelled": 1,
+   "count": 2,
+   "groups": [
+    [
+     "F",
+     "Jaw",
+     "jaw"
+    ]
+   ],
+   "inside": [
+    [
+     "Head",
+     "Cylinder with a hexagon socket, 7 mm across",
+     "maker"
+    ],
+    [
+     "Shoulder",
+     "4 mm, ground to f9",
+     "maker"
+    ],
+    [
+     "Thread",
+     "M3, 7 mm long",
+     "maker"
+    ],
+    [
+     "Finish",
+     "Blackened",
+     "maker"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "len",
+     "t": "Which shoulder length do I need?",
+     "in": [
+      {
+       "k": "d",
+       "l": "Size",
+       "opts": [
+        [
+         "4-M3",
+         "4,5,6,8,10,12,16,20,25,30"
+        ],
+        [
+         "5-M4",
+         "5,6,8,10,12,16,20,25,30,40"
+        ],
+        [
+         "6-M5",
+         "10,12,16,20,25,30,35,40,45,50,55,60,65,70,80"
+        ],
+        [
+         "8-M6",
+         "16,20,25,30,35,40,45,50,55,60,65,70,80,90,100"
+        ]
+       ],
+       "v": "4,5,6,8,10,12,16,20,25,30"
+      },
+      {
+       "k": "b",
+       "l": "Bearing or lever",
+       "min": 1,
+       "max": 40,
+       "step": 0.5,
+       "v": 4,
+       "u": "mm"
+      },
+      {
+       "k": "w",
+       "l": "Spacers beside it",
+       "min": 0,
+       "max": 20,
+       "step": 0.5,
+       "v": 1,
+       "u": "mm"
+      },
+      {
+       "k": "c",
+       "l": "Free play",
+       "min": 0,
+       "max": 1,
+       "step": 0.05,
+       "v": 0.1,
+       "u": "mm"
+      }
+     ],
+     "big": "6",
+     "unit": "mm shoulder, the next listed length",
+     "say": "Fill the 0.9 mm that is left with a thin washer, or the part slides sideways.",
+     "rows": [
+      [
+       "Your parts and play",
+       "5.1 mm"
+      ],
+      [
+       "The shoulder can be longer by",
+       "up to 0.25 mm"
+      ]
+     ]
+    },
+    {
+     "id": "bend",
+     "t": "Will the shoulder bend?",
+     "in": [
+      {
+       "k": "d",
+       "l": "Shoulder",
+       "opts": [
+        [
+         "4 mm",
+         4
+        ],
+        [
+         "5 mm",
+         5
+        ],
+        [
+         "6 mm",
+         6
+        ],
+        [
+         "8 mm",
+         8
+        ],
+        [
+         "10 mm",
+         10
+        ]
+       ],
+       "v": 4
+      },
+      {
+       "k": "F",
+       "l": "Load",
+       "min": 5,
+       "max": 1000,
+       "step": 5,
+       "v": 100,
+       "u": "N"
+      },
+      {
+       "k": "a",
+       "l": "Distance from the frame",
+       "min": 1,
+       "max": 40,
+       "step": 0.5,
+       "v": 5,
+       "u": "mm"
+      }
+     ],
+     "big": "80",
+     "unit": "MPa in the steel",
+     "share": 0.07368284402402563,
+     "rule": 0.5,
+     "say": "Under half of what class 12.9 steel takes before it stays bent.",
+     "rows": [
+      [
+       "Class 12.9 yields at",
+       "1,080 MPa, from the class number"
+      ],
+      [
+       "Assumes",
+       "held at one end; the thinner thread is not checked here"
+      ]
+     ]
+    }
+   ],
+   "where": "2 in Elin's head, 3.7 g in our model.",
+   "faq": [
+    {
+     "q": "What is a shoulder screw?",
+     "a": "A screw with a smooth, ground cylinder between the head and the thread. The cylinder is wider than the thread, so it stops against the part when the screw is tight, and a bearing, a lever or a wheel can turn on it. It is also called a shoulder bolt."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From Ganter, ISO 7379 Shoulder Screws, Steel, with Collar, read on 23 Dec 2026. 9 of the 11 values are the maker's own; the other 2 are marked as our design or still to verify."
+    },
+    {
+     "q": "Can I buy the ISO 7379-4-M3 here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
+  },
+  {
+   "slug": "molex-micro-fit",
+   "mpn": "Micro-Fit 3.0",
+   "maker": "Molex",
+   "maker_short": "Molex",
+   "kind": "Power connector, wire to board",
+   "family": "Micro-Fit connectors, 3.00 mm pitch",
+   "title": "Molex Micro-Fit 3.0 connector, 2 pin: current per contact, wire gauge",
+   "description": "Molex Micro-Fit 3.0, 2 pin: 3.00 mm pitch, 7 A per tin contact, 20 to 24 AWG wire, housing 43645-0200. How many contacts a robot head needs at 12 V.",
+   "lede": "The plug that brings 12 V into Elin's head. Its contacts sit 3 mm apart, and each tin contact carries up to 7 A.",
+   "kpis": [
+    [
+     "7 A",
+     "most per contact, tin terminal 43030"
+    ],
+    [
+     "3.00 mm",
+     "between contacts"
+    ],
+    [
+     "1",
+     "power input in Elin's head"
+    ]
+   ],
+   "source_name": "Molex product pages for 43645-0200, 43030-0001 and 43650-0200",
+   "source_url": "https://www.molex.com/en-us/products/part-detail/436450200",
+   "checked": "2026-12-23",
+   "facts": [
+    [
+     "Housing 43645-0200",
+     "One row, 2 circuits, 3.00 mm pitch, black nylon, UL 94V-0, 0.284 g",
+     "maker"
+    ],
+    [
+     "Contact 43030-0001",
+     "7.0 A at most, tin on phosphor bronze, for 20, 22 and 24 AWG wire up to 1.85 mm thick over the insulation",
+     "maker"
+    ],
+    [
+     "Board side 43650-0200",
+     "Right-angle header, 8.5 A at most per contact, 600 V at most",
+     "maker"
+    ],
+    [
+     "Plugging in and out",
+     "30 times at most for this tin contact and this header",
+     "maker"
+    ],
+    [
+     "Lock",
+     "It locks to the other half, and it only goes in one way round",
+     "maker"
+    ],
+    [
+     "Housing temperature",
+     "-40 to +105 °C",
+     "maker"
+    ],
+    [
+     "The whole Micro-Fit family",
+     "Up to 10.5 A, 30 to 18 AWG, -40 to +125 °C, depending on the version",
+     "maker"
+    ],
+    [
+     "Exact part in Elin",
+     "our list names the family only; 43645-0200 is the one-row, two-circuit size",
+     "design"
+    ],
+    [
+     "Fuse beside it",
+     "our list has a fuse of about 15 A, more than two contacts of 7 A can carry. One of the two has to change",
+     "design"
+    ]
+   ],
+   "drawing": {
+    "type": "plug",
+    "w": 7.0,
+    "d": 4.7,
+    "h": null,
+    "circuits": 2,
+    "pitch": 3.0,
+    "hole": 1.6,
+    "pins": 0,
+    "label": "2 circuits, 3.00 mm pitch",
+    "caption": "Our drawing of the contact side. Pitch and number of circuits are Molex's; the outline is simplified. Which contact is plus is not fixed in our design yet."
+   },
+   "codes": [
+    [
+     "43645-0200",
+     "housing, one row, 2 circuits"
+    ],
+    [
+     "43030-0001",
+     "tin contact, 20 to 24 AWG"
+    ],
+    [
+     "43650-0200",
+     "right-angle board header, 2 circuits"
+    ],
+    [
+     "43025-0400",
+     "housing, two rows, 4 circuits"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.L2",
+     "Power input of the head, 12 V",
+     1,
+     "/robots/elin/head/#s01-l2"
+    ]
+   ],
+   "job": "This plug feeds everything in the head: four XM430 motors in the jaw and neck, and the converter that makes 5 V for the face. Four XM430 blocked at the same moment would ask for 9.2 A at 12 V, and one tin contact carries 7 A. So two contacts are not enough as our list stands. We either share the current between more contacts or limit it below 7 A, and the fuse has to follow.",
+   "url": "/parts/molex-micro-fit/",
+   "short": "Micro-Fit 3.0",
+   "pic": "molex-micro-fit.webp",
+   "lit": [
+    "S01.L2"
+   ],
+   "spots": [
+    [
+     "S01.L2",
+     41.7,
+     61.4
+    ]
+   ],
+   "modelled": 1,
+   "count": 1,
+   "groups": [
+    [
+     "L",
+     "Cables",
+     "cables"
+    ]
+   ],
+   "inside": [
+    [
+     "Housing",
+     "Black nylon, UL 94V-0",
+     "maker"
+    ],
+    [
+     "Contacts",
+     "Phosphor bronze, tin plated",
+     "maker"
+    ],
+    [
+     "Lock",
+     "Holds the two halves together",
+     "maker"
+    ],
+    [
+     "Wires",
+     "20 AWG, silicone",
+     "design"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "pins",
+     "t": "How many contacts do I need?",
+     "in": [
+      {
+       "k": "A",
+       "l": "Current",
+       "min": 1,
+       "max": 40,
+       "step": 0.5,
+       "v": 15,
+       "u": "A"
+      },
+      {
+       "k": "r",
+       "l": "Most per contact",
+       "opts": [
+        [
+         "7 A, tin contact 43030",
+         7
+        ],
+        [
+         "10.5 A, highest in the family",
+         10.5
+        ]
+       ],
+       "v": 7
+      },
+      {
+       "k": "s",
+       "l": "Load each contact to",
+       "min": 50,
+       "max": 100,
+       "step": 5,
+       "v": 80,
+       "u": "%"
+      }
+     ],
+     "big": "6",
+     "unit": "contacts: 3 for plus and 3 for minus",
+     "share": 0.7142857142857143,
+     "rule": 0.8,
+     "say": "A two-contact plug is too small for this current.",
+     "rows": [
+      [
+       "Each contact carries",
+       "5 A"
+      ],
+      [
+       "With more contacts in use",
+       "they warm each other, so check the maker’s table for your size"
+      ]
+     ]
+    },
+    {
+     "id": "drop",
+     "t": "How much voltage does the wire lose?",
+     "in": [
+      {
+       "k": "g",
+       "l": "Wire",
+       "opts": [
+        [
+         "20 AWG",
+         33.2
+        ],
+        [
+         "22 AWG",
+         53
+        ],
+        [
+         "24 AWG",
+         84.2
+        ]
+       ],
+       "v": 33.2
+      },
+      {
+       "k": "A",
+       "l": "Current",
+       "min": 0.5,
+       "max": 7,
+       "step": 0.5,
+       "v": 5,
+       "u": "A"
+      },
+      {
+       "k": "L",
+       "l": "Length, one way",
+       "min": 0.05,
+       "max": 2,
+       "step": 0.05,
+       "v": 0.5,
+       "u": "m"
+      },
+      {
+       "k": "V",
+       "l": "Supply",
+       "min": 5,
+       "max": 48,
+       "step": 1,
+       "v": 12,
+       "u": "V"
+      }
+     ],
+     "big": "0.17",
+     "unit": "V lost, there and back",
+     "share": 0.013833333333333335,
+     "rule": 0.03,
+     "say": "Inside our rule of 3% of the supply.",
+     "rows": [
+      [
+       "Left at the plug",
+       "11.83 V"
+      ],
+      [
+       "Heat in the wire",
+       "0.8 W"
+      ],
+      [
+       "Copper",
+       "33.2 mΩ per metre at 20 °C, worked out from the wire size"
+      ]
+     ]
+    }
+   ],
+   "where": "One in Elin's head, 1.1 g in our model.",
+   "faq": [
+    {
+     "q": "Can a 2 pin Micro-Fit 3.0 connector carry 15 A?",
+     "a": "No. Molex gives the 43030 tin contact 7 A at most, and with two pins there is one contact for plus and one for minus. For 15 A the current has to be shared by at least three contacts on each side, or the connector has to be a bigger one."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From Molex product pages for 43645-0200, 43030-0001 and 43650-0200, read on 23 Dec 2026. 7 of the 9 values are the maker's own; the other 2 are marked as our design or still to verify."
+    },
+    {
+     "q": "Can I buy the Micro-Fit 3.0 here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
+  },
+  {
+   "slug": "jst-gh",
+   "mpn": "JST GH",
+   "maker": "JST",
+   "maker_short": "JST",
+   "kind": "Signal connector, wire to board",
+   "family": "GH connectors, 1.25 mm pitch",
+   "title": "JST GH connector: 1.25 mm pitch, 5 pin, 1 A. JST GH vs Molex",
+   "description": "JST GH connector: 1.25 mm pitch, 1 A with AWG 26 wire, 50 V, locking, surface mount. Five pins link each microphone in Elin's robot head to the controller.",
+   "lede": "A small plug with a lock, 1.25 mm from contact to contact. In Elin's head it joins each of the four microphones to the controller board.",
+   "kpis": [
+    [
+     "1.25 mm",
+     "between contacts"
+    ],
+    [
+     "1 A",
+     "with AWG 26 wire"
+    ],
+    [
+     "4",
+     "microphone cables in Elin's head, five wires each"
+    ]
+   ],
+   "source_name": "JST Sales America, GH connector",
+   "source_url": "https://www.jst.com/products/crimp-style-connectors-wire-to-board-type/gh-connector/",
+   "checked": "2026-12-23",
+   "facts": [
+    [
+     "Pitch",
+     "1.25 mm, one row",
+     "maker"
+    ],
+    [
+     "Current",
+     "1 A, AC or DC, with AWG 26 wire",
+     "maker"
+    ],
+    [
+     "Voltage",
+     "50 V, AC or DC",
+     "maker"
+    ],
+    [
+     "Lock",
+     "Secure lock, outer and centre types",
+     "maker"
+    ],
+    [
+     "Mounting",
+     "Surface mount; the plug goes in from the top or from the side",
+     "maker"
+    ],
+    [
+     "Temperature",
+     "-40 to +105 °C",
+     "maker"
+    ],
+    [
+     "Insulation resistance",
+     "100 MΩ at least",
+     "maker"
+    ],
+    [
+     "Approvals",
+     "UL and CSA",
+     "maker"
+    ],
+    [
+     "Five wires in Elin",
+     "1.8 V, ground, clock, word select and data",
+     "design"
+    ],
+    [
+     "Order of the wires",
+     "not fixed yet",
+     "design"
+    ],
+    [
+     "Exact part number",
+     "the five-circuit housing still has to be read in JST's catalogue",
+     "verify"
+    ]
+   ],
+   "drawing": {
+    "type": "plug",
+    "w": 7.5,
+    "d": 2.5,
+    "h": null,
+    "circuits": 5,
+    "pitch": 1.25,
+    "hole": 0.72,
+    "pins": 0,
+    "label": "5 circuits, 1.25 mm pitch",
+    "caption": "Our drawing of the contact side. The pitch is JST's; the outline is simplified. The order of the five wires is not fixed in our design yet."
+   },
+   "codes": [
+    [
+     "GH, 5 circuits",
+     "4 in Elin's head, one per microphone"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.L4",
+     "Cables from the four microphones to the controller board",
+     4,
+     "/robots/elin/head/#s01-l4"
+    ]
+   ],
+   "job": "The four T5848 microphones sit at the sides of the head and the controller sits in the middle. Each microphone needs five wires: 1.8 V, ground, clock, word select and data. The current is tiny, 0.31 mA for one microphone, so the 1 A limit does not matter here. Two other things do: the plug has to fit beside a very small board, and it has to stay in while the head turns. GH is small and it locks.",
+   "url": "/parts/jst-gh/",
+   "short": "JST GH",
+   "pic": "jst-gh.webp",
+   "lit": [
+    "S01.H1"
+   ],
+   "spots": [
+    [
+     "S01.H1",
+     34.6,
+     19.8
+    ],
+    [
+     "S01.H1",
+     31.2,
+     38.5
+    ],
+    [
+     "S01.H1",
+     62.1,
+     20.5
+    ],
+    [
+     "S01.H1",
+     65.7,
+     38.5
+    ]
+   ],
+   "modelled": 1,
+   "count": 4,
+   "groups": [
+    [
+     "L",
+     "Cables",
+     "cables"
+    ]
+   ],
+   "inside": [
+    [
+     "Contacts",
+     "One row, 1.25 mm apart",
+     "maker"
+    ],
+    [
+     "Lock",
+     "Secure lock",
+     "maker"
+    ],
+    [
+     "Key",
+     "The plug fits one way round",
+     "maker"
+    ],
+    [
+     "Wires",
+     "Five for each microphone",
+     "design"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "load",
+     "t": "Is GH strong enough for my load?",
+     "in": [
+      {
+       "k": "V",
+       "l": "Voltage",
+       "min": 1,
+       "max": 60,
+       "step": 1,
+       "v": 5,
+       "u": "V"
+      },
+      {
+       "k": "A",
+       "l": "Current in one wire",
+       "min": 0.05,
+       "max": 5,
+       "step": 0.05,
+       "v": 0.5,
+       "u": "A"
+      }
+     ],
+     "big": "50",
+     "unit": "% of what JST allows",
+     "share": 0.5,
+     "rule": 1,
+     "say": "GH carries it.",
+     "rows": [
+      [
+       "Power",
+       "2.5 W"
+      ],
+      [
+       "Limits",
+       "1 A with AWG 26 wire, 50 V"
+      ]
+     ]
+    },
+    {
+     "id": "room",
+     "t": "How much room do the contacts take?",
+     "in": [
+      {
+       "k": "n",
+       "l": "Wires",
+       "min": 2,
+       "max": 15,
+       "step": 1,
+       "v": 5,
+       "u": ""
+      }
+     ],
+     "big": "5",
+     "unit": "mm from the first contact to the last, GH",
+     "say": "The plug itself is a little wider than this.",
+     "rows": [
+      [
+       "JST EH, 2.5 mm pitch",
+       "10 mm"
+      ],
+      [
+       "Molex Micro-Fit 3.0, one row",
+       "12 mm"
+      ]
+     ]
+    }
+   ],
+   "where": "Four cables, one for each microphone. Their paths are not drawn in our model yet; the microphones are.",
+   "faq": [
+    {
+     "q": "Is a JST GH connector the same as a Molex connector?",
+     "a": "No. JST and Molex are two makers. JST GH has its contacts 1.25 mm apart and carries 1 A. Molex Micro-Fit 3.0 has them 3.00 mm apart, and one tin contact carries 7 A. The two do not plug into each other."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From JST Sales America, GH connector, read on 23 Dec 2026. 8 of the 11 values are the maker's own; the other 3 are marked as our design or still to verify."
+    },
+    {
+     "q": "Can I buy the JST GH here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
+  },
+  {
+   "slug": "x3p-cable",
+   "mpn": "Robot Cable-X3P",
+   "maker": "ROBOTIS",
+   "maker_short": "ROBOTIS",
+   "kind": "Motor cable, 3 wires",
+   "family": "Cables for DYNAMIXEL X-series, TTL",
+   "title": "DYNAMIXEL X3P cable: pinout, JST plug, how many motors on one cable",
+   "description": "ROBOTIS X3P cable for DYNAMIXEL X-series: pin 1 GND, 2 VDD, 3 DATA, JST EHR-03 plug, 21 AWG, 180 mm. How many XL330 motors one cable can feed.",
+   "lede": "Three wires that carry ground, power and data from one motor to the next. Every motor in Elin's head is linked this way.",
+   "kpis": [
+    [
+     "3",
+     "wires: ground, power, data"
+    ],
+    [
+     "3 A",
+     "JST's rating for this plug, AWG 22 wire"
+    ],
+    [
+     "24",
+     "motors to link in Elin's head"
+    ]
+   ],
+   "source_name": "ROBOTIS shop and XL330 manual, and JST for the plug",
+   "source_url": "https://robotis.us/products/robot-cable-x3p-180mm-10pcs",
+   "checked": "2026-12-23",
+   "facts": [
+    [
+     "Pack",
+     "10 cables of 180 mm, order number 903-0249-000",
+     "maker"
+    ],
+    [
+     "Fits",
+     "All DYNAMIXEL X-series motors with TTL",
+     "maker"
+    ],
+    [
+     "Pins",
+     "1 ground, 2 supply (VDD), 3 data",
+     "maker"
+    ],
+    [
+     "Plug",
+     "JST EHR-03 housing with SEH-001T-P0.6 contacts",
+     "maker"
+    ],
+    [
+     "Socket on the board",
+     "JST B3B-EH-A",
+     "maker"
+    ],
+    [
+     "Wire",
+     "21 AWG",
+     "maker"
+    ],
+    [
+     "JST EH plug family",
+     "2.5 mm pitch, 3 A with AWG 22 wire, 250 V, -25 to +85 °C",
+     "maker"
+    ],
+    [
+     "Power off first",
+     "ROBOTIS warns not to connect or disconnect the cable while power is on",
+     "maker"
+    ],
+    [
+     "Two separate chains",
+     "the face motors take 6 V at most and the jaw and neck motors run on 12 V, so they never share a cable",
+     "design"
+    ],
+    [
+     "How many in Elin",
+     "our list counts 6 so far; a chain takes about one cable per motor, so the count will grow",
+     "design"
+    ],
+    [
+     "Length in Elin",
+     "not measured yet; the paths are not drawn in our model",
+     "design"
+    ]
+   ],
+   "drawing": {
+    "type": "plug",
+    "w": 9.6,
+    "d": 3.8,
+    "h": null,
+    "circuits": 3,
+    "pitch": 2.5,
+    "hole": 1.4,
+    "names": [
+     "GND",
+     "VDD",
+     "DATA"
+    ],
+    "pins": 0,
+    "label": "3 circuits, 2.5 mm pitch",
+    "caption": "Our drawing of the contact side, with the pin order from the ROBOTIS manual. Pitch and thickness are JST's; the outline is simplified. Check pin 1 on the motor itself before you power it."
+   },
+   "codes": [
+    [
+     "903-0249-000",
+     "Robot Cable-X3P 180 mm, pack of 10"
+    ],
+    [
+     "JST EHR-03",
+     "the plug on the cable"
+    ],
+    [
+     "JST B3B-EH-A",
+     "the socket on the board"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.L1",
+     "Cables between the motors of the face, jaw and neck",
+     6,
+     "/robots/elin/head/#s01-l1"
+    ]
+   ],
+   "job": "Elin's 24 motors are linked in chains: the controller talks to the first motor, and each motor passes the three wires on to the next. That saves a bundle of cables in a small head. It also means that the first cable carries the current of every motor behind it, so the number of motors on one chain is limited by the plug and the wire, not by the data.",
+   "url": "/parts/x3p-cable/",
+   "short": "Robot Cable-X3P",
+   "pic": "x3p-cable.webp",
+   "lit": [
+    "S01.C1",
+    "S01.C2",
+    "S01.C3",
+    "S01.C4",
+    "S01.D4",
+    "S01.D5",
+    "S01.E1",
+    "S01.E2",
+    "S01.F1",
+    "S01.G1",
+    "S01.G2"
+   ],
+   "spots": [],
+   "modelled": 1,
+   "count": 6,
+   "groups": [
+    [
+     "L",
+     "Cables",
+     "cables"
+    ]
+   ],
+   "inside": [
+    [
+     "Pin 1",
+     "Ground",
+     "maker"
+    ],
+    [
+     "Pin 2",
+     "Supply for the motors",
+     "maker"
+    ],
+    [
+     "Pin 3",
+     "Data, one wire for both directions",
+     "maker"
+    ],
+    [
+     "Plugs",
+     "JST EHR-03",
+     "maker"
+    ],
+    [
+     "Wire",
+     "21 AWG",
+     "maker"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "chain",
+     "t": "How many motors on one cable?",
+     "in": [
+      {
+       "k": "m",
+       "l": "Motor",
+       "opts": [
+        [
+         "XL330-M288 at 5 V",
+         1.47
+        ],
+        [
+         "XC330-M288 at 5 V",
+         1.8
+        ],
+        [
+         "XM430-W350 at 12 V",
+         2.3
+        ]
+       ],
+       "v": 1.47
+      },
+      {
+       "k": "s",
+       "l": "Each draws, share of its stall current",
+       "min": 10,
+       "max": 100,
+       "step": 5,
+       "v": 50,
+       "u": "%"
+      }
+     ],
+     "big": "4",
+     "unit": "motors",
+     "share": 0.98,
+     "rule": 1,
+     "say": "After that, bring in power at a second point. The data can go on down the same chain.",
+     "rows": [
+      [
+       "One motor draws",
+       "0.74 A"
+      ],
+      [
+       "Blocked, it would draw",
+       "1.47 A"
+      ],
+      [
+       "Limit of the plug",
+       "3 A, JST EH with AWG 22 wire"
+      ]
+     ]
+    },
+    {
+     "id": "last",
+     "t": "What voltage reaches the last motor?",
+     "in": [
+      {
+       "k": "n",
+       "l": "Motors in the chain",
+       "min": 1,
+       "max": 12,
+       "step": 1,
+       "v": 4,
+       "u": ""
+      },
+      {
+       "k": "A",
+       "l": "Each draws",
+       "min": 0.05,
+       "max": 2,
+       "step": 0.05,
+       "v": 0.5,
+       "u": "A"
+      },
+      {
+       "k": "L",
+       "l": "Each cable",
+       "min": 50,
+       "max": 500,
+       "step": 10,
+       "v": 180,
+       "u": "mm"
+      },
+      {
+       "k": "V",
+       "l": "Supply",
+       "min": 3.7,
+       "max": 12,
+       "step": 0.1,
+       "v": 5,
+       "u": "V"
+      }
+     ],
+     "big": "4.92",
+     "unit": "V at the last motor",
+     "share": 0.6666666666666666,
+     "rule": 1,
+     "say": "The first cable carries 2 A for all of them. The bar shows how much of the plug’s 3 A that is.",
+     "rows": [
+      [
+       "Lost in the wires",
+       "0.076 V"
+      ],
+      [
+       "Wire",
+       "21 AWG, 42 mΩ per metre, worked out from the wire size"
+      ],
+      [
+       "Not counted",
+       "the small loss in each plug"
+      ]
+     ]
+    }
+   ],
+   "where": "The 24 motors that these cables link are lit here. The paths of the cables are not drawn in our model yet.",
+   "faq": [
+    {
+     "q": "How many DYNAMIXEL motors can share one X3P cable?",
+     "a": "Count the current. JST rates this plug family at 3 A. An XL330 draws up to 1.47 A at 5 V when it is blocked, so two blocked motors already use nearly all of it. For a longer chain, bring in power at a second point."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From ROBOTIS shop and XL330 manual, and JST for the plug, read on 23 Dec 2026. 8 of the 11 values are the maker's own; the other 3 are marked as our design or still to verify."
+    },
+    {
+     "q": "Can I buy the Robot Cable-X3P here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the maker's page is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
   }
  ],
  "robots": [
@@ -9181,7 +10378,7 @@
    ],
    "qty": 2,
    "truth": "verify",
-   "page": "",
+   "page": "shoulder-bolt-7379",
    "group": "F",
    "anchor": "jaw"
   },
@@ -9301,7 +10498,7 @@
    ],
    "qty": 6,
    "truth": "verify",
-   "page": "",
+   "page": "x3p-cable",
    "group": "L",
    "anchor": "cables"
   },
@@ -9313,7 +10510,7 @@
    ],
    "qty": 1,
    "truth": "verify",
-   "page": "",
+   "page": "molex-micro-fit",
    "group": "L",
    "anchor": "cables"
   },
@@ -9325,7 +10522,7 @@
    ],
    "qty": 4,
    "truth": "verify",
-   "page": "",
+   "page": "jst-gh",
    "group": "L",
    "anchor": "cables"
   },

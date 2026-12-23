@@ -313,6 +313,86 @@
         }
       }
     ],
+    'shoulder-bolt-7379': [
+      {
+        id: 'len',
+        t: 'Which shoulder length do I need?',
+        in: [O('d', 'Size', [['4-M3', '4,5,6,8,10,12,16,20,25,30'], ['5-M4', '5,6,8,10,12,16,20,25,30,40'], ['6-M5', '10,12,16,20,25,30,35,40,45,50,55,60,65,70,80'], ['8-M6', '16,20,25,30,35,40,45,50,55,60,65,70,80,90,100']], '4,5,6,8,10,12,16,20,25,30'), R('b', 'Bearing or lever', 1, 40, 0.5, 4, 'mm'), R('w', 'Spacers beside it', 0, 20, 0.5, 1, 'mm'), R('c', 'Free play', 0, 1, 0.05, 0.1, 'mm')],
+        run: (i) => {
+          const sum = i.b * 1 + i.w * 1 + i.c * 1;
+          const L = String(i.d).split(',').map(Number).find((x) => x + 1e-9 >= sum);
+          return L ? { big: f(L, 0), unit: 'mm shoulder, the next listed length', say: L - sum < 0.05 ? 'It fits as it is.' : 'Fill the ' + f(L - sum) + ' mm that is left with a thin washer, or the part slides sideways.', rows: [['Your parts and play', f(sum) + ' mm'], ['The shoulder can be longer by', 'up to 0.25 mm']] } : { big: '0', unit: 'listed lengths are long enough', say: 'Take a thicker screw: the longer shoulders start there.', rows: [['Your parts and play', f(sum) + ' mm']] };
+        }
+      },
+      {
+        id: 'bend',
+        t: 'Will the shoulder bend?',
+        in: [O('d', 'Shoulder', [['4 mm', 4], ['5 mm', 5], ['6 mm', 6], ['8 mm', 8], ['10 mm', 10]], 4), R('F', 'Load', 5, 1000, 5, 100, 'N'), R('a', 'Distance from the frame', 1, 40, 0.5, 5, 'mm')],
+        run: (i) => {
+          const s = (32 * i.F * i.a) / (Math.PI * Math.pow(i.d, 3));
+          return { big: f(s, 0), unit: 'MPa in the steel', share: s / 1080, rule: 0.5, say: s <= 540 ? 'Under half of what class 12.9 steel takes before it stays bent.' : s < 1080 ? 'Over our rule of half. Move the load closer to the frame or take a thicker shoulder.' : 'It stays bent. Take a thicker shoulder or hold the screw at both ends.', rows: [['Class 12.9 yields at', '1,080 MPa, from the class number'], ['Assumes', 'held at one end; the thinner thread is not checked here']] };
+        }
+      }
+    ],
+    'molex-micro-fit': [
+      {
+        id: 'pins',
+        t: 'How many contacts do I need?',
+        in: [R('A', 'Current', 1, 40, 0.5, 15, 'A'), O('r', 'Most per contact', [['7 A, tin contact 43030', 7], ['10.5 A, highest in the family', 10.5]], 7), R('s', 'Load each contact to', 50, 100, 5, 80, '%')],
+        run: (i) => {
+          const n = Math.ceil((i.A * 100) / (i.r * i.s) - 1e-9);
+          return { big: f(2 * n, 0), unit: 'contacts: ' + n + ' for plus and ' + n + ' for minus', share: i.A / n / i.r, rule: i.s / 100, say: n === 1 ? 'A two-contact plug is enough.' : 'A two-contact plug is too small for this current.', rows: [['Each contact carries', f(i.A / n) + ' A'], ['With more contacts in use', 'they warm each other, so check the maker’s table for your size']] };
+        }
+      },
+      {
+        id: 'drop',
+        t: 'How much voltage does the wire lose?',
+        in: [O('g', 'Wire', [['20 AWG', 33.2], ['22 AWG', 53], ['24 AWG', 84.2]], 33.2), R('A', 'Current', 0.5, 7, 0.5, 5, 'A'), R('L', 'Length, one way', 0.05, 2, 0.05, 0.5, 'm'), R('V', 'Supply', 5, 48, 1, 12, 'V')],
+        run: (i) => {
+          const u = (2 * i.L * i.A * i.g) / 1000;
+          return { big: f(u), unit: 'V lost, there and back', share: u / i.V, rule: 0.03, say: u / i.V <= 0.03 ? 'Inside our rule of 3% of the supply.' : 'Over our rule of 3% of the supply. Take thicker wire or a shorter run.', rows: [['Left at the plug', f(i.V - u) + ' V'], ['Heat in the wire', f(u * i.A, 1) + ' W'], ['Copper', f(i.g * 1, 1) + ' mΩ per metre at 20 °C, worked out from the wire size']] };
+        }
+      }
+    ],
+    'jst-gh': [
+      {
+        id: 'load',
+        t: 'Is GH strong enough for my load?',
+        in: [R('V', 'Voltage', 1, 60, 1, 5, 'V'), R('A', 'Current in one wire', 0.05, 5, 0.05, 0.5, 'A')],
+        run: (i) => {
+          const q = Math.max(i.A / 1, i.V / 50);
+          return { big: f(q * 100, 0), unit: '% of what JST allows', share: q, rule: 1, say: q <= 1 ? 'GH carries it.' : i.V > 50 ? 'Over the 50 V limit of GH.' : i.A <= 3 ? 'Too much for GH. JST EH carries 3 A, with contacts 2.5 mm apart.' : 'Too much for GH. A Micro-Fit 3.0 tin contact carries 7 A.', rows: [['Power', f(i.V * i.A) + ' W'], ['Limits', '1 A with AWG 26 wire, 50 V']] };
+        }
+      },
+      {
+        id: 'room',
+        t: 'How much room do the contacts take?',
+        in: [R('n', 'Wires', 2, 15, 1, 5, '')],
+        run: (i) => ({ big: f((i.n - 1) * 1.25), unit: 'mm from the first contact to the last, GH', say: 'The plug itself is a little wider than this.', rows: [['JST EH, 2.5 mm pitch', f((i.n - 1) * 2.5, 1) + ' mm'], ['Molex Micro-Fit 3.0, one row', f((i.n - 1) * 3, 1) + ' mm']] })
+      }
+    ],
+    'x3p-cable': [
+      {
+        id: 'chain',
+        t: 'How many motors on one cable?',
+        in: [O('m', 'Motor', [['XL330-M288 at 5 V', 1.47], ['XC330-M288 at 5 V', 1.8], ['XM430-W350 at 12 V', 2.3]], 1.47), R('s', 'Each draws, share of its stall current', 10, 100, 5, 50, '%')],
+        run: (i) => {
+          const a = (i.m * i.s) / 100;
+          const n = Math.floor(3 / a + 1e-9);
+          return { big: f(n, 0), unit: n === 1 ? 'motor' : 'motors', share: (n * a) / 3, rule: 1, say: 'After that, bring in power at a second point. The data can go on down the same chain.', rows: [['One motor draws', f(a) + ' A'], ['Blocked, it would draw', f(i.m * 1) + ' A'], ['Limit of the plug', '3 A, JST EH with AWG 22 wire']] };
+        }
+      },
+      {
+        id: 'last',
+        t: 'What voltage reaches the last motor?',
+        in: [R('n', 'Motors in the chain', 1, 12, 1, 4, ''), R('A', 'Each draws', 0.05, 2, 0.05, 0.5, 'A'), R('L', 'Each cable', 50, 500, 10, 180, 'mm'), R('V', 'Supply', 3.7, 12, 0.1, 5, 'V')],
+        run: (i) => {
+          const u = (2 * 0.042 * (i.L / 1000) * i.A * i.n * (i.n * 1 + 1)) / 2;
+          const first = i.n * i.A;
+          return { big: f(Math.max(0, i.V - u)), unit: 'V at the last motor', share: first / 3, rule: 1, say: first > 3 + 1e-9 ? 'The first cable would carry ' + f(first) + ' A, over the 3 A of the plug.' : 'The first cable carries ' + f(first) + ' A for all of them. The bar shows how much of the plug’s 3 A that is.', rows: [['Lost in the wires', f(u, 3) + ' V'], ['Wire', '21 AWG, 42 mΩ per metre, worked out from the wire size'], ['Not counted', 'the small loss in each plug']] };
+        }
+      }
+    ],
     'ecoflex-00-30': [
       {
         id: 'batch',

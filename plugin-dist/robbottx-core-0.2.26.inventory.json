@@ -1,0 +1,1728 @@
+{
+  "artifact": "robbottx-core-0.2.26.zip",
+  "files": [
+    {
+      "bytes": 65029,
+      "path": "robbottx-core/assets/ASSET-LICENSES.json",
+      "sha256": "7f990f5bc50400a8fc1f17c506660a7cbafc390789896c749c278e1e0958b018"
+    },
+    {
+      "bytes": 37537,
+      "path": "robbottx-core/assets/catalog/catalog.css",
+      "sha256": "bff12db2dba4264291d067fcc98490badc6d2f832d4a00ce11b2382de4747439"
+    },
+    {
+      "bytes": 6994,
+      "path": "robbottx-core/assets/catalog/catalog.js",
+      "sha256": "c1f9db515eebd9092e25d61370072dc6e791964b8d5bc7d517de54da84d70f2e"
+    },
+    {
+      "bytes": 26984,
+      "path": "robbottx-core/assets/catalog/films/clip-balance.webp",
+      "sha256": "c97376c5438aa22178e30997c764f166311a2b409dbaec1a2597262b48c6d9d4"
+    },
+    {
+      "bytes": 25634,
+      "path": "robbottx-core/assets/catalog/films/clip-bed.webp",
+      "sha256": "e5cb8fa825d80c3b1692a02628b0048ad4eacd27200a8eb49f49a66d61c9707c"
+    },
+    {
+      "bytes": 32482,
+      "path": "robbottx-core/assets/catalog/films/clip-bubble.webp",
+      "sha256": "19d9b782f640c53e812e032a3a2e3a9716c200a08c1c45d02f96203177d32aa1"
+    },
+    {
+      "bytes": 48216,
+      "path": "robbottx-core/assets/catalog/films/clip-catch.webp",
+      "sha256": "4f64cb93a315ca45bd633601ba072a837334e85efcf2be8397d39869f6526c5a"
+    },
+    {
+      "bytes": 30008,
+      "path": "robbottx-core/assets/catalog/films/clip-lamp.webp",
+      "sha256": "058853507d26d6e8fc042b5af2439c91e9af1da29fc50ebefe41c36a1faa3fc5"
+    },
+    {
+      "bytes": 20806,
+      "path": "robbottx-core/assets/catalog/films/clip-listen.webp",
+      "sha256": "38f0aa6323e04f3569f7018ce98754ef3c5a8365d85dddcdb5a342c0aab95a1e"
+    },
+    {
+      "bytes": 27232,
+      "path": "robbottx-core/assets/catalog/films/clip-screw.webp",
+      "sha256": "c77d1d719ec6b37051473938bf2d05293dc490fe4c36f0596e042fe9bba9bf3c"
+    },
+    {
+      "bytes": 40162,
+      "path": "robbottx-core/assets/catalog/films/clip-smile.webp",
+      "sha256": "f031d5cd948e77a91b2722fbe2a18c22057f1a2bd82f4be8677dd16d311a60b5"
+    },
+    {
+      "bytes": 35824,
+      "path": "robbottx-core/assets/catalog/films/clip-story.webp",
+      "sha256": "349e976e1bc221b11cc19a12e9a070aaa296671b3f915f22d36a47660f6a47d3"
+    },
+    {
+      "bytes": 24292,
+      "path": "robbottx-core/assets/catalog/films/clip-turn.webp",
+      "sha256": "91157a284229e02818c6beb5ad1bf2c9e8e0bb0da3428d19505131b7e867c250"
+    },
+    {
+      "bytes": 38866,
+      "path": "robbottx-core/assets/catalog/films/clip-wake.webp",
+      "sha256": "01726070ee2235fe87c5d62678fac983504c54066550ff617eb7992f581aebfa"
+    },
+    {
+      "bytes": 12130,
+      "path": "robbottx-core/assets/catalog/films/elin-tile.webp",
+      "sha256": "d7fae3b3f1a00ac0b73c5a0bea48a59eaddd30850cfaf34789cc476b6548f466"
+    },
+    {
+      "bytes": 26532,
+      "path": "robbottx-core/assets/catalog/films/elin.webp",
+      "sha256": "383dff7c35fc2e03d9e7ec5a62b881033521f7e4387f36f82cb2ce66a58f300e"
+    },
+    {
+      "bytes": 21544,
+      "path": "robbottx-core/assets/catalog/films/kaia-tile.webp",
+      "sha256": "370818ea44ff1fdac0374e2a0227c0818d3dca80a5ccd4d5a23b9d5e492918e6"
+    },
+    {
+      "bytes": 46328,
+      "path": "robbottx-core/assets/catalog/films/kaia.webp",
+      "sha256": "f343f4dace1796a54620b8d848129ba7dab9848e4eefa2a39e602c9a1eab6b6a"
+    },
+    {
+      "bytes": 11582,
+      "path": "robbottx-core/assets/catalog/films/scene-elin-1.webp",
+      "sha256": "56b1e2d8abf248b593be651ae292e6184fb7ea5361c2ffd21a67c28e6a0394b7"
+    },
+    {
+      "bytes": 7520,
+      "path": "robbottx-core/assets/catalog/films/scene-elin-2.webp",
+      "sha256": "a3b14068b93c2ca551761439e6a776cfdbd52577af6ed133159dc87b81f72e52"
+    },
+    {
+      "bytes": 8146,
+      "path": "robbottx-core/assets/catalog/films/scene-elin-3.webp",
+      "sha256": "5d5b609ac98437c871bc5659088ea33dab1f45aa771e34d3af349dea99dca9c2"
+    },
+    {
+      "bytes": 8796,
+      "path": "robbottx-core/assets/catalog/films/scene-elin-4.webp",
+      "sha256": "0b48e9cd4ed7ed7a7ef89fdd0ef9212ae2e3c81c6a503e588822cae47a71dbc2"
+    },
+    {
+      "bytes": 7440,
+      "path": "robbottx-core/assets/catalog/films/scene-elin-5.webp",
+      "sha256": "e7a4dd64eee9caaa6f75257106782152659c63efe9e02077a3152a0a4bf2c3c6"
+    },
+    {
+      "bytes": 13468,
+      "path": "robbottx-core/assets/catalog/films/scene-elin-6.webp",
+      "sha256": "2875a501b7b6181fe39da70203c337f4e8245bd02a077a69f77202a9465007bc"
+    },
+    {
+      "bytes": 16664,
+      "path": "robbottx-core/assets/catalog/films/scene-elin-7.webp",
+      "sha256": "e17eb45570719ecf127525ac4f6d905ec652461c76a6ab6e40a3e45bb293e62c"
+    },
+    {
+      "bytes": 8986,
+      "path": "robbottx-core/assets/catalog/films/scene-elin-8.webp",
+      "sha256": "98e0035c39936c6a09f9a3794d0ed65527cbc2b14b406317f14b66fa8cf6408d"
+    },
+    {
+      "bytes": 13402,
+      "path": "robbottx-core/assets/catalog/films/scene-kaia-1.webp",
+      "sha256": "3886a40bd8d2351799e3d29e1cc81f8fa86d2a98f95d1ab4f0eae35239f3209c"
+    },
+    {
+      "bytes": 14008,
+      "path": "robbottx-core/assets/catalog/films/scene-kaia-2.webp",
+      "sha256": "cedf34d14ac207743719f0ab2cbd2b63cc80e215a88133952d823cfac1c01218"
+    },
+    {
+      "bytes": 9206,
+      "path": "robbottx-core/assets/catalog/films/scene-kaia-3.webp",
+      "sha256": "e3da0c5540902f69c4f41bdd7f69edaf37d5d41f6dc8b142b2377f7585131efc"
+    },
+    {
+      "bytes": 9556,
+      "path": "robbottx-core/assets/catalog/films/scene-tavor-1.webp",
+      "sha256": "158bb071b02df4d6ec73129d25190f7a7bf6efef2ef54a0b3d2b876de18dbb7a"
+    },
+    {
+      "bytes": 14588,
+      "path": "robbottx-core/assets/catalog/films/scene-tavor-2.webp",
+      "sha256": "5195ee7c0641615615912d873cdde112685c39868cb6a80d579b37159d70fc1b"
+    },
+    {
+      "bytes": 15728,
+      "path": "robbottx-core/assets/catalog/films/scene-tavor-3.webp",
+      "sha256": "54b374bb7b759399288d9677808438aacbb1f1c090184e4b545ffab48a5061d1"
+    },
+    {
+      "bytes": 12196,
+      "path": "robbottx-core/assets/catalog/films/scene-tavor-4.webp",
+      "sha256": "d520421bf329b91a7b3a92f278050a1e602deb1162a8e1b5f38d256bc54f8dca"
+    },
+    {
+      "bytes": 25786,
+      "path": "robbottx-core/assets/catalog/films/tavor-tile.webp",
+      "sha256": "f56606cd7be11aaa0a4a7bceb65037125353509cc0dd6c0c7bebfcf66ba976eb"
+    },
+    {
+      "bytes": 50888,
+      "path": "robbottx-core/assets/catalog/films/tavor.webp",
+      "sha256": "d33bdf35cb032b34319dd54293dc756b3e9e2dd99c938ac7697953a379b2abb4"
+    },
+    {
+      "bytes": 20880,
+      "path": "robbottx-core/assets/catalog/img/elin-exploded-1100.webp",
+      "sha256": "5315095b482775febfed4bfc40a49d5ffd297797e73245e34a1064814d47ffb7"
+    },
+    {
+      "bytes": 10124,
+      "path": "robbottx-core/assets/catalog/img/elin-exploded-640.webp",
+      "sha256": "0f62ab011a388417f2446db1fa86c61068348ea655bafc97a8658de0047f5a2d"
+    },
+    {
+      "bytes": 32790,
+      "path": "robbottx-core/assets/catalog/img/elin-head-1100.webp",
+      "sha256": "d95ce7cec591e96831d48fca7193eb3507d31dd7c0e7436bd486310fc829639c"
+    },
+    {
+      "bytes": 12346,
+      "path": "robbottx-core/assets/catalog/img/elin-head-640.webp",
+      "sha256": "2a395ad6b70aa122a47bc872a5d70630e0d409f5dcb34087b3b40e8bd51ca885"
+    },
+    {
+      "bytes": 22496,
+      "path": "robbottx-core/assets/catalog/img/elin-xray-1100.webp",
+      "sha256": "15c7cf7ed0afa9102410ba0e592bd417528058e194ea8ebebd4d398d020c7528"
+    },
+    {
+      "bytes": 11414,
+      "path": "robbottx-core/assets/catalog/img/elin-xray-640.webp",
+      "sha256": "d513fbe04594c3d1ef85614e728ed1354f27569a6a843f8cb5408cbf599d3553"
+    },
+    {
+      "bytes": 8424,
+      "path": "robbottx-core/assets/catalog/img/figure-elin-400.webp",
+      "sha256": "564c8ef73544ca805d9a5ebcabed35d56c7f42b5cc270c558e281a867798c0b2"
+    },
+    {
+      "bytes": 26862,
+      "path": "robbottx-core/assets/catalog/img/figure-elin-800.webp",
+      "sha256": "3be0f3532f7439d5c136b5e8f4b48baf926e1f749d592adb397f882ba9391dff"
+    },
+    {
+      "bytes": 7874,
+      "path": "robbottx-core/assets/catalog/img/figure-kaia-400.webp",
+      "sha256": "98a5273f863adb8f43cd0c6f881be6e11c1610904af278d9418da86418bfa798"
+    },
+    {
+      "bytes": 22426,
+      "path": "robbottx-core/assets/catalog/img/figure-kaia-800.webp",
+      "sha256": "323378cf22340cedb3c50270ae51ef34d5e988b59b818ea0096f4cf6283442b7"
+    },
+    {
+      "bytes": 11492,
+      "path": "robbottx-core/assets/catalog/img/figure-tavor-400.webp",
+      "sha256": "5fdee6499f481868467700dc3981990b4e3b05821205b6187d2980fdced0fb35"
+    },
+    {
+      "bytes": 31776,
+      "path": "robbottx-core/assets/catalog/img/figure-tavor-800.webp",
+      "sha256": "77e5748b6aa3ea806b337dbf0da1d36bddf7768c10b6b96fceea762b0b5db015"
+    },
+    {
+      "bytes": 31966,
+      "path": "robbottx-core/assets/catalog/img/knit-800.webp",
+      "sha256": "2b06ba872b1e2fd638da6c1943c1488b0e94c742d430bd3a95595f4c891ef737"
+    },
+    {
+      "bytes": 60016,
+      "path": "robbottx-core/assets/catalog/img/og-elin-1200.jpg",
+      "sha256": "71f792824140dfa3cee13637ccd012aba568b5b62d909289809115e4498cdef0"
+    },
+    {
+      "bytes": 49545,
+      "path": "robbottx-core/assets/catalog/img/og-elin-head-1200.jpg",
+      "sha256": "219f24997bb329473c0143665abe5fd06707f778c8305a9c54b5894f8403dc37"
+    },
+    {
+      "bytes": 69887,
+      "path": "robbottx-core/assets/catalog/img/og-head-1200.jpg",
+      "sha256": "d2162c2fe1b250a102aa0c06f4bf20ba80a460eea966c90f6ae21e9834055db2"
+    },
+    {
+      "bytes": 58742,
+      "path": "robbottx-core/assets/catalog/img/og-kaia-1200.jpg",
+      "sha256": "94fcf5ee64b0a3101677c7e9513903c19db4de292d74dd3b251605bb499b895a"
+    },
+    {
+      "bytes": 71818,
+      "path": "robbottx-core/assets/catalog/img/og-parts-1200.jpg",
+      "sha256": "dd2402ab03c2e3d2feb1dbc0e4527ab4c9ee2eb101222cf44f328273dce9cf2b"
+    },
+    {
+      "bytes": 69275,
+      "path": "robbottx-core/assets/catalog/img/og-prices-1200.jpg",
+      "sha256": "95643eda2ad37371cd2a5217d57faf7b5c4574e24ed7fc9f821ea83629397949"
+    },
+    {
+      "bytes": 69634,
+      "path": "robbottx-core/assets/catalog/img/og-tavor-1200.jpg",
+      "sha256": "683efcd4a6657efdb101c9a494dcfdbea752ef49affe3c13ecd20d58b2f03ad3"
+    },
+    {
+      "bytes": 47364,
+      "path": "robbottx-core/assets/catalog/img/og-watch-elin-1200.jpg",
+      "sha256": "ec814ffce23b9d6ad68e661d440a91695f16dcc3abeb9579b774fde910c11c27"
+    },
+    {
+      "bytes": 65311,
+      "path": "robbottx-core/assets/catalog/img/og-watch-kaia-1200.jpg",
+      "sha256": "670825d8dc0d21162d85c3eaa370f97cff9ba8eabe4c3aa3e08d34eb3180ba75"
+    },
+    {
+      "bytes": 74141,
+      "path": "robbottx-core/assets/catalog/img/og-watch-tavor-1200.jpg",
+      "sha256": "b761604513f6ba51d20ef21e46365aba91298c253c85960f0b77514dee35dcdc"
+    },
+    {
+      "bytes": 9572,
+      "path": "robbottx-core/assets/catalog/img/portrait-elin-480.webp",
+      "sha256": "06c8d17ad627becde0db6e2789d74f191b1a3f1e7b319fb3f32016a4aa43ef8e"
+    },
+    {
+      "bytes": 19052,
+      "path": "robbottx-core/assets/catalog/img/portrait-elin-720.webp",
+      "sha256": "87e9fee5b1f5625298165fef03cf305b95831fb9f98d526a17f010813d491f8a"
+    },
+    {
+      "bytes": 7780,
+      "path": "robbottx-core/assets/catalog/img/portrait-kaia-480.webp",
+      "sha256": "0d55378df96af16ab9465f6c97c685606f0802cfe68908569e843b61ead7d9ba"
+    },
+    {
+      "bytes": 13868,
+      "path": "robbottx-core/assets/catalog/img/portrait-kaia-720.webp",
+      "sha256": "d709f0d49bfeaeadcb5eec11dacd8bad555688dc33c60dee94041504961e0e77"
+    },
+    {
+      "bytes": 11924,
+      "path": "robbottx-core/assets/catalog/img/portrait-tavor-480.webp",
+      "sha256": "8d1f183fc74f9ca30807939abc82e3524c1e6a17356aa45a58465549592ee7c9"
+    },
+    {
+      "bytes": 20786,
+      "path": "robbottx-core/assets/catalog/img/portrait-tavor-720.webp",
+      "sha256": "d7eefc4f1e163043503b40b2558bd41275d15fd00eb2eccd6830f08b7158f8a1"
+    },
+    {
+      "bytes": 11777,
+      "path": "robbottx-core/assets/catalog/part.css",
+      "sha256": "2a406551d51d941b2187196f59354abaa4025977ab2a7684df06b5142de6474a"
+    },
+    {
+      "bytes": 38466,
+      "path": "robbottx-core/assets/catalog/part.js",
+      "sha256": "f0fba6f3de8d92e15c83919a0cc4d678981750ca63a0182dc822bfa38709ad0b"
+    },
+    {
+      "bytes": 19386,
+      "path": "robbottx-core/assets/catalog/parts/61800-2rs1.webp",
+      "sha256": "896921c0f114b3db6c7e831cd80153e90501184220e1032c6658a9f3bd2bea61"
+    },
+    {
+      "bytes": 26748,
+      "path": "robbottx-core/assets/catalog/parts/61804-2rs1.webp",
+      "sha256": "2ec87952f3f7437dac6db0983077717d8b3cf053289df6607ba28eac7d77595f"
+    },
+    {
+      "bytes": 14828,
+      "path": "robbottx-core/assets/catalog/parts/683zz.webp",
+      "sha256": "1386f2ed1faa23f76acfc81748b7c6d062090d976504e939663238178dd727d3"
+    },
+    {
+      "bytes": 17636,
+      "path": "robbottx-core/assets/catalog/parts/684-2z.webp",
+      "sha256": "1afe3186192e57952e954de82c8a7c20fdaadb945433bab9321bde160ce18720"
+    },
+    {
+      "bytes": 10736,
+      "path": "robbottx-core/assets/catalog/parts/bmi270.webp",
+      "sha256": "d08e4b5d2db7f1dbb8eecd5d4f6ad120b689c59a32a2c6512dc541f057f8d9da"
+    },
+    {
+      "bytes": 16760,
+      "path": "robbottx-core/assets/catalog/parts/button-screw-7380.webp",
+      "sha256": "2dd4dc732201e28531ddf2221d56014f8fa50ce9e9322d1c3ee96c1137025e61"
+    },
+    {
+      "bytes": 17852,
+      "path": "robbottx-core/assets/catalog/parts/countersunk-10642.webp",
+      "sha256": "b56f75924d23b796514ac102c1050e2b3b469a3299d08373cd118bdfd8c877ab"
+    },
+    {
+      "bytes": 10830,
+      "path": "robbottx-core/assets/catalog/parts/csd18540q5b.webp",
+      "sha256": "ee813ad6b2bac99bd992f64eafd8ecdb2a57563290539667736fa8b0af8118ed"
+    },
+    {
+      "bytes": 9920,
+      "path": "robbottx-core/assets/catalog/parts/dowel-pin-8734.webp",
+      "sha256": "a3316d3c6f396a40a834862c8d4e50135a5712de22b3598af594849a76fa5a86"
+    },
+    {
+      "bytes": 17060,
+      "path": "robbottx-core/assets/catalog/parts/ecoflex-00-30.webp",
+      "sha256": "58a72a739ceacf74effe3f65148c00c2f0fd3f8d5c5cf86ca2a7fe849206bc14"
+    },
+    {
+      "bytes": 18436,
+      "path": "robbottx-core/assets/catalog/parts/hex-nut-4032.webp",
+      "sha256": "ae2149dd1d2f4c6b637d1ccf5cdd9197bf808ad6de646f94e7b90228c24b2769"
+    },
+    {
+      "bytes": 14674,
+      "path": "robbottx-core/assets/catalog/parts/iso-4762.webp",
+      "sha256": "5580da09110f0bd9d30247bb4fd501918dedd0e0fcd6ed21dd47fbdef1f4d2ed"
+    },
+    {
+      "bytes": 25974,
+      "path": "robbottx-core/assets/catalog/parts/jst-gh.webp",
+      "sha256": "9f5b305b8839671efb9ab010ffdce8eb3d67a36f907c6389be5c3eb815ec0b5d"
+    },
+    {
+      "bytes": 11930,
+      "path": "robbottx-core/assets/catalog/parts/max98357a.webp",
+      "sha256": "8b6d7532c13da49795f0be21f859b6e8a3f1dd75847a3d4ad11e68cbd847450e"
+    },
+    {
+      "bytes": 15862,
+      "path": "robbottx-core/assets/catalog/parts/molex-micro-fit.webp",
+      "sha256": "ab1e1dbbe622ec0727d71348491796a6c3e83ce650791205b96aece3ce730d04"
+    },
+    {
+      "bytes": 17630,
+      "path": "robbottx-core/assets/catalog/parts/mr52zz.webp",
+      "sha256": "f86ad9b0a29ada3ac7560140ee1690d995de2b1e99af42ca35be59200dc1b8d2"
+    },
+    {
+      "bytes": 15080,
+      "path": "robbottx-core/assets/catalog/parts/shoulder-bolt-7379.webp",
+      "sha256": "d1b364ca2c829e2f05f99bd114ba48c786d71aa3c6d0f403ae6860ae222868f6"
+    },
+    {
+      "bytes": 12426,
+      "path": "robbottx-core/assets/catalog/parts/sn74lvc2g241.webp",
+      "sha256": "76e1124d57e026bb05191b072a85e5f0f447855a8348adce87bde182c2e153ff"
+    },
+    {
+      "bytes": 32532,
+      "path": "robbottx-core/assets/catalog/parts/stm32g474ret6.webp",
+      "sha256": "e56f5c0a495c0652332d19df9f00817d495e7a59d6da4079dd90cea2ad082210"
+    },
+    {
+      "bytes": 10794,
+      "path": "robbottx-core/assets/catalog/parts/t5848.webp",
+      "sha256": "20b449ba612462e31297d0b85ff2b5e8ac46ec3c0fcc056ac2a1e65172ef777e"
+    },
+    {
+      "bytes": 11790,
+      "path": "robbottx-core/assets/catalog/parts/tps56c215.webp",
+      "sha256": "d2a8b5fd558496863dbf4c48ffb707040e94fef697f9e7e05b6fefd5ecadc300"
+    },
+    {
+      "bytes": 18330,
+      "path": "robbottx-core/assets/catalog/parts/washer-7089.webp",
+      "sha256": "4d92b5c33e6817fe93ee4ece6620c6f5a0d8d4bb96591f4a029db6915a7c4c41"
+    },
+    {
+      "bytes": 29378,
+      "path": "robbottx-core/assets/catalog/parts/x3p-cable.webp",
+      "sha256": "d8e24e2a5cd19ed15089dd59e839c37ccb6ac20987a51052b12e5de6503333e5"
+    },
+    {
+      "bytes": 17838,
+      "path": "robbottx-core/assets/catalog/parts/xc330-m288-t.webp",
+      "sha256": "4e84148798b95c97048e03b67cd45ba3e8d9b839c78586342fd47483e8281df3"
+    },
+    {
+      "bytes": 15466,
+      "path": "robbottx-core/assets/catalog/parts/xl330-m288-t.webp",
+      "sha256": "ddda676e71615a96b8532614558353f0bbe1a62caa80ad0be85c65994822d615"
+    },
+    {
+      "bytes": 17244,
+      "path": "robbottx-core/assets/catalog/parts/xm430-w350-t.webp",
+      "sha256": "5ebbbc6a74e35a82fdb9a3fa36d24bf8c85a8b315bd60d728b87e3ab0101887a"
+    },
+    {
+      "bytes": 92888,
+      "path": "robbottx-core/assets/catalog/robot/face.webp",
+      "sha256": "6fff525ed9c1cc8b1f9724e5106f348309bf75fc98c06629dc6aeed38ae85668"
+    },
+    {
+      "bytes": 13756,
+      "path": "robbottx-core/assets/catalog/robot/lines.json",
+      "sha256": "de56365a7b4636e0b8422b234ff5db748fc0c58008bf1d0c2b660658f548f084"
+    },
+    {
+      "bytes": 66174,
+      "path": "robbottx-core/assets/catalog/robot/mech.webp",
+      "sha256": "ce95c76602c45bf8aa34eb60b939d8f06ecb1e217cb57ee79a5f9750d8653d82"
+    },
+    {
+      "bytes": 5262,
+      "path": "robbottx-core/assets/catalog/robot/s01-a1.webp",
+      "sha256": "a7e6669d8def3bed48b1e170828ba9a085ed38501ec2fbd18798d7595e3fe5bb"
+    },
+    {
+      "bytes": 9158,
+      "path": "robbottx-core/assets/catalog/robot/s01-a2.webp",
+      "sha256": "1de182ec074f04400c53effb38fd577f4e35658f5e4f32aad7f4a59b761779af"
+    },
+    {
+      "bytes": 12514,
+      "path": "robbottx-core/assets/catalog/robot/s01-a3.webp",
+      "sha256": "d6cae5cba605cd4923b2bd95598951d1f9a8e8345574cad46bd637a8ecc5ece2"
+    },
+    {
+      "bytes": 8138,
+      "path": "robbottx-core/assets/catalog/robot/s01-a4.webp",
+      "sha256": "a536ea919fdd2ea9d50c39a911ad4ac4aed96e34a2eba976a6fa57601b10a5e0"
+    },
+    {
+      "bytes": 4250,
+      "path": "robbottx-core/assets/catalog/robot/s01-a5.webp",
+      "sha256": "832bb4a6b156679982bf44caf22d6ea56b80b24a43c422a34d2b68a5760562f2"
+    },
+    {
+      "bytes": 2274,
+      "path": "robbottx-core/assets/catalog/robot/s01-a6.webp",
+      "sha256": "598e47f8676dce79d46c0abbc6bfb00986b52020b091a8458ce21aec879f723a"
+    },
+    {
+      "bytes": 14884,
+      "path": "robbottx-core/assets/catalog/robot/s01-b1.webp",
+      "sha256": "b1269336552140c920d90be25130774a748bb73cd967c37ebdb61d522a392263"
+    },
+    {
+      "bytes": 6134,
+      "path": "robbottx-core/assets/catalog/robot/s01-b10.webp",
+      "sha256": "2ebf7f2fbbd290571d2ec487ddde2de0dd4bdfd7dbdbe5cba9c0d064e5b8a516"
+    },
+    {
+      "bytes": 4012,
+      "path": "robbottx-core/assets/catalog/robot/s01-b4.webp",
+      "sha256": "198eb08a2fd197fd53cd6c639430a0e1242fb91481ecf37bb5cfa5836569d5e4"
+    },
+    {
+      "bytes": 3666,
+      "path": "robbottx-core/assets/catalog/robot/s01-b5.webp",
+      "sha256": "e3ac2cef5bba9c9e11160c322c397d9b7620d577ce8639d28c64d07d6f516e48"
+    },
+    {
+      "bytes": 4960,
+      "path": "robbottx-core/assets/catalog/robot/s01-b6.webp",
+      "sha256": "21f8fffef647ae8f8354a6fa4c3c932404e42c19e8bed441be1e92ed0f30241e"
+    },
+    {
+      "bytes": 5364,
+      "path": "robbottx-core/assets/catalog/robot/s01-b7.webp",
+      "sha256": "70e466cbfe47aa49cb5eda1e1aa8b575db2247b37e1a9ff226dcc42d1bed547b"
+    },
+    {
+      "bytes": 20734,
+      "path": "robbottx-core/assets/catalog/robot/s01-b9.webp",
+      "sha256": "eebec1808c3859f9732b370190ad7905147b9c2b2d5329e8faf71e900e8004f4"
+    },
+    {
+      "bytes": 3776,
+      "path": "robbottx-core/assets/catalog/robot/s01-c1.webp",
+      "sha256": "6ad943ac55537a8644e5ab93efd92e519f9976a1491c8a6851d4d9fcc227bf62"
+    },
+    {
+      "bytes": 2256,
+      "path": "robbottx-core/assets/catalog/robot/s01-c11.webp",
+      "sha256": "fc84a080d58120d3ffd4cd723ec575bb28568a60919017ee7341f725e947fa89"
+    },
+    {
+      "bytes": 2744,
+      "path": "robbottx-core/assets/catalog/robot/s01-c2.webp",
+      "sha256": "11981ae789288a64f644d073036349191ec50bd353aafe9de6fa334a8b59b359"
+    },
+    {
+      "bytes": 2506,
+      "path": "robbottx-core/assets/catalog/robot/s01-c3.webp",
+      "sha256": "ce680f2f99c293d09f2549973794b2894003b922593e9305c883e0605ed3a19c"
+    },
+    {
+      "bytes": 3846,
+      "path": "robbottx-core/assets/catalog/robot/s01-c4.webp",
+      "sha256": "898e075702f00cdd609889d175f94622a0c458ba29cb052f5dd457ae4e1e7f97"
+    },
+    {
+      "bytes": 3096,
+      "path": "robbottx-core/assets/catalog/robot/s01-c5.webp",
+      "sha256": "af7a1a7c3faf05e1f61f39225352bbcf8c385b46bcd1e72f4f12e2ee1281d204"
+    },
+    {
+      "bytes": 3430,
+      "path": "robbottx-core/assets/catalog/robot/s01-c6.webp",
+      "sha256": "455608e4e40aa7ac32a2c5403fa6ff963a2470a5bf3ef780c5b9910889391b59"
+    },
+    {
+      "bytes": 1804,
+      "path": "robbottx-core/assets/catalog/robot/s01-c7.webp",
+      "sha256": "190ab309294b95b0ffafe9246f34489fcd668d64dc676a5cccbb03716af7e5d7"
+    },
+    {
+      "bytes": 2208,
+      "path": "robbottx-core/assets/catalog/robot/s01-c8.webp",
+      "sha256": "e77d13465269f11e3e4635c4ba507b4d68adfbf4a04715a1595f08c6b6b2dbc3"
+    },
+    {
+      "bytes": 1838,
+      "path": "robbottx-core/assets/catalog/robot/s01-c9.webp",
+      "sha256": "380cc09904da847c042019748f3f5f64ca606cb68c6e0b72739d62f10a5fe83b"
+    },
+    {
+      "bytes": 2772,
+      "path": "robbottx-core/assets/catalog/robot/s01-d1.webp",
+      "sha256": "234ca8fa3ffee2efbe5ab6bf5005d39edfac5e9ac5801e515cb15f7de71fa10a"
+    },
+    {
+      "bytes": 1802,
+      "path": "robbottx-core/assets/catalog/robot/s01-d2.webp",
+      "sha256": "1b674c23d788fa13a0531214324c1f6aaa13c0068770915b125500004965390d"
+    },
+    {
+      "bytes": 2580,
+      "path": "robbottx-core/assets/catalog/robot/s01-d4.webp",
+      "sha256": "e0da061849cf2cfdb65b3d0d1e607aaec1cd697e199d810081ee51cb788d40e8"
+    },
+    {
+      "bytes": 2180,
+      "path": "robbottx-core/assets/catalog/robot/s01-d5.webp",
+      "sha256": "7fadffc31c83992b5f49588abb8a08c7e92620983b63c014904823de47babcc0"
+    },
+    {
+      "bytes": 1894,
+      "path": "robbottx-core/assets/catalog/robot/s01-d6.webp",
+      "sha256": "9aa6f1f239d89935de4f3bcc6818b0bc236df7a5f4e142975daf535babb4018d"
+    },
+    {
+      "bytes": 2406,
+      "path": "robbottx-core/assets/catalog/robot/s01-d7.webp",
+      "sha256": "c41af1aa10ae87f490db89e8201c394a54b7e7c6cc86b114ce8932c4f5d84897"
+    },
+    {
+      "bytes": 2176,
+      "path": "robbottx-core/assets/catalog/robot/s01-d8.webp",
+      "sha256": "01289d72bd0ed7fb8c1a8a294d0026a90b174a3452026dca50bda14e9f501b0d"
+    },
+    {
+      "bytes": 1882,
+      "path": "robbottx-core/assets/catalog/robot/s01-d9.webp",
+      "sha256": "539cf44d89bd6d1cf601a520b848be74091d01a2127c95cdbf5249db24b543d6"
+    },
+    {
+      "bytes": 2962,
+      "path": "robbottx-core/assets/catalog/robot/s01-e1.webp",
+      "sha256": "8371dff48a89161f9fb2966789ce6cf8ab1c3bf061169c058fa81c177e42ada7"
+    },
+    {
+      "bytes": 3042,
+      "path": "robbottx-core/assets/catalog/robot/s01-e2.webp",
+      "sha256": "989727c7876933311d5fdf8d4f2c048e87370ca376ccbdb0785bac4b0df10774"
+    },
+    {
+      "bytes": 2660,
+      "path": "robbottx-core/assets/catalog/robot/s01-e3.webp",
+      "sha256": "f3ed8eab55d31a78de3a99483084231fb8036b1791f5cca0a4927207a7fa6a2e"
+    },
+    {
+      "bytes": 1948,
+      "path": "robbottx-core/assets/catalog/robot/s01-e4.webp",
+      "sha256": "b1000755432734fa617c76040627e554297ae1d286145ea0a98e963993766344"
+    },
+    {
+      "bytes": 1948,
+      "path": "robbottx-core/assets/catalog/robot/s01-e5.webp",
+      "sha256": "6057d330356c7d4533a1e8758da4ccbf02786a67b0707a56e9e40f0c80083ab9"
+    },
+    {
+      "bytes": 2376,
+      "path": "robbottx-core/assets/catalog/robot/s01-f1.webp",
+      "sha256": "3f0d31485a5906d987fa35ad5132fe869e192d840590cfa156104c7e5a08f9ff"
+    },
+    {
+      "bytes": 2702,
+      "path": "robbottx-core/assets/catalog/robot/s01-f2.webp",
+      "sha256": "1773a4f4f5beaf88ca2dec3f9fa7d9fcdf103f07e619d2cb9df1ea6128affe2f"
+    },
+    {
+      "bytes": 1822,
+      "path": "robbottx-core/assets/catalog/robot/s01-f3.webp",
+      "sha256": "fa6783f9c4dc79ffe61eefd402e94fa202d4e0456d5e35e94e399721cc2f262e"
+    },
+    {
+      "bytes": 1958,
+      "path": "robbottx-core/assets/catalog/robot/s01-f4.webp",
+      "sha256": "685a60e4f0823ec6693814ef00f2f09af2afafb52bf8f70b2181561f4ec259bb"
+    },
+    {
+      "bytes": 2142,
+      "path": "robbottx-core/assets/catalog/robot/s01-f5.webp",
+      "sha256": "9c19bab47587e04fd8f6f6936d0e354b71e3b6efb3fee291564b3fcc3665b238"
+    },
+    {
+      "bytes": 2180,
+      "path": "robbottx-core/assets/catalog/robot/s01-g1.webp",
+      "sha256": "b1b5a9509d1726187179d056ee0a1d24424bfda322009a5b300a71bf457ddf7f"
+    },
+    {
+      "bytes": 3546,
+      "path": "robbottx-core/assets/catalog/robot/s01-g2.webp",
+      "sha256": "3e22c36c26e51ca5c49621f9efdc1b0bbeed692b8721562bf2b5a7e1bdd8e6db"
+    },
+    {
+      "bytes": 2310,
+      "path": "robbottx-core/assets/catalog/robot/s01-g3.webp",
+      "sha256": "81dd189b86d29fc683bf56c7376303dc2ad9c47ba9bce64572c22e8de6f5b99a"
+    },
+    {
+      "bytes": 2362,
+      "path": "robbottx-core/assets/catalog/robot/s01-g4.webp",
+      "sha256": "6a45ce51efe0b2979d4c65b755de91d8aab444ea2032c059cd029f44db8063e5"
+    },
+    {
+      "bytes": 2702,
+      "path": "robbottx-core/assets/catalog/robot/s01-g5.webp",
+      "sha256": "b1224e2a00a800e1fbcbe34188823cdf168d72a959860d7fae144fb75e58d7e8"
+    },
+    {
+      "bytes": 1916,
+      "path": "robbottx-core/assets/catalog/robot/s01-g6.webp",
+      "sha256": "fed4fcf8dd43bff1f44f7061ad261bcda84d1a4c35856eb3920da6190b1d6201"
+    },
+    {
+      "bytes": 3030,
+      "path": "robbottx-core/assets/catalog/robot/s01-g7.webp",
+      "sha256": "2720a7b261771b361bb7319d225934b858e8d2bcb7a3adf922feae8b938fbdf8"
+    },
+    {
+      "bytes": 2424,
+      "path": "robbottx-core/assets/catalog/robot/s01-g8.webp",
+      "sha256": "61a5b3ede85ed63d1eeb156cd0bff18e6e7ed3fc80baa286b562132b79125c5e"
+    },
+    {
+      "bytes": 1672,
+      "path": "robbottx-core/assets/catalog/robot/s01-h1.webp",
+      "sha256": "a76f14d72a4765e026fcff7bcbd157cd7c738b347d39319ea5c30623e86c9e9f"
+    },
+    {
+      "bytes": 2114,
+      "path": "robbottx-core/assets/catalog/robot/s01-h2.webp",
+      "sha256": "aa31719519ceac049896bbd510f54f586e8857c29632d5aea211e2a73de29740"
+    },
+    {
+      "bytes": 2086,
+      "path": "robbottx-core/assets/catalog/robot/s01-h3.webp",
+      "sha256": "0cdcae11a0bcbadc53829f04597c433a1f413842b607e2b2f28d34c7afe442d5"
+    },
+    {
+      "bytes": 1318,
+      "path": "robbottx-core/assets/catalog/robot/s01-h4.webp",
+      "sha256": "71d2cb89b0086e8b3188282cfee0f7adf12ed8177c52b643594ab709e1482c37"
+    },
+    {
+      "bytes": 2214,
+      "path": "robbottx-core/assets/catalog/robot/s01-h5.webp",
+      "sha256": "99a64ea65686b7da06983b98ae0dea0d2b60d90ab0f70f5887b002e5440e0311"
+    },
+    {
+      "bytes": 1930,
+      "path": "robbottx-core/assets/catalog/robot/s01-h6.webp",
+      "sha256": "1935135c94a3f1f29d75fa15de88cf7d872eb9aa858afe75ddda197529f76610"
+    },
+    {
+      "bytes": 1324,
+      "path": "robbottx-core/assets/catalog/robot/s01-j1.webp",
+      "sha256": "614731aa1b039dc0cef50d4f8b759280cabd8edd132b705dfeeafbb5a72e8b6e"
+    },
+    {
+      "bytes": 1354,
+      "path": "robbottx-core/assets/catalog/robot/s01-j4.webp",
+      "sha256": "22c1304e99f722289caeb23757baecb9ab8cd4d7d2db8dd3c9d5b0fbcd2d7701"
+    },
+    {
+      "bytes": 1890,
+      "path": "robbottx-core/assets/catalog/robot/s01-k1.webp",
+      "sha256": "2f272871b2d884762a3c5db4e9bcce3c5d1964fbe311dc2a9b5b984103d5f448"
+    },
+    {
+      "bytes": 1754,
+      "path": "robbottx-core/assets/catalog/robot/s01-k2.webp",
+      "sha256": "46d2be929ed49d335229fdd8ef585b3547ae57c8a2fb246977c636a19e9776d4"
+    },
+    {
+      "bytes": 1426,
+      "path": "robbottx-core/assets/catalog/robot/s01-k3.webp",
+      "sha256": "f94b67dbf3af949428729e222d3b318d221dff3bcc7f1a11cc22ed2180578dfd"
+    },
+    {
+      "bytes": 1336,
+      "path": "robbottx-core/assets/catalog/robot/s01-k4.webp",
+      "sha256": "ab090e599ba59c8a592f59f7aa6782a6224f8dc2940f2595162d1713b1987229"
+    },
+    {
+      "bytes": 1298,
+      "path": "robbottx-core/assets/catalog/robot/s01-k5.webp",
+      "sha256": "4388fa52b977917183bbfa260c464611bd83cdfbbbbad4c55721ffad382ff97f"
+    },
+    {
+      "bytes": 1628,
+      "path": "robbottx-core/assets/catalog/robot/s01-k6.webp",
+      "sha256": "478bc4d74b9c5999306f273f3df65eadc56e24f2809cb9195ac84032d4e7b80c"
+    },
+    {
+      "bytes": 1334,
+      "path": "robbottx-core/assets/catalog/robot/s01-k7.webp",
+      "sha256": "91bafff73194f760e9c4ae7101f1afe58d6ff3c8e7cf226c38833da56d8438c5"
+    },
+    {
+      "bytes": 1906,
+      "path": "robbottx-core/assets/catalog/robot/s01-k8.webp",
+      "sha256": "5b42ed8acdf3f2f14cd327465706dfbb97deba944e1f5870dc58d07c4be3d97d"
+    },
+    {
+      "bytes": 5398,
+      "path": "robbottx-core/assets/catalog/robot/s01-l1.webp",
+      "sha256": "75c70ef44dd3862af42587b65e47347e5790272bef097e58542b5dd1bc51f5aa"
+    },
+    {
+      "bytes": 1562,
+      "path": "robbottx-core/assets/catalog/robot/s01-l2.webp",
+      "sha256": "275b6e864a79b0fdecc2446e4b37408d457918b6120ee10e41c42c7285fdd84c"
+    },
+    {
+      "bytes": 1516,
+      "path": "robbottx-core/assets/catalog/robot/s01-l3.webp",
+      "sha256": "ee7c73191090fafb9018bde18b2d8ec678e8438e00e41f0dcf42f64ea5ce191b"
+    },
+    {
+      "bytes": 4050,
+      "path": "robbottx-core/assets/catalog/robot/s01-l4.webp",
+      "sha256": "00da6d4eccef4dc006794d709bf4a93965f5d0f285cffbcde8fcc18c6855b774"
+    },
+    {
+      "bytes": 1822,
+      "path": "robbottx-core/assets/catalog/robot/s01-l6.webp",
+      "sha256": "48e47b34dacdf1d771dd12e74e5cadfb392ff91aa968b1c1757ac3414438efe5"
+    },
+    {
+      "bytes": 2814,
+      "path": "robbottx-core/assets/catalog/robot/s01-l7.webp",
+      "sha256": "7b7dac966e9726b54103c9ed4ea20c285bf8630e7dce646ab74a187e307634b6"
+    },
+    {
+      "bytes": 2198,
+      "path": "robbottx-core/assets/catalog/robot/s01-l8.webp",
+      "sha256": "61ca65f2d051525c8a30e40b3dcf45e159cb1e809023a0346b14e16bf6f3f4d7"
+    },
+    {
+      "bytes": 16512,
+      "path": "robbottx-core/assets/catalog/robot/s01-m1.webp",
+      "sha256": "e288b4e833cdadd7100b7d1a0a428aa3f06842c68bfbc874a770657addf45d30"
+    },
+    {
+      "bytes": 1938,
+      "path": "robbottx-core/assets/catalog/robot/s01-m10.webp",
+      "sha256": "429720d4c6cfe7699b98afb5d7847c906e2ea9fade3223817d6e531ca96630a9"
+    },
+    {
+      "bytes": 7952,
+      "path": "robbottx-core/assets/catalog/robot/s01-m2.webp",
+      "sha256": "49d6e0f2208a9b97af1159f474867dc65cb8614df7dcdd8ba354009293649df4"
+    },
+    {
+      "bytes": 6636,
+      "path": "robbottx-core/assets/catalog/robot/s01-m3.webp",
+      "sha256": "f25143f9ddd40aea0b04a29bb68967ee156b18ed22acb5984d5c2d989004f53c"
+    },
+    {
+      "bytes": 3758,
+      "path": "robbottx-core/assets/catalog/robot/s01-m4.webp",
+      "sha256": "bacfa3e9150c73bcff728a94aa3fb383e37e4abba406b645ca9bfe38484d1490"
+    },
+    {
+      "bytes": 6498,
+      "path": "robbottx-core/assets/catalog/robot/s01-m5.webp",
+      "sha256": "5fa4fdc63f884e5a7dd2dae74d6da0c7da6bbbc8ad2595ebe5507b98b3d644c4"
+    },
+    {
+      "bytes": 3828,
+      "path": "robbottx-core/assets/catalog/robot/s01-m6.webp",
+      "sha256": "45b0df64914730aaaecca2e03ab5b24027890c28c1c9cca7f1040fca203252e5"
+    },
+    {
+      "bytes": 4858,
+      "path": "robbottx-core/assets/catalog/robot/s01-m7.webp",
+      "sha256": "1fc758a8b8831cd0f3b35f36d886433ab17ab445993a88cb8c4f6726e9b747e3"
+    },
+    {
+      "bytes": 6772,
+      "path": "robbottx-core/assets/catalog/robot/s01-m8.webp",
+      "sha256": "ee3198d9f900db6814b74c5bf9f237e8c3b7b22e5703f5529bf4a76e212d0bca"
+    },
+    {
+      "bytes": 3436,
+      "path": "robbottx-core/assets/catalog/robot/s01-m9.webp",
+      "sha256": "0686a296e6b8977b08ac362f270884e379fd75a669000cfaba1fdf37156975bf"
+    },
+    {
+      "bytes": 23717,
+      "path": "robbottx-core/assets/catalog/viewer.js",
+      "sha256": "0abf95c926484819f10eb49daa0776ec831b5f24bc6d580fb53110fd6c6f9738"
+    },
+    {
+      "bytes": 89865,
+      "path": "robbottx-core/assets/flagship-concept-v1-648.jpg",
+      "sha256": "eeef9ff3e922b811ae6754fb734f9db53c6f21ac6ba4214cf6dc09fddda5b5f1"
+    },
+    {
+      "bytes": 1799790,
+      "path": "robbottx-core/assets/flagship-concept-v1.png",
+      "sha256": "4a5ab8d3d595c57d1949b7c2d59e5cbd9da1cc4cf9eea786a9682c007cf1e5f1"
+    },
+    {
+      "bytes": 24925,
+      "path": "robbottx-core/assets/flagship-system.css",
+      "sha256": "b7041b001b6fbc4a222ac31f241992bf0c497b1194f306fd3342062a1012941c"
+    },
+    {
+      "bytes": 25622,
+      "path": "robbottx-core/assets/flagship-system.js",
+      "sha256": "875e7f711ddc85aaba301b36ee34c41850636dbe5355d2c9ad0afd41ddd55d05"
+    },
+    {
+      "bytes": 468,
+      "path": "robbottx-core/blocks/flagship-system/block.json",
+      "sha256": "3a932afbaade0cefbde9de7a892fc1cb5faf1ebd51b1b276e0e7f56aa58fb470"
+    },
+    {
+      "bytes": 531,
+      "path": "robbottx-core/blocks/flagship-system/render.php",
+      "sha256": "5c2b69fbfca85c79ad2524487d6765e92c4062f1c78468ed10627d3ad4ad9dc5"
+    },
+    {
+      "bytes": 465,
+      "path": "robbottx-core/blocks/golden-slice/block.json",
+      "sha256": "f94a63c26982d6e8896f6e1538493e04116da301cec9c1c82a04be4306e1728c"
+    },
+    {
+      "bytes": 664,
+      "path": "robbottx-core/blocks/golden-slice/render.php",
+      "sha256": "863cebf111debee9b6df0f7c4c7ee350b7c93489a6cd4b1a0c658918031128dc"
+    },
+    {
+      "bytes": 191,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5/PucFactory.php",
+      "sha256": "50930940f86dbac434f1f7b028bb13dbbb23ab94d8f0e39d44d9a8516ee3ca91"
+    },
+    {
+      "bytes": 2688,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Autoloader.php",
+      "sha256": "9920351293199eabcdc5711a588ff6579addfece0773885c653e5214186bbd58"
+    },
+    {
+      "bytes": 6471,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/DebugBar/Extension.php",
+      "sha256": "c6a8f68e46868fef15675df8e1242c28fd3cba1753f7087bb2cf5d4773c4099f"
+    },
+    {
+      "bytes": 5895,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/DebugBar/Panel.php",
+      "sha256": "bb5cc11ee371fa0810858ce40597ad402c7c68ccc4fd57eb52ef96d15865d5e6"
+    },
+    {
+      "bytes": 1230,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/DebugBar/PluginExtension.php",
+      "sha256": "0fcb47f0c80a25cda64ab32b03ba23f2a53deb644ad889cb7683103d644dc71f"
+    },
+    {
+      "bytes": 1205,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/DebugBar/PluginPanel.php",
+      "sha256": "5ff9fb5f392176d5036efb7ba1574c57f70e2bccfc23230d34918d7778d3de6c"
+    },
+    {
+      "bytes": 573,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/DebugBar/ThemePanel.php",
+      "sha256": "f0c9e5b2fa142ad70c4edde92a462dda95693309cb7fa14259ff508e2448a9a5"
+    },
+    {
+      "bytes": 2937,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/InstalledPackage.php",
+      "sha256": "96db8898ef3f7f2339923e0fe7e5c19d6d6c35db4708e255b759376e888f29c3"
+    },
+    {
+      "bytes": 4239,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Metadata.php",
+      "sha256": "e7bd6b5adcd0ba3c86085cdc62a32a9852d3f072c3d2c078bc37de2bbcdae48a"
+    },
+    {
+      "bytes": 3065,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/OAuthSignature.php",
+      "sha256": "3edf0d6778c912bda64092e093af454fb61739e389c92af24aefa06cee41adb8"
+    },
+    {
+      "bytes": 5547,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Plugin/Package.php",
+      "sha256": "286dde8e7b5bc3585114d4cbd27c89bfe5dd8a486c33ae1bc0a2a2a9ea10ce0a"
+    },
+    {
+      "bytes": 3837,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Plugin/PluginInfo.php",
+      "sha256": "3c7e7475c5a2ebe7dbf44dd329baa38a87e6ab32b5dcd578972dc79eeeaf5a51"
+    },
+    {
+      "bytes": 10420,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Plugin/Ui.php",
+      "sha256": "ea8932715b68f438f29e775431c1a92588bc8a19ba23a3f3afbfcdfddfc6a497"
+    },
+    {
+      "bytes": 3259,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Plugin/Update.php",
+      "sha256": "ad7cc90b06b7de49813bf37aa7ec8425c3e3d1e0d99aeae38e98d3e7b7c78474"
+    },
+    {
+      "bytes": 13355,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Plugin/UpdateChecker.php",
+      "sha256": "9942138a2073bea9db053090752662f1e5ccd6ae768bffd853a0d82a22ebc2c6"
+    },
+    {
+      "bytes": 11767,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/PucFactory.php",
+      "sha256": "db537d83b73b3a349efa3c4bf749f3c00d59072d49f5a879f2be0ea404e5d33f"
+    },
+    {
+      "bytes": 10867,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Scheduler.php",
+      "sha256": "e1a33efed518f0e238759b36450724aa09b9dee24641a7517a02c62d405b04e2"
+    },
+    {
+      "bytes": 4758,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/StateStore.php",
+      "sha256": "c5228b20ac4db840a8235c6c1bce323e2be829fed07962ac39b139006427f5ac"
+    },
+    {
+      "bytes": 1829,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Theme/Package.php",
+      "sha256": "d28ff0deea685af6cadbae8c3236c9355bac0d156dce506cbf861af6b8b52b7a"
+    },
+    {
+      "bytes": 2211,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Theme/Update.php",
+      "sha256": "831103152d1e6fe78540995f7e7a78622d65c21dd426f36089ef6427d07ddef7"
+    },
+    {
+      "bytes": 4678,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Theme/UpdateChecker.php",
+      "sha256": "6e98ea7cb39aa38a08c2ddba905814859e968630c6a61d6525e223fbcf75201c"
+    },
+    {
+      "bytes": 749,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Update.php",
+      "sha256": "ccf109e7779430db579b688469ea8f81e776b3f028a7965e0938fae2936cb76c"
+    },
+    {
+      "bytes": 36305,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/UpdateChecker.php",
+      "sha256": "7d031a02ca4f5bd9578af1eb269df9c075905ddab4ccf75141bdc9fb7a98c13a"
+    },
+    {
+      "bytes": 7048,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/UpgraderStatus.php",
+      "sha256": "f06f4b1eb47a2d7fead9239ec9c255b5ce10118b45d7ee18de6fe9eb30a82f14"
+    },
+    {
+      "bytes": 1895,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Utils.php",
+      "sha256": "acefd09f9d5c4532620533ab70e28ace5bcf10ccd6127dc47b136b905db1fc73"
+    },
+    {
+      "bytes": 9885,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Vcs/Api.php",
+      "sha256": "a47c1cbb13f02a70a7cd854f9a35fdd6bdaf621117734cea4a2add5ff6a0c417"
+    },
+    {
+      "bytes": 547,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Vcs/BaseChecker.php",
+      "sha256": "ec5be48c685e6323e3177a95a098503c486b9b203a675a1bb62e7b9bc7a446b0"
+    },
+    {
+      "bytes": 7354,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Vcs/BitBucketApi.php",
+      "sha256": "59df89347db9c803994d2fa18d655a8c78eec13e21a619eda083954e25ca862c"
+    },
+    {
+      "bytes": 13740,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Vcs/GitHubApi.php",
+      "sha256": "9bc6a56467c5d7e7e0cb4220f5bd7834330908b34d259473b5dc522c9261e6fd"
+    },
+    {
+      "bytes": 11721,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Vcs/GitLabApi.php",
+      "sha256": "731696f39f25fe438af9a935a3d5ad52677dc32117dbaeeecccfb21b3649027f"
+    },
+    {
+      "bytes": 9106,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Vcs/PluginUpdateChecker.php",
+      "sha256": "6a8fc54972dd4a4a06f99c4924916b48c2dce2f648e15f87fda61791ee1b8fdd"
+    },
+    {
+      "bytes": 1122,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Vcs/Reference.php",
+      "sha256": "15e672265371908c6563009132ce93d138a46d29c4aab8ebcc1263db854e8020"
+    },
+    {
+      "bytes": 2383,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Vcs/ReleaseAssetSupport.php",
+      "sha256": "428197aca98355f73740a6ed3809275048f1522b97216542e0202bf8b8e129f6"
+    },
+    {
+      "bytes": 3180,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Vcs/ReleaseFilteringFeature.php",
+      "sha256": "cb18508a0f357e71f23fa9aefe759d54678f269c51982a6d097972d9afb5c8b1"
+    },
+    {
+      "bytes": 2703,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Vcs/ThemeUpdateChecker.php",
+      "sha256": "e104c23fd54e882b54f33afa626f3bc362c9267dfbee4cdb63451a23255d8f5e"
+    },
+    {
+      "bytes": 1286,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/Vcs/VcsCheckerMethods.php",
+      "sha256": "7812b8c9a56afb6ebc91c7a681a9c20681279e69356f474254491b94efa77467"
+    },
+    {
+      "bytes": 2584,
+      "path": "robbottx-core/lib/plugin-update-checker/Puc/v5p6/WpCliCheckTrigger.php",
+      "sha256": "5bb8c4f0d406cf3cbfb5e3be53d4b55ec56e0cdf5d839abc7147f6c929e30269"
+    },
+    {
+      "bytes": 20818,
+      "path": "robbottx-core/lib/plugin-update-checker/README.md",
+      "sha256": "47124242bb42eea86bfd9dbf39da95280fbe31eabc4ece2de325f03e835d0bf3"
+    },
+    {
+      "bytes": 702,
+      "path": "robbottx-core/lib/plugin-update-checker/VENDOR-RECEIPT.md",
+      "sha256": "8d8e7470aff2aefd6a33602bf103b4f93bf184b98dd81fb4ff878ae14c315efb"
+    },
+    {
+      "bytes": 696,
+      "path": "robbottx-core/lib/plugin-update-checker/composer.json",
+      "sha256": "5e22ae3e1490223c0759a1b2b1386c4c1388c83564ba56758156613aeb7f3f41"
+    },
+    {
+      "bytes": 1264,
+      "path": "robbottx-core/lib/plugin-update-checker/css/puc-debug-bar.css",
+      "sha256": "1345dede012788c054ba9baf38a44661f613386c02fbaba304d3ca2c6902a2d8"
+    },
+    {
+      "bytes": 1740,
+      "path": "robbottx-core/lib/plugin-update-checker/js/debug-bar.js",
+      "sha256": "c9f56a0c782ede2d46bac3949722a55976fd6b32dc62facc21ce695ae475ec2f"
+    },
+    {
+      "bytes": 1186,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-ca.mo",
+      "sha256": "d3bdbf4488d742cf79d90387ac4b98bb165e1fc8d3218f191601e2d93f4205d1"
+    },
+    {
+      "bytes": 1525,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-ca.po",
+      "sha256": "f967523044964f3c47f1f5de5ae4b5d6ce4b80b60972a238367712bf4a7f26a8"
+    },
+    {
+      "bytes": 1077,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-cs_CZ.mo",
+      "sha256": "fdc548b5c9f66e3aa651db0e81b9a83b1d854d10596252f5c1fb4b9b61d46adc"
+    },
+    {
+      "bytes": 1404,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-cs_CZ.po",
+      "sha256": "4a540f3060beff9f6f9c37c33310383c62b4ed91efebc19850cd8e5e4154978e"
+    },
+    {
+      "bytes": 1010,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-da_DK.mo",
+      "sha256": "cd1d3fddd8d247e535eb5d1995fe8cfd0efc5ba5de12758ce1d10bd822927103"
+    },
+    {
+      "bytes": 1282,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-da_DK.po",
+      "sha256": "5da591d57ec30288512ce3fd8d5cd80c9b385e2933b890359012a5cb1990b304"
+    },
+    {
+      "bytes": 980,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-de_DE.mo",
+      "sha256": "9d88faa650197369f6b7f557173153601ba06c7a1854447e1faac279c528deab"
+    },
+    {
+      "bytes": 1155,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-de_DE.po",
+      "sha256": "84e203e147a1c3c21a1ba4d29753f67f68f858ed39e9f5c19062e81fd112e20b"
+    },
+    {
+      "bytes": 1455,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-el.mo",
+      "sha256": "b5adcc075f62fc696ce65f2dc2b99f6d0c7543d90379edcc673f1828cb205ce3"
+    },
+    {
+      "bytes": 1774,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-el.po",
+      "sha256": "daa91746c4024db9fbfa4be69540db07a1c2b25b95a750363bdff93cf61cab01"
+    },
+    {
+      "bytes": 1140,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_AR.mo",
+      "sha256": "4c55f45bb89235d16cad0a0a0459934cd43cde050582dcd6a337a5b3c6c53d5b"
+    },
+    {
+      "bytes": 1518,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_AR.po",
+      "sha256": "1392638a265b7ae6251ee0566c718404e845a2804db55054905903238bd17668"
+    },
+    {
+      "bytes": 1140,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_CL.mo",
+      "sha256": "711f1650d04c7c6183234b441fa93202ddd501e509b16f951574e9078397742e"
+    },
+    {
+      "bytes": 1518,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_CL.po",
+      "sha256": "87aab037c765399675de8387c126519ff832c3dcb99e6b8d69520fbe4b5ab556"
+    },
+    {
+      "bytes": 1140,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_CO.mo",
+      "sha256": "711f1650d04c7c6183234b441fa93202ddd501e509b16f951574e9078397742e"
+    },
+    {
+      "bytes": 1518,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_CO.po",
+      "sha256": "87aab037c765399675de8387c126519ff832c3dcb99e6b8d69520fbe4b5ab556"
+    },
+    {
+      "bytes": 1140,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_CR.mo",
+      "sha256": "711f1650d04c7c6183234b441fa93202ddd501e509b16f951574e9078397742e"
+    },
+    {
+      "bytes": 1518,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_CR.po",
+      "sha256": "87aab037c765399675de8387c126519ff832c3dcb99e6b8d69520fbe4b5ab556"
+    },
+    {
+      "bytes": 1140,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_DO.mo",
+      "sha256": "711f1650d04c7c6183234b441fa93202ddd501e509b16f951574e9078397742e"
+    },
+    {
+      "bytes": 1518,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_DO.po",
+      "sha256": "87aab037c765399675de8387c126519ff832c3dcb99e6b8d69520fbe4b5ab556"
+    },
+    {
+      "bytes": 1140,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_ES.mo",
+      "sha256": "ed6e0c7cfe572ecde692b0b9c138ade7507b523615b6e619f5b09d50959a56e2"
+    },
+    {
+      "bytes": 1518,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_ES.po",
+      "sha256": "4318b42a98ad8257b2491380fb880f01a9b447c35f5c08bcc5bdadcc78483a75"
+    },
+    {
+      "bytes": 1140,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_GT.mo",
+      "sha256": "711f1650d04c7c6183234b441fa93202ddd501e509b16f951574e9078397742e"
+    },
+    {
+      "bytes": 1518,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_GT.po",
+      "sha256": "87aab037c765399675de8387c126519ff832c3dcb99e6b8d69520fbe4b5ab556"
+    },
+    {
+      "bytes": 1140,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_HN.mo",
+      "sha256": "711f1650d04c7c6183234b441fa93202ddd501e509b16f951574e9078397742e"
+    },
+    {
+      "bytes": 1518,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_HN.po",
+      "sha256": "87aab037c765399675de8387c126519ff832c3dcb99e6b8d69520fbe4b5ab556"
+    },
+    {
+      "bytes": 1140,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_MX.mo",
+      "sha256": "a78e4c663f87f1468ecbab77954b7d86184a6bbc5efb6b85e20031a0f239d3b9"
+    },
+    {
+      "bytes": 1518,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_MX.po",
+      "sha256": "3bc199e7845dcfdd38a19b26389a1f76b545598c9d7d19f46a966affa9cb913e"
+    },
+    {
+      "bytes": 1140,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_PE.mo",
+      "sha256": "39aa6a5b7f0439852f5bdd9773a361e69f79e4906605ee6af491e3e2cdfa686c"
+    },
+    {
+      "bytes": 1518,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_PE.po",
+      "sha256": "9cf55db53cb867f01dda5097b99fc25aafce1f34d45d07084db18af5a4aeec0f"
+    },
+    {
+      "bytes": 1140,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_PR.mo",
+      "sha256": "39aa6a5b7f0439852f5bdd9773a361e69f79e4906605ee6af491e3e2cdfa686c"
+    },
+    {
+      "bytes": 1518,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_PR.po",
+      "sha256": "9cf55db53cb867f01dda5097b99fc25aafce1f34d45d07084db18af5a4aeec0f"
+    },
+    {
+      "bytes": 1140,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_UY.mo",
+      "sha256": "39aa6a5b7f0439852f5bdd9773a361e69f79e4906605ee6af491e3e2cdfa686c"
+    },
+    {
+      "bytes": 1518,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_UY.po",
+      "sha256": "9cf55db53cb867f01dda5097b99fc25aafce1f34d45d07084db18af5a4aeec0f"
+    },
+    {
+      "bytes": 1140,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_VE.mo",
+      "sha256": "a78e4c663f87f1468ecbab77954b7d86184a6bbc5efb6b85e20031a0f239d3b9"
+    },
+    {
+      "bytes": 1518,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-es_VE.po",
+      "sha256": "3bc199e7845dcfdd38a19b26389a1f76b545598c9d7d19f46a966affa9cb913e"
+    },
+    {
+      "bytes": 1128,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-fa_IR.mo",
+      "sha256": "cd8d9c1c3acc03ee49a829c55fad4cb58585abfd86f18c7b23d3a37ab7366c47"
+    },
+    {
+      "bytes": 1303,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-fa_IR.po",
+      "sha256": "f83c259aa3674fc1d2d4dbd890fe12082d8d931d830c01619d42f55c7a5fa53b"
+    },
+    {
+      "bytes": 1208,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-fr_CA.mo",
+      "sha256": "79b918f71844e4738008b9e37d6465996407fbf4a2cff7edf9b5911c0cbe220e"
+    },
+    {
+      "bytes": 1552,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-fr_CA.po",
+      "sha256": "44e61fc8d58705ef7f80aaf793705234cea07eb4a7938f17b59ba982b0453119"
+    },
+    {
+      "bytes": 1066,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-fr_FR.mo",
+      "sha256": "c934f43879e1eb7ccb44f80fe4acd3c53544552138547e4a2970940d33140d17"
+    },
+    {
+      "bytes": 1338,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-fr_FR.po",
+      "sha256": "17f2fc9a590e6f994a7c6cc9533f0c8c848d63710ba4de9af4958e48a1777f92"
+    },
+    {
+      "bytes": 982,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-hu_HU.mo",
+      "sha256": "164f463e17f7c8a1bf6cb1a8192287aed183474fb0ce34311f63f4ac62159b60"
+    },
+    {
+      "bytes": 1215,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-hu_HU.po",
+      "sha256": "61c972e7b26467a8e728a471b34495eda185de4182875cce8048f781a4329e76"
+    },
+    {
+      "bytes": 1135,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-it_IT.mo",
+      "sha256": "1a0c0ff66d9c9aba0fbe0c1c989774ad61b726f6c5d57b2a279ef81e5949cfd3"
+    },
+    {
+      "bytes": 1466,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-it_IT.po",
+      "sha256": "820e87ea5f64ec23fbe0b118e975476b06d86d1ba883b6092e993e58e9652b3d"
+    },
+    {
+      "bytes": 1454,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-ja.mo",
+      "sha256": "edb9e5b2a8cac7d31b16508996ca85e82b41b040a92fbdae889d5c55c9d8937a"
+    },
+    {
+      "bytes": 1771,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-ja.po",
+      "sha256": "35cf74cbd5b96d592a34da1be67ded1072b3c6a6841658416e4ba02753768d04"
+    },
+    {
+      "bytes": 1211,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-nl_BE.mo",
+      "sha256": "c585812d909631cb62eb36ff65d830321efd39de6cf2d7a9e2cbdaadfc87a228"
+    },
+    {
+      "bytes": 1550,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-nl_BE.po",
+      "sha256": "e858775e90be042f3382714cb332c7c19fe58235952409856238c650d5b1b398"
+    },
+    {
+      "bytes": 1211,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-nl_NL.mo",
+      "sha256": "63c4d497c807ecc1dcbe29305fc5fc0896844610a140429c7caedf0eea5215f0"
+    },
+    {
+      "bytes": 1550,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-nl_NL.po",
+      "sha256": "b5676badf0f4dc304f7b8021c23a90678f1c05daf6ee06f85f9204ec35114585"
+    },
+    {
+      "bytes": 1014,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-pt_BR.mo",
+      "sha256": "66a74d4e28a6cff6797cced4454b9648cf565c05a6d011edfcf9111befe8647d"
+    },
+    {
+      "bytes": 1562,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-pt_BR.po",
+      "sha256": "7edf19531984101f16317c71393f8602da80b416b2fbd51d632658f29d7106d0"
+    },
+    {
+      "bytes": 1337,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-ru_RU.mo",
+      "sha256": "37060fddf25e16ec3c32be6b45c52d6628c0ef38fe03f48568bbd29e6cdbb623"
+    },
+    {
+      "bytes": 1627,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-ru_RU.po",
+      "sha256": "b8fea410d9b6af4db6c89e9cb6fd8466a34c8d9af1a17ee88d170d366b9b68b2"
+    },
+    {
+      "bytes": 1203,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-sl_SI.mo",
+      "sha256": "3f61f54cc44dd781a9aec9d71b841ad7fce361bc18aafd44c295ce15a63c0d51"
+    },
+    {
+      "bytes": 1542,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-sl_SI.po",
+      "sha256": "027e6a4f8bc47d6a0c917b167063f0a9cc3989f53325e8d771697114417ea86c"
+    },
+    {
+      "bytes": 1414,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-sr_RS.mo",
+      "sha256": "eea1a291eb2f0fb215ff4b28b29dfe71b259921ce9ea1225f895d5a85b2d1e9d"
+    },
+    {
+      "bytes": 1808,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-sr_RS.po",
+      "sha256": "267f43278d53c288327c9ffcfbdc5a46751bb170780c8f73692a784cd312e2fc"
+    },
+    {
+      "bytes": 1006,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-sv_SE.mo",
+      "sha256": "4d70a56814fd99c35e4f5965b87456c0d81d76f4f15fcb36b5acd08669bbbbde"
+    },
+    {
+      "bytes": 1276,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-sv_SE.po",
+      "sha256": "cae5b34dee156a44e9dba6d80312cb46fec5ab9f403465d8b44557fbe0dd45c8"
+    },
+    {
+      "bytes": 1118,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-tr_TR.mo",
+      "sha256": "36874f864e2d3f7f32c4278149a7e8d40a179ffd7071c4e34d5ab5e11ba42e32"
+    },
+    {
+      "bytes": 1498,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-tr_TR.po",
+      "sha256": "2bccf0c428a2dd879da6f765ceb00e2433fec8ba70a882344b2a7c0e27e46d21"
+    },
+    {
+      "bytes": 1309,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-uk_UA.mo",
+      "sha256": "9ba284aabed69b99ee12b3fddc1bb574d4d18c2d6dc1ae592c556ff86eb4efdf"
+    },
+    {
+      "bytes": 1599,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-uk_UA.po",
+      "sha256": "276bd6f1aa64bb4240e10612f34e92ecc643adca8b0365680a1d3bccf0fef0e3"
+    },
+    {
+      "bytes": 1174,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-zh_CN.mo",
+      "sha256": "ac94e2b03953c056433675cd5f1bcb1bf973f7b3789681263ffe26f6db93048c"
+    },
+    {
+      "bytes": 1566,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker-zh_CN.po",
+      "sha256": "f7628c0d142f8cd63cd3fe5b1a5ce883bc4c798b8e4810298a44abdc0ae606fb"
+    },
+    {
+      "bytes": 1195,
+      "path": "robbottx-core/lib/plugin-update-checker/languages/plugin-update-checker.pot",
+      "sha256": "05c17de943d13d4e8abb6da789a4036abea023ab3d34673c650118593a214857"
+    },
+    {
+      "bytes": 1056,
+      "path": "robbottx-core/lib/plugin-update-checker/license.txt",
+      "sha256": "c60675ad267e5014eebbe20ed6eff19df344078eb5b99181d8e293c1006dd036"
+    },
+    {
+      "bytes": 1148,
+      "path": "robbottx-core/lib/plugin-update-checker/load-v5p6.php",
+      "sha256": "d21a3eea133e0a78e4f4b1c2d7d7b2f594edbca71dd30cd05bd695be770a0325"
+    },
+    {
+      "bytes": 218,
+      "path": "robbottx-core/lib/plugin-update-checker/plugin-update-checker.php",
+      "sha256": "550cfe2c283689a8c27518857632968a16f2e54f1102fd6ef07bd2be69c73f83"
+    },
+    {
+      "bytes": 94,
+      "path": "robbottx-core/lib/plugin-update-checker/vendor/Parsedown.php",
+      "sha256": "f50ac96282914f604012154405f2f946d5847e86669ca3da0a57f0977bd81153"
+    },
+    {
+      "bytes": 37601,
+      "path": "robbottx-core/lib/plugin-update-checker/vendor/ParsedownModern.php",
+      "sha256": "8eb141fa55be71aa21e7dbeb077ae552af78b7a63b1af37307493f10d8327196"
+    },
+    {
+      "bytes": 12406,
+      "path": "robbottx-core/lib/plugin-update-checker/vendor/PucReadmeParser.php",
+      "sha256": "7786172b3f63f6a558bc94dd2d4ddcf62ddc4565754e4d6f1cc2f9694145611a"
+    },
+    {
+      "bytes": 1076,
+      "path": "robbottx-core/readme.txt",
+      "sha256": "022df35ff9ced8615351aa8bc2fc6295f4ff9cba55fdc893bbd82d4409a6353d"
+    },
+    {
+      "bytes": 241321,
+      "path": "robbottx-core/resources/catalog/catalog.json",
+      "sha256": "123997fe4c4366e85aac30bcf3813178f0aa1d4aed80d77b9062377830213abc"
+    },
+    {
+      "bytes": 23185,
+      "path": "robbottx-core/resources/catalog/films.json",
+      "sha256": "2f765c67f7ee3936b13395a8dcd9fc95b6fe8d85cc2a63d07acbae8ae1b08f06"
+    },
+    {
+      "bytes": 9498,
+      "path": "robbottx-core/resources/catalog/watch.json",
+      "sha256": "c12e6a3fe2774808e3a219b96f343d0b550e8938457e30acadff27db608ab975"
+    },
+    {
+      "bytes": 28489,
+      "path": "robbottx-core/resources/market/humanoid-prices.json",
+      "sha256": "37d9fed9517317dffa284464ed0de9a84a0d2660c81008015e55b261c892a3b7"
+    },
+    {
+      "bytes": 13274,
+      "path": "robbottx-core/resources/publication/golden-slice.v0.php",
+      "sha256": "343d3f79bc50993abda4557c1ded0c51ec5dce06ebf8af7ae8ee1799b2ff7fdb"
+    },
+    {
+      "bytes": 6096,
+      "path": "robbottx-core/resources/robots/kaia.json",
+      "sha256": "681a36fcc731d96014082a7a91b87d8b98fdd3aa5768bad0fd28646eac9dceb1"
+    },
+    {
+      "bytes": 6092,
+      "path": "robbottx-core/resources/robots/tavor.json",
+      "sha256": "22c9efd2728517679ccbb5a6e2b987e6b6e6e26296ebd20651a03ccc6735352d"
+    },
+    {
+      "bytes": 2603,
+      "path": "robbottx-core/robbottx-core.php",
+      "sha256": "731a4ebdc191f9e6f3d20eda9756c6d9ab5f50af47e043e9e52defee2c5f083a"
+    },
+    {
+      "bytes": 27417,
+      "path": "robbottx-core/src/Catalog/Catalog.php",
+      "sha256": "46bc4ccf3231ae50ef4f1f148ebd4617b022fb3d3d94cb6c23424d96a230f2d8"
+    },
+    {
+      "bytes": 15486,
+      "path": "robbottx-core/src/Catalog/Schema.php",
+      "sha256": "4faf5b1c2a1fefdf7775394e81b5d356e211e58df4e12d9029ed156211684c53"
+    },
+    {
+      "bytes": 962,
+      "path": "robbottx-core/src/Catalog/SitemapProvider.php",
+      "sha256": "e5075338c89166da65edc8bfdfdd40273194776f47cade1aacb32c06cd238cb5"
+    },
+    {
+      "bytes": 13841,
+      "path": "robbottx-core/src/Catalog/View.php",
+      "sha256": "997259e84195363ef744cdf7616c78aba4028fd50b8f5d5aa6f7ea6e7f29ef8b"
+    },
+    {
+      "bytes": 41530,
+      "path": "robbottx-core/src/Discovery/PublicDiscovery.php",
+      "sha256": "0aa296a4c04b3741483f065943bd52557d821e712f9cf247e44a81af652e5b4a"
+    },
+    {
+      "bytes": 423,
+      "path": "robbottx-core/src/Lifecycle.php",
+      "sha256": "df95582467da91e85c36e5cd0a9ede301d457253b9e3cb1b0ae92cf9bb8292b3"
+    },
+    {
+      "bytes": 2636,
+      "path": "robbottx-core/src/Plugin.php",
+      "sha256": "0e5755e7e7b142a0a6a510ecd98b6f23737b2e22a7b4e1f9c84c1da7b4ef5e9a"
+    },
+    {
+      "bytes": 3612,
+      "path": "robbottx-core/src/Presentation/Assets.php",
+      "sha256": "09e555c89f146d06a9c69bd141c148893d53466deadb8c01657207355bc7352a"
+    },
+    {
+      "bytes": 394,
+      "path": "robbottx-core/src/Presentation/Blocks.php",
+      "sha256": "30904bd2fb21da9196aa1b9f9f9db7b59cb665c5ff5161b32d72c868eb37d9ec"
+    },
+    {
+      "bytes": 8632,
+      "path": "robbottx-core/src/Presentation/FlagshipSystemRenderer.php",
+      "sha256": "2f5b30b2f2deab7febb650fafcfb8c59fbede6fc2e1666983d2122aa72d817ad"
+    },
+    {
+      "bytes": 545,
+      "path": "robbottx-core/src/Presentation/GoldenSliceRenderer.php",
+      "sha256": "6cbc405a147300feb8224eec2f216051903e76f5d2307ac2dcc0021029ca88f2"
+    },
+    {
+      "bytes": 8613,
+      "path": "robbottx-core/src/Presentation/Seo.php",
+      "sha256": "dc64ce1cf92940998a41b0978fddea0f06d8b8bd2b147492520fed01788c84a8"
+    },
+    {
+      "bytes": 3003,
+      "path": "robbottx-core/src/Projection/MetaFields.php",
+      "sha256": "17f7d0345ca49e2f078b2ff5f9a022b38b3b92037377d6d6563c72f9f04d0381"
+    },
+    {
+      "bytes": 2428,
+      "path": "robbottx-core/src/Projection/PostTypes.php",
+      "sha256": "7081a9894a339d23b68729e94732a0e00cb6d7acf66da966f10036d435383b6d"
+    },
+    {
+      "bytes": 3805,
+      "path": "robbottx-core/src/Projection/PublicationGate.php",
+      "sha256": "cee7abe971ac8f996e261c16cc4caa9b40a4188c894260666e9262847e045359"
+    },
+    {
+      "bytes": 1796,
+      "path": "robbottx-core/src/Publication/SnapshotRepository.php",
+      "sha256": "07b2591476211db56bcf5059888943212229e4e480cd90835c9d392225712fc7"
+    },
+    {
+      "bytes": 3249,
+      "path": "robbottx-core/src/Rest/HealthController.php",
+      "sha256": "16fec4aa7068e56436d07b34e03a61ec3e1554757a4c7124c95e130e6042a74b"
+    },
+    {
+      "bytes": 905,
+      "path": "robbottx-core/src/Updates/UpdateChecker.php",
+      "sha256": "40fac7a0844118a2b234008a2f823cd588e085799f0c941c81c568db9893b234"
+    },
+    {
+      "bytes": 211,
+      "path": "robbottx-core/uninstall.php",
+      "sha256": "0bfeb2aebfb5dc47e8fb35d11ad28fafbc8f296a5612e1eda4dfc4026ecf1b5d"
+    },
+    {
+      "bytes": 8674,
+      "path": "robbottx-core/views/catalog/concept.php",
+      "sha256": "5a09f79885824ef504c0b71ae81e84b35a40a1ffb6b21b496aed05833daaef77"
+    },
+    {
+      "bytes": 5276,
+      "path": "robbottx-core/views/catalog/gate.php",
+      "sha256": "4945029cb6eefbac3802cdd9045f79fc9c37ee3912be13eb8870f62543fd7eed"
+    },
+    {
+      "bytes": 2750,
+      "path": "robbottx-core/views/catalog/layout.php",
+      "sha256": "71e132ab3f96dd92dd82d8f7bf59796e074f06124c644ef396110bc0ac88bd11"
+    },
+    {
+      "bytes": 32238,
+      "path": "robbottx-core/views/catalog/part-drawing.php",
+      "sha256": "e00586a4ef17938727041daf58dcd527e3621cadae2865eddf0a48d86a00daf6"
+    },
+    {
+      "bytes": 25891,
+      "path": "robbottx-core/views/catalog/part.php",
+      "sha256": "2120f0bd7f021590c0c79aa33c084dc7d99e1fc38855a0a7214393462fbf75c7"
+    },
+    {
+      "bytes": 5305,
+      "path": "robbottx-core/views/catalog/parts.php",
+      "sha256": "20bfde295c269bb40d0fc102aa5cba5a103d8605d655754fe90fa06627bbb024"
+    },
+    {
+      "bytes": 17573,
+      "path": "robbottx-core/views/catalog/prices.php",
+      "sha256": "21b19f8abbb52bd09e7bde0a38ead3168ec610e1f8b80eef778c3a2de06cbc48"
+    },
+    {
+      "bytes": 7945,
+      "path": "robbottx-core/views/catalog/robot.php",
+      "sha256": "281aaaa7fe47d575445aa313b1176fbc63880833e1b8c246a6eb5bae2bf0733b"
+    },
+    {
+      "bytes": 3593,
+      "path": "robbottx-core/views/catalog/robots.php",
+      "sha256": "17cafb4c10209bfec7df1e64fa17647d79b229d73dd8fb40d637778e9bf2ea6d"
+    },
+    {
+      "bytes": 7823,
+      "path": "robbottx-core/views/catalog/system.php",
+      "sha256": "b8bc3839c6e48d451c06be68a93d9a87a3177234d183002b067f8259f00f899f"
+    },
+    {
+      "bytes": 4555,
+      "path": "robbottx-core/views/catalog/watch.php",
+      "sha256": "7377b7ad99eb9c1070c9246a5aa432e5dda3c6c64c6a10d154775ca49c7406a0"
+    },
+    {
+      "bytes": 18444,
+      "path": "robbottx-core/views/flagship-system.php",
+      "sha256": "29f7cfbd28f42989e4c3ce984ffe87097f1d3b6e50e4bc5f4fe6e459fa8fec14"
+    },
+    {
+      "bytes": 6934,
+      "path": "robbottx-core/views/golden-slice.php",
+      "sha256": "e54376c5ee78402000a9cb2179c03f2c6abb1f4fc172db22f8174b62f273f253"
+    }
+  ],
+  "version": "0.2.26",
+  "zip_bytes": 4762241,
+  "zip_sha256": "74ed66ae8d6dcc2135ff65adf5febdb527f5b9858b14448f2d1901fc1e2eb846"
+}

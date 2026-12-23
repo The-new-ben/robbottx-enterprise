@@ -32,7 +32,7 @@ $rbtxBore = (float) ($rbtxDraw['bore'] ?? 0);
 $rbtxScrew = ($rbtxDraw['type'] ?? '') === 'screw';
 $rbtxStd = ! empty($rbtxPart['standard']);
 $rbtxMaterial = ($rbtxDraw['type'] ?? '') === 'material';
-$rbtxFast = in_array((string) ($rbtxDraw['type'] ?? ''), array('button', 'countersunk', 'washer', 'nut', 'pin'), true);
+$rbtxFast = in_array((string) ($rbtxDraw['type'] ?? ''), array('button', 'countersunk', 'washer', 'nut', 'pin', 'shoulder', 'plug'), true);
 $rbtxName = (string) ($rbtxPart['name'] ?? $rbtxPart['mpn']);
 $rbtxShort = (string) ($rbtxPart['short'] ?? $rbtxName);
 $rbtxRobot = Catalog::asset('robot/');

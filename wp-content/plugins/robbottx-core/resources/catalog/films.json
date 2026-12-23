@@ -601,6 +601,50 @@
     "/robots/elin/#film"
    ]
   },
+  "/parts/shoulder-bolt-7379/": {
+   "film": "clip-story",
+   "mode": "side",
+   "h": "A jaw that opens for every word",
+   "p": "Elin's jaw swings on two shoulder screws, one on each side. The robot in this film is Tavor, telling a bedtime story.",
+   "note": "An illustration made with AI video. Tavor is a design concept and is not built yet.",
+   "link": [
+    "Watch Tavor's whole film",
+    "/robots/tavor/#film"
+   ]
+  },
+  "/parts/molex-micro-fit/": {
+   "film": "clip-lamp",
+   "mode": "side",
+   "h": "The house is dark, her head still has power",
+   "p": "In our design 12 V comes from the body to the head through one plug. All 24 motors, the microphones and the controller depend on it.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/jst-gh/": {
+   "film": "clip-listen",
+   "mode": "side",
+   "h": "A knock at the door goes through five thin wires",
+   "p": "Each of the four microphones is joined to the controller by its own small plug. It locks, so it stays in when the head turns.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/x3p-cable/": {
+   "film": "clip-turn",
+   "mode": "side",
+   "h": "Three wires, from motor to motor",
+   "p": "One command goes down the chain and the right motor answers. The neck, the jaw and the face are all linked this way.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
   "/parts/iso-4762/": {
    "film": "clip-screw",
    "mode": "side",

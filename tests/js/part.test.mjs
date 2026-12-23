@@ -11,7 +11,7 @@ const catalog = await readJson(path.join(pluginRoot, 'resources', 'catalog', 'ca
 const part = (slug) => catalog.parts.find((item) => item.slug === slug);
 
 test('Part pages: each has the robot, its picture, calculators, a source and three answers', async () => {
-  assert.equal(catalog.parts.length, 24);
+  assert.equal(catalog.parts.length, 28);
   for (const item of catalog.parts) {
     assert.ok(item.lit.length > 0, `${item.slug} lights nothing in the head`);
     for (const id of item.lit) {
@@ -74,6 +74,18 @@ test('Part pages: calculator results match the sums worked by hand', () => {
   // Pin: hole +8, pin +4 micrometres; 8 micrometres over 40 mm, 100 mm away
   assert.equal(first('dowel-pin-8734'), 4);
   assert.equal(first('dowel-pin-8734', 1), 20);
+  // Shoulder screw: 4 + 1 + 0.1 = 5.1 mm, so the next listed shoulder is 6; 100 N at 5 mm on a 4 mm pin
+  assert.equal(first('shoulder-bolt-7379'), 6);
+  assert.equal(first('shoulder-bolt-7379', 1), Math.round(32 * 100 * 5 / (Math.PI * 64)));
+  // Micro-Fit: 15 A over contacts loaded to 5.6 A is three a side; 2 x 0.5 m x 5 A x 33.2 milliohm
+  assert.equal(first('molex-micro-fit'), 6);
+  assert.equal(first('molex-micro-fit', 1), 0.17);
+  // GH: 0.5 A of 1 A; five contacts are four steps of 1.25 mm
+  assert.equal(first('jst-gh'), 50);
+  assert.equal(first('jst-gh', 1), 5);
+  // X3P: 3 A over 0.735 A is four XL330; the cables lose 0.18 x 2 x 0.042 x 0.5 x (4 + 3 + 2 + 1) V of the 5 V
+  assert.equal(first('x3p-cable'), 4);
+  assert.equal(first('x3p-cable', 1), Number((5 - 0.18 * 2 * 0.042 * 0.5 * 10).toFixed(2)));
 });
 
 test('Part pages: no offer markup, no talk of tools or searching, and light pictures', async () => {
