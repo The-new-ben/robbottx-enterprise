@@ -546,6 +546,61 @@
     "/robots/elin/#film"
    ]
   },
+  "/parts/button-screw-7380/": {
+   "film": "clip-screw",
+   "mode": "side",
+   "h": "The same turn of the key, a lower head",
+   "p": "The screw in this film has a tall socket head. A button head turns with the same kind of L-shaped key and stands about half as high. Elin's shells close with 21 of them, in M3.",
+   "note": "An illustration made with AI video.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/countersunk-10642/": {
+   "film": "clip-smile",
+   "mode": "side",
+   "h": "Nine screws under a smile",
+   "p": "Nine countersunk M3 screws hold the hard carrier under Elin's face. They end flush, so no screw head presses into the skin when she smiles.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/washer-7089/": {
+   "film": "clip-screw",
+   "mode": "side",
+   "h": "What the turn of a key does",
+   "p": "Turning the key pulls the parts together. A washer under the head spreads that pull over a wider ring. Elin's head has twenty of them for M3 screws and nuts.",
+   "note": "An illustration made with AI video.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/hex-nut-4032/": {
+   "film": "clip-screw",
+   "mode": "side",
+   "h": "The other end of the screw",
+   "p": "A screw needs a thread to turn into. Where the part has none, a nut gives it one. Elin's head has nine M3 nuts, each held by a 5.5 mm spanner.",
+   "note": "An illustration made with AI video.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
+  "/parts/dowel-pin-8734/": {
+   "film": "clip-turn",
+   "mode": "side",
+   "h": "The head turns, the parts inside stay in place",
+   "p": "Six dowel pins line up the structure of Elin's head, so it goes back together the same way each time it is opened.",
+   "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
+   "link": [
+    "Watch Elin's whole film",
+    "/robots/elin/#film"
+   ]
+  },
   "/parts/iso-4762/": {
    "film": "clip-screw",
    "mode": "side",

@@ -201,7 +201,7 @@
    "truth": "maker",
    "dims": "D3 x 10",
    "source": "ISO 8734",
-   "page": "",
+   "page": "dowel-pin-8734",
    "on": 1,
    "s": [
     [
@@ -1756,7 +1756,7 @@
    "truth": "maker",
    "dims": "head D5.7 x 1.65, M3 x 6",
    "source": "ISO 7380-1 nominal; placed by our design rule on the fitted outline; part per ISO standard",
-   "page": "",
+   "page": "button-screw-7380",
    "on": 1,
    "s": [
     [
@@ -1803,7 +1803,7 @@
    "truth": "maker",
    "dims": "head D6.72, M3 x 8",
    "source": "ISO 10642 nominal; placed by our design rule on the fitted outline; part per ISO standard",
-   "page": "",
+   "page": "countersunk-10642",
    "on": 1,
    "s": [
     [
@@ -1863,7 +1863,7 @@
    "truth": "maker",
    "dims": "ID 3.2, OD 7, 0.5",
    "source": "ISO 7089 nominal; placed by our design rule on the fitted outline; part per ISO standard",
-   "page": "",
+   "page": "washer-7089",
    "on": 1
   },
   {
@@ -1876,7 +1876,7 @@
    "truth": "maker",
    "dims": "s5.5 x m2.4",
    "source": "ISO 4032 nominal; placed by our design rule on the fitted outline; part per ISO standard",
-   "page": "",
+   "page": "hex-nut-4032",
    "on": 1,
    "s": [
     [
@@ -7381,6 +7381,1635 @@
    ],
    "rel": null,
    "urdf": null
+  },
+  {
+   "slug": "button-screw-7380",
+   "mpn": "ISO 7380-1",
+   "maker": "ISO standard",
+   "maker_short": "ISO",
+   "standard": true,
+   "kind": "Hexagon socket button head screw",
+   "family": "Metric button head screws",
+   "title": "ISO 7380-1 button head screw: M3 dimensions, vs socket head",
+   "description": "ISO 7380-1 button head screw, M3 dimensions from a table according to the standard: head 5.7 mm across, 1.65 mm high, 2 mm key. Beside ISO 4762.",
+   "lede": "The low, domed hexagon socket screw. Elin's head uses 21 of them, M3 x 6, along the seams of its shells. The head is 1.65 mm high, against 3 mm for a socket head cap screw with the same thread.",
+   "kpis": [
+    [
+     "21",
+     "in Elin's head, M3 x 6"
+    ],
+    [
+     "1.65 mm",
+     "head height, M3, max"
+    ],
+    [
+     "2 mm",
+     "hex key, M3"
+    ]
+   ],
+   "source_name": "fasteners.eu, dimension table according to ISO 7380-1",
+   "source_url": "https://www.fasteners.eu/standards/ISO/7380/",
+   "checked": "2026-12-23",
+   "facts": [
+    [
+     "M3",
+     "Pitch 0.5 mm; head ø5.7 mm max, 5.4 min (dk); head height 1.65 mm max, 1.4 min (k); hex key 2 mm (s); socket depth 1.04 mm min (t)",
+     "maker"
+    ],
+    [
+     "M4",
+     "Pitch 0.7 mm; head ø7.6 mm max; head height 2.2 mm max; hex key 2.5 mm; socket depth 1.3 mm min",
+     "maker"
+    ],
+    [
+     "M5",
+     "Pitch 0.8 mm; head ø9.5 mm max; head height 2.75 mm max; hex key 3 mm; socket depth 1.56 mm min",
+     "maker"
+    ],
+    [
+     "M6",
+     "Pitch 1 mm; head ø10.5 mm max; head height 3.3 mm max; hex key 4 mm; socket depth 2.08 mm min",
+     "maker"
+    ],
+    [
+     "M8",
+     "Pitch 1.25 mm; head ø14 mm max; head height 4.4 mm max; hex key 5 mm; socket depth 2.6 mm min",
+     "maker"
+    ],
+    [
+     "Steel property classes",
+     "8.8, 10.9 and 12.9",
+     "maker"
+    ],
+    [
+     "Stainless grades",
+     "A2 and A4",
+     "maker"
+    ],
+    [
+     "Thread tolerance",
+     "6g; 5g6g for class 12.9",
+     "maker"
+    ],
+    [
+     "DIN equivalent",
+     "none listed: the page names ISO 7380 as the current norm and no DIN number",
+     "maker"
+    ],
+    [
+     "The ISO text itself",
+     "not read; the values come from the table above",
+     "verify"
+    ]
+   ],
+   "drawing": {
+    "type": "button",
+    "w": 5.7,
+    "d": 7.65,
+    "h": 1.65,
+    "len": 6.0,
+    "dia": 3.0,
+    "pitch": 0.5,
+    "socket": 2.0,
+    "socket_t": 1.04,
+    "pins": 0,
+    "label": "M3 x 6",
+    "note": "Thread and socket are indicative; the socket (dashed) is 2 mm across and at least 1.04 mm deep."
+   },
+   "compare": {
+    "title": "ISO 7380-1 vs ISO 4762 socket head, M3",
+    "sub": "The same M3 thread under two heads, in millimetres. Each column from its own table.",
+    "cols": [
+     "M3",
+     "ISO 7380-1 button head",
+     "ISO 4762 socket head",
+     "What it means"
+    ],
+    "rows": [
+     [
+      "Head diameter (dk)",
+      "5.7 max",
+      "5.5 max",
+      "Nearly the same footprint."
+     ],
+     [
+      "Head height (k)",
+      "1.65 max",
+      "3.0 max",
+      "The button head stands about half as high."
+     ],
+     [
+      "Hex key (s)",
+      "2 mm",
+      "2.5 mm",
+      "A different key for each."
+     ],
+     [
+      "Socket depth (t)",
+      "1.04 min",
+      "1.3 min",
+      "The key goes less deep into a button head."
+     ]
+    ],
+    "sources": [
+     [
+      "ISO 7380-1",
+      "https://www.fasteners.eu/standards/ISO/7380/",
+      "fasteners.eu table",
+      "2026-12-23"
+     ],
+     [
+      "ISO 4762",
+      "https://www.fasteners.eu/standards/ISO/4762/",
+      "fasteners.eu table",
+      "2026-12-23"
+     ]
+    ]
+   },
+   "codes": [
+    [
+     "ISO 7380-1 M3 x 6",
+     "21 in Elin's head: shell seams"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.M5",
+     "Shell seams, M3 x 6",
+     21,
+     "/robots/elin/head/#fasteners"
+    ]
+   ],
+   "job": "Twenty-one screws close the seams of the head's shells. A low head matters there: 1.65 mm high, against 3 mm for the socket head screws with the same thread inside the frame.",
+   "url": "/parts/button-screw-7380/",
+   "short": "ISO 7380-1",
+   "pic": "button-screw-7380.webp",
+   "lit": [
+    "S01.M5"
+   ],
+   "spots": [
+    [
+     "S01.M5",
+     70.5,
+     37.9
+    ],
+    [
+     "S01.M5",
+     62.6,
+     59.6
+    ],
+    [
+     "S01.M5",
+     36.7,
+     40.5
+    ],
+    [
+     "S01.M5",
+     42.6,
+     59.1
+    ],
+    [
+     "S01.M5",
+     35.8,
+     30.3
+    ],
+    [
+     "S01.M5",
+     56.6,
+     13.7
+    ],
+    [
+     "S01.M5",
+     51.2,
+     63.9
+    ],
+    [
+     "S01.M5",
+     50.9,
+     13.5
+    ]
+   ],
+   "modelled": 1,
+   "count": 21,
+   "groups": [
+    [
+     "M",
+     "Fasteners",
+     "fasteners"
+    ]
+   ],
+   "inside": [
+    [
+     "Head",
+     "Low dome, 1.65 mm high in M3",
+     "maker"
+    ],
+    [
+     "Socket",
+     "Hexagon, 2 mm key",
+     "maker"
+    ],
+    [
+     "Thread",
+     "Metric coarse, M3 x 6 in Elin",
+     "maker"
+    ],
+    [
+     "Class and finish",
+     "Not chosen yet for this screw",
+     "design"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "height",
+     "t": "How much height does it save?",
+     "in": [
+      {
+       "k": "d",
+       "l": "Size",
+       "opts": [
+        [
+         "M3",
+         "3,1.65,5.7,2,5.5,2.5"
+        ],
+        [
+         "M4",
+         "4,2.2,7.6,2.5,7,3"
+        ],
+        [
+         "M5",
+         "5,2.75,9.5,3,8.5,4"
+        ],
+        [
+         "M6",
+         "6,3.3,10.5,4,10,5"
+        ],
+        [
+         "M8",
+         "8,4.4,14,5,13,6"
+        ]
+       ],
+       "v": "3,1.65,5.7,2,5.5,2.5"
+      }
+     ],
+     "big": "1.35",
+     "unit": "mm lower than a socket head",
+     "share": 0.5499999999999999,
+     "rule": 1,
+     "say": "The bar is the button head, 1.65 mm high, against a socket head of 3 mm.",
+     "rows": [
+      [
+       "Head across",
+       "5.7 mm, socket head 5.5 mm"
+      ],
+      [
+       "Hex key",
+       "2 mm, socket head 2.5 mm"
+      ]
+     ]
+    },
+    {
+     "id": "reach",
+     "t": "Does an M3 reach far enough?",
+     "in": [
+      {
+       "k": "L",
+       "l": "Length under the head",
+       "opts": [
+        [
+         "6 mm",
+         6
+        ],
+        [
+         "8 mm",
+         8
+        ],
+        [
+         "10 mm",
+         10
+        ],
+        [
+         "12 mm",
+         12
+        ],
+        [
+         "16 mm",
+         16
+        ]
+       ],
+       "v": 6
+      },
+      {
+       "k": "t",
+       "l": "Part it passes through",
+       "min": 0.5,
+       "max": 15,
+       "step": 0.1,
+       "v": 2,
+       "u": "mm"
+      },
+      {
+       "k": "k",
+       "l": "Thread is in",
+       "opts": [
+        [
+         "Steel",
+         1
+        ],
+        [
+         "Aluminium",
+         1.5
+        ]
+       ],
+       "v": 1
+      }
+     ],
+     "big": "8",
+     "unit": "turns of thread in the part below",
+     "say": "Enough by our rule of 3 mm for this material.",
+     "rows": [
+      [
+       "Reaches in",
+       "4 mm"
+      ],
+      [
+       "One turn",
+       "0.5 mm"
+      ],
+      [
+       "Our rule",
+       "1 x diameter in steel, 1.5 x in aluminium"
+      ]
+     ]
+    }
+   ],
+   "where": "21 in Elin's head, 9.8 g in our model.",
+   "faq": [
+    {
+     "q": "ISO 7380-1 or ISO 4762: which one for M3?",
+     "a": "Take the button head where height counts: 1.65 mm against 3 mm. Take the socket head where the screw has to be pulled tight: its socket is deeper, 1.3 mm against 1.04 mm, and takes a bigger key, 2.5 mm against 2 mm."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From fasteners.eu, dimension table according to ISO 7380-1, read on 23 Dec 2026. 9 of the 10 values come from the standard's table; the other one is marked as our design or still to verify."
+    },
+    {
+     "q": "Can I buy the ISO 7380-1 here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the dimension table is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
+  },
+  {
+   "slug": "countersunk-10642",
+   "mpn": "ISO 10642",
+   "maker": "ISO standard",
+   "maker_short": "ISO",
+   "standard": true,
+   "kind": "Hexagon socket countersunk head screw",
+   "family": "Metric countersunk socket screws",
+   "title": "ISO 10642 vs DIN 7991 countersunk screw: M3 dimensions",
+   "description": "ISO 10642 countersunk screw, M3 dimensions from a table according to the standard, beside the DIN 7991 head it replaced. Nine hold Elin's face carrier.",
+   "lede": "The countersunk socket screw that ends flush. Elin's head uses nine of them, M3 x 8, to hold the face carrier. ISO 10642 replaced DIN 7991, and the head is not the same: 6.72 mm across in ISO's theoretical size, 6 mm in DIN's.",
+   "kpis": [
+    [
+     "9",
+     "in Elin's head, M3 x 8"
+    ],
+    [
+     "6.72 mm",
+     "head ø, theoretical max, M3"
+    ],
+    [
+     "2 mm",
+     "hex key, M3"
+    ]
+   ],
+   "source_name": "Westfield Fasteners, product specification with a table according to ISO 10642",
+   "source_url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf",
+   "checked": "2026-12-21",
+   "facts": [
+    [
+     "M3",
+     "Pitch 0.5 mm; head ø6.72 mm theoretical max, 5.54 actual min (dk); head height 1.86 mm max (k); hex key 2 mm (s); socket depth 1.1 mm min (t)",
+     "maker"
+    ],
+    [
+     "M4",
+     "Pitch 0.7 mm; head ø8.96 mm theoretical max, 7.53 actual min; head height 2.48 mm max; hex key 2.5 mm; socket depth 1.5 mm min",
+     "maker"
+    ],
+    [
+     "M5",
+     "Pitch 0.8 mm; head ø11.2 mm theoretical max, 9.43 actual min; head height 3.1 mm max; hex key 3 mm; socket depth 1.9 mm min",
+     "maker"
+    ],
+    [
+     "M6",
+     "Pitch 1 mm; head ø13.44 mm theoretical max, 11.34 actual min; head height 3.72 mm max; hex key 4 mm; socket depth 2.2 mm min",
+     "maker"
+    ],
+    [
+     "M8",
+     "Pitch 1.25 mm; head ø17.92 mm theoretical max, 15.24 actual min; head height 4.96 mm max; hex key 5 mm; socket depth 3 mm min",
+     "maker"
+    ],
+    [
+     "Shank",
+     "ø3.00 mm max, 2.86 min (ds)",
+     "maker"
+    ],
+    [
+     "Length tolerance, 8 to 10 mm",
+     "±0.29 mm",
+     "maker"
+    ],
+    [
+     "Sizes in the table",
+     "M2 to M20",
+     "maker"
+    ],
+    [
+     "Which standard it replaced",
+     "DIN 7991, as the specification says",
+     "maker"
+    ],
+    [
+     "The ISO text itself",
+     "not read; the supplier's table does not state its edition",
+     "verify"
+    ]
+   ],
+   "drawing": {
+    "type": "countersunk",
+    "w": 6.72,
+    "d": 8.0,
+    "h": 1.86,
+    "len": 8.0,
+    "dia": 3.0,
+    "pitch": 0.5,
+    "socket": 2.0,
+    "socket_t": 1.1,
+    "pins": 0,
+    "label": "M3 x 8",
+    "w_label": "dk 6.72 theor. max",
+    "alt_w": 6.0,
+    "alt_h": 1.7,
+    "alt_label": "DIN 7991: dk 6 max",
+    "alt_h_label": "DIN 1.7",
+    "alt_key": "Dashed in the head: the DIN 7991 head, dk 6, k 1.7",
+    "note": "Thread and socket are indicative; the dashed outline is the DIN 7991 head, from its own table."
+   },
+   "compare": {
+    "title": "ISO 10642 vs DIN 7991",
+    "sub": "The two tables side by side for the M3 size Elin uses, in millimetres. Each column from its own source.",
+    "cols": [
+     "M3",
+     "ISO 10642",
+     "DIN 7991",
+     "What it means"
+    ],
+    "rows": [
+     [
+      "Head diameter (dk)",
+      "6.72 theor. max · 5.54 actual min",
+      "6 max · 5.7 min",
+      "ISO gives a sharp theoretical edge and a real minimum; DIN gives one head size."
+     ],
+     [
+      "Head height (k)",
+      "1.86 max",
+      "1.7 max",
+      "A DIN screw sits a little deeper in an ISO countersink."
+     ],
+     [
+      "Socket depth (t)",
+      "1.1 min",
+      "0.95 min · 1.2 max",
+      "About the same grip for the key."
+     ],
+     [
+      "Hex key (s)",
+      "2 mm",
+      "2 mm",
+      "The same key."
+     ]
+    ],
+    "sources": [
+     [
+      "ISO 10642",
+      "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf",
+      "Westfield Fasteners specification",
+      "2026-12-23"
+     ],
+     [
+      "DIN 7991",
+      "https://www.fasteners.eu/standards/ISO/10642/",
+      "fasteners.eu table",
+      "2026-12-23"
+     ]
+    ]
+   },
+   "codes": [
+    [
+     "ISO 10642 M3 x 8",
+     "9 in Elin's head: face carrier"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.M6",
+     "Face carrier, M3 x 8",
+     9,
+     "/robots/elin/head/#fasteners"
+    ]
+   ],
+   "job": "Nine screws hold the face carrier, the hard insert 2 mm under the silicone skin. A countersunk head ends flush with the surface, so no screw head presses into the skin from below.",
+   "url": "/parts/countersunk-10642/",
+   "short": "ISO 10642",
+   "pic": "countersunk-10642.webp",
+   "lit": [
+    "S01.M6"
+   ],
+   "spots": [
+    [
+     "S01.M6",
+     66.7,
+     24.9
+    ],
+    [
+     "S01.M6",
+     51.7,
+     33.1
+    ],
+    [
+     "S01.M6",
+     46.4,
+     55.9
+    ],
+    [
+     "S01.M6",
+     46.5,
+     42.9
+    ],
+    [
+     "S01.M6",
+     57.2,
+     26.0
+    ],
+    [
+     "S01.M6",
+     74.1,
+     33.4
+    ],
+    [
+     "S01.M6",
+     74.0,
+     42.5
+    ],
+    [
+     "S01.M6",
+     72.5,
+     54.9
+    ]
+   ],
+   "modelled": 1,
+   "count": 9,
+   "groups": [
+    [
+     "M",
+     "Fasteners",
+     "fasteners"
+    ]
+   ],
+   "inside": [
+    [
+     "Head",
+     "Cone that ends flush",
+     "maker"
+    ],
+    [
+     "Socket",
+     "Hexagon, 2 mm key",
+     "maker"
+    ],
+    [
+     "Thread",
+     "Metric coarse, M3 x 8 in Elin",
+     "maker"
+    ],
+    [
+     "Class and finish",
+     "Not chosen yet for this screw",
+     "design"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "sink",
+     "t": "How wide do I cut the countersink?",
+     "in": [
+      {
+       "k": "d",
+       "l": "Size",
+       "opts": [
+        [
+         "M3",
+         "6.72,5.54,1.86"
+        ],
+        [
+         "M4",
+         "8.96,7.53,2.48"
+        ],
+        [
+         "M5",
+         "11.2,9.43,3.1"
+        ],
+        [
+         "M6",
+         "13.44,11.34,3.72"
+        ],
+        [
+         "M8",
+         "17.92,15.24,4.96"
+        ]
+       ],
+       "v": "6.72,5.54,1.86"
+      },
+      {
+       "k": "e",
+       "l": "Head below the surface",
+       "min": 0,
+       "max": 1,
+       "step": 0.1,
+       "v": 0.1,
+       "u": "mm"
+      }
+     ],
+     "big": "6.92",
+     "unit": "mm across at the surface",
+     "say": "A 90° cone gets 2 mm wider for every 1 mm of depth.",
+     "rows": [
+      [
+       "Head, theoretical sharp edge",
+       "6.72 mm max"
+      ],
+      [
+       "Head as made",
+       "5.54 mm at least"
+      ],
+      [
+       "Depth the head takes",
+       "1.96 mm"
+      ]
+     ]
+    },
+    {
+     "id": "din",
+     "t": "What if the screw is a DIN 7991?",
+     "in": [
+      {
+       "k": "d",
+       "l": "Size",
+       "opts": [
+        [
+         "M3",
+         "6.72,6"
+        ],
+        [
+         "M4",
+         "8.96,8"
+        ],
+        [
+         "M5",
+         "11.2,10"
+        ],
+        [
+         "M6",
+         "13.44,12"
+        ],
+        [
+         "M8",
+         "17.92,16"
+        ]
+       ],
+       "v": "6.72,6"
+      }
+     ],
+     "big": "0.36",
+     "unit": "mm below the surface",
+     "say": "The smaller DIN head slides down the 90° cone until it touches, so it ends lower in a hole cut for ISO 10642.",
+     "rows": [
+      [
+       "ISO 10642 head",
+       "6.72 mm, theoretical max"
+      ],
+      [
+       "DIN 7991 head",
+       "6 mm max"
+      ]
+     ]
+    }
+   ],
+   "where": "9 in Elin's head, 6.0 g in our model.",
+   "faq": [
+    {
+     "q": "Does a DIN 7991 screw fit a hole made for ISO 10642?",
+     "a": "Yes: same thread, same 2 mm key for M3, same 90° cone. The DIN head is smaller, 6 mm against 6.72 mm across, so in M3 it ends 0.36 mm below the surface."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From Westfield Fasteners, product specification with a table according to ISO 10642, read on 21 Dec 2026. 9 of the 10 values come from the standard's table; the other one is marked as our design or still to verify."
+    },
+    {
+     "q": "Can I buy the ISO 10642 here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the dimension table is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
+  },
+  {
+   "slug": "washer-7089",
+   "mpn": "ISO 7089",
+   "maker": "ISO standard",
+   "maker_short": "ISO",
+   "standard": true,
+   "kind": "Plain washer, form A",
+   "family": "Metric plain washers",
+   "title": "ISO 7089 washer dimensions: M3 plain washer, DIN 125 equivalent",
+   "description": "ISO 7089 washer dimensions for M3: hole 3.2 mm, outside 7 mm, 0.5 mm thick, 0.119 kg per 1000, from a DIN 125 table. Twenty in Elin's head.",
+   "lede": "The plain flat washer under an M3 screw head or nut. Elin's head uses 20. For M3 it is 7 mm across with a 3.2 mm hole and about 0.5 mm thick, and a thousand of them weigh 0.119 kg.",
+   "kpis": [
+    [
+     "20",
+     "in Elin's head, M3"
+    ],
+    [
+     "7 mm",
+     "outside diameter, M3, max"
+    ],
+    [
+     "0.5 mm",
+     "thick, M3: 0.45 to 0.55"
+    ]
+   ],
+   "source_name": "fasteners.eu, dimension table according to DIN 125, on its ISO 7089 page",
+   "source_url": "https://www.fasteners.eu/standards/ISO/7089/",
+   "checked": "2026-12-23",
+   "facts": [
+    [
+     "M3 (size 3.2)",
+     "Hole 3.2 to 3.38 mm (d1); outside 6.64 to 7 mm (d2); thickness 0.45 to 0.55 mm (h)",
+     "maker"
+    ],
+    [
+     "M2.5",
+     "Hole 2.7 to 2.84 mm; outside 5.7 to 6 mm; thickness 0.45 to 0.55 mm; 0.088 kg per 1,000",
+     "maker"
+    ],
+    [
+     "M4",
+     "Hole 4.3 to 4.48 mm; outside 8.64 to 9 mm; thickness 0.7 to 0.9 mm; 0.308 kg per 1,000",
+     "maker"
+    ],
+    [
+     "M5",
+     "Hole 5.3 to 5.48 mm; outside 9.64 to 10 mm; thickness 0.9 to 1.1 mm; 0.443 kg per 1,000",
+     "maker"
+    ],
+    [
+     "M6",
+     "Hole 6.4 to 6.62 mm; outside 11.57 to 12 mm; thickness 1.4 to 1.8 mm; 1.02 kg per 1,000",
+     "maker"
+    ],
+    [
+     "M8",
+     "Hole 8.4 to 8.62 mm; outside 15.57 to 16 mm; thickness 1.4 to 1.8 mm; 1.83 kg per 1,000",
+     "maker"
+    ],
+    [
+     "Weight",
+     "0.119 kg per 1,000 pieces, M3",
+     "maker"
+    ],
+    [
+     "Equivalent norms",
+     "DIN 125 A, as the page lists; its table follows DIN 125",
+     "maker"
+    ],
+    [
+     "Materials",
+     "steel 140 HV, 200 HV and 300 HV; stainless A2 and A4; polyamide; brass; aluminium",
+     "maker"
+    ],
+    [
+     "The ISO text itself",
+     "not read; the table above follows DIN 125",
+     "verify"
+    ]
+   ],
+   "drawing": {
+    "type": "washer",
+    "w": 7.0,
+    "d": 7.0,
+    "h": 0.5,
+    "bore": 3.2,
+    "pins": 0,
+    "label": "M3",
+    "note": "Drawn with the largest outside diameter and the smallest hole in the table, 0.5 mm thick."
+   },
+   "codes": [
+    [
+     "ISO 7089 M3",
+     "20 in Elin's head"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.M8",
+     "Under M3 screw heads and nuts",
+     20,
+     "/robots/elin/head/#fasteners"
+    ]
+   ],
+   "job": "Twenty washers spread the load of M3 screws and nuts on the printed and aluminium parts. Their mass in the parts list, 2.38 g for twenty, is 0.119 g each: the same as the table's 0.119 kg per 1,000.",
+   "url": "/parts/washer-7089/",
+   "short": "ISO 7089",
+   "pic": "washer-7089.webp",
+   "lit": [
+    "S01.M8"
+   ],
+   "spots": [],
+   "modelled": 1,
+   "count": 20,
+   "groups": [
+    [
+     "M",
+     "Fasteners",
+     "fasteners"
+    ]
+   ],
+   "inside": [
+    [
+     "Body",
+     "One flat ring",
+     "maker"
+    ],
+    [
+     "Hole",
+     "3.2 mm for an M3 screw",
+     "maker"
+    ],
+    [
+     "Material",
+     "Not chosen yet for Elin",
+     "design"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "press",
+     "t": "How much does it ease the pressure?",
+     "in": [
+      {
+       "k": "d",
+       "l": "Size",
+       "opts": [
+        [
+         "M3",
+         "3.2,7,5.5"
+        ],
+        [
+         "M4",
+         "4.3,9,7"
+        ],
+        [
+         "M5",
+         "5.3,10,8.5"
+        ],
+        [
+         "M6",
+         "6.4,12,10"
+        ]
+       ],
+       "v": "3.2,7,5.5"
+      },
+      {
+       "k": "F",
+       "l": "Clamp force",
+       "min": 100,
+       "max": 4000,
+       "step": 50,
+       "v": 1000,
+       "u": "N"
+      }
+     ],
+     "big": "32.8",
+     "unit": "MPa under the washer",
+     "share": 0.5162538699690402,
+     "rule": 1,
+     "say": "Under the bare head it would be 63.6 MPa. The bar shows how much of the washer the head alone covers.",
+     "rows": [
+      [
+       "Area with the washer",
+       "30.4 mm²"
+      ],
+      [
+       "Area under a socket head",
+       "15.7 mm²"
+      ],
+      [
+       "Assumes",
+       "the washer stays flat, same hole in both cases"
+      ]
+     ]
+    },
+    {
+     "id": "mass",
+     "t": "What do my washers weigh?",
+     "in": [
+      {
+       "k": "d",
+       "l": "Size",
+       "opts": [
+        [
+         "M2.5",
+         0.088
+        ],
+        [
+         "M3",
+         0.119
+        ],
+        [
+         "M4",
+         0.308
+        ],
+        [
+         "M5",
+         0.443
+        ],
+        [
+         "M6",
+         1.02
+        ],
+        [
+         "M8",
+         1.83
+        ]
+       ],
+       "v": 0.119
+      },
+      {
+       "k": "n",
+       "l": "Washers",
+       "min": 1,
+       "max": 1000,
+       "step": 1,
+       "v": 20,
+       "u": ""
+      }
+     ],
+     "big": "2.38",
+     "unit": "g in all",
+     "say": "Elin’s head holds twenty M3 washers, 2.38 g together.",
+     "rows": [
+      [
+       "One washer",
+       "0.119 g"
+      ]
+     ]
+    }
+   ],
+   "where": "20 in Elin's head, 2.4 g in our model.",
+   "faq": [
+    {
+     "q": "Is an ISO 7089 washer the same as DIN 125?",
+     "a": "The source page lists DIN 125 A as the equivalent, and its size table follows DIN 125. For M3 that means a 3.2 mm hole, 7 mm across and about 0.5 mm thick."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From fasteners.eu, dimension table according to DIN 125, on its ISO 7089 page, read on 23 Dec 2026. 9 of the 10 values come from the standard's table; the other one is marked as our design or still to verify."
+    },
+    {
+     "q": "Can I buy the ISO 7089 here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the dimension table is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
+  },
+  {
+   "slug": "hex-nut-4032",
+   "mpn": "ISO 4032",
+   "maker": "ISO standard",
+   "maker_short": "ISO",
+   "standard": true,
+   "kind": "Hexagon nut",
+   "family": "Metric hexagon nuts",
+   "title": "ISO 4032 hex nut dimensions: M3 nut, DIN 934 equivalent",
+   "description": "ISO 4032 hex nut dimensions for M3: 5.5 mm across flats, 2.4 mm high, 6.01 mm across corners, from a table according to EN ISO 4032. Nine in Elin's head.",
+   "lede": "The regular hexagon nut. Elin's head uses nine M3 nuts. For M3 it is 5.5 mm across the flats and 2.4 mm high.",
+   "kpis": [
+    [
+     "9",
+     "in Elin's head, M3"
+    ],
+    [
+     "5.5 mm",
+     "across flats, M3, max"
+    ],
+    [
+     "2.4 mm",
+     "height, M3, max"
+    ]
+   ],
+   "source_name": "fasteners.eu, dimension table according to EN ISO 4032",
+   "source_url": "https://www.fasteners.eu/standards/ISO/4032/",
+   "checked": "2026-12-23",
+   "facts": [
+    [
+     "M3",
+     "Pitch 0.5 mm; across flats 5.5 mm max, 5.32 min (s); height 2.4 mm max, 2.15 min (m); across corners 6.01 mm min (e); bearing face 4.6 mm min (dw)",
+     "maker"
+    ],
+    [
+     "M2",
+     "Pitch 0.4 mm; across flats 4 mm max; height 1.6 mm max; across corners 4.32 mm min",
+     "maker"
+    ],
+    [
+     "M2.5",
+     "Pitch 0.45 mm; across flats 5 mm max; height 2 mm max; across corners 5.45 mm min",
+     "maker"
+    ],
+    [
+     "M4",
+     "Pitch 0.7 mm; across flats 7 mm max; height 3.2 mm max; across corners 7.66 mm min",
+     "maker"
+    ],
+    [
+     "M5",
+     "Pitch 0.8 mm; across flats 8 mm max; height 4.7 mm max; across corners 8.79 mm min",
+     "maker"
+    ],
+    [
+     "M6",
+     "Pitch 1 mm; across flats 10 mm max; height 5.2 mm max; across corners 11.05 mm min",
+     "maker"
+    ],
+    [
+     "M8",
+     "Pitch 1.25 mm; across flats 13 mm max; height 6.8 mm max; across corners 14.38 mm min",
+     "maker"
+    ],
+    [
+     "Equivalent norms",
+     "DIN 934, as the page lists",
+     "maker"
+    ],
+    [
+     "Materials",
+     "steel property classes 6, 8, 10 and 12; stainless A2 and A4; polyamide; brass; copper; aluminium",
+     "maker"
+    ],
+    [
+     "Thread tolerance",
+     "6H",
+     "maker"
+    ],
+    [
+     "Edition",
+     "not stated in the table; the current ISO edition was not read",
+     "verify"
+    ]
+   ],
+   "drawing": {
+    "type": "nut",
+    "w": 6.01,
+    "d": 5.5,
+    "h": 2.4,
+    "dia": 3.0,
+    "pins": 0,
+    "label": "M3",
+    "note": "Corners drawn sharp, so they reach 6.35 mm; the table gives 6.01 mm minimum for the rounded corners. Thread and chamfers are left out."
+   },
+   "codes": [
+    [
+     "ISO 4032 M3",
+     "9 in Elin's head"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.M9",
+     "M3 nuts",
+     9,
+     "/robots/elin/head/#fasteners"
+    ]
+   ],
+   "job": "Nine nuts take M3 screws where a part has no threaded insert. Each weighs 0.36 g in the parts list, 3.24 g for nine.",
+   "url": "/parts/hex-nut-4032/",
+   "short": "ISO 4032",
+   "pic": "hex-nut-4032.webp",
+   "lit": [
+    "S01.M9"
+   ],
+   "spots": [
+    [
+     "S01.M9",
+     66.4,
+     56.0
+    ],
+    [
+     "S01.M9",
+     39.6,
+     48.3
+    ],
+    [
+     "S01.M9",
+     40.7,
+     54.0
+    ],
+    [
+     "S01.M9",
+     41.9,
+     58.0
+    ],
+    [
+     "S01.M9",
+     47.8,
+     57.8
+    ],
+    [
+     "S01.M9",
+     53.8,
+     57.5
+    ],
+    [
+     "S01.M9",
+     59.6,
+     57.2
+    ],
+    [
+     "S01.M9",
+     68.4,
+     49.3
+    ]
+   ],
+   "modelled": 1,
+   "count": 9,
+   "groups": [
+    [
+     "M",
+     "Fasteners",
+     "fasteners"
+    ]
+   ],
+   "inside": [
+    [
+     "Six flats",
+     "5.5 mm across",
+     "maker"
+    ],
+    [
+     "Thread",
+     "Metric coarse, tolerance 6H",
+     "maker"
+    ],
+    [
+     "Bearing face",
+     "At least 4.6 mm across",
+     "maker"
+    ],
+    [
+     "Class and finish",
+     "Not chosen yet for this nut",
+     "design"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "len",
+     "t": "How long a screw do I need?",
+     "in": [
+      {
+       "k": "d",
+       "l": "Size",
+       "opts": [
+        [
+         "M2.5",
+         "2,0.45,0.5"
+        ],
+        [
+         "M3",
+         "2.4,0.5,0.5"
+        ],
+        [
+         "M4",
+         "3.2,0.7,0.8"
+        ],
+        [
+         "M5",
+         "4.7,0.8,1"
+        ],
+        [
+         "M6",
+         "5.2,1,1.6"
+        ]
+       ],
+       "v": "2.4,0.5,0.5"
+      },
+      {
+       "k": "t",
+       "l": "Parts to clamp",
+       "min": 1,
+       "max": 15,
+       "step": 0.5,
+       "v": 5,
+       "u": "mm"
+      },
+      {
+       "k": "w",
+       "l": "Washers",
+       "opts": [
+        [
+         "None",
+         0
+        ],
+        [
+         "One",
+         1
+        ],
+        [
+         "Two",
+         2
+        ]
+       ],
+       "v": 1
+      }
+     ],
+     "big": "10",
+     "unit": "mm, the next listed length",
+     "say": "The stack asks for 8.9 mm, with two turns of thread showing past the nut.",
+     "rows": [
+      [
+       "Nut",
+       "2.4 mm high"
+      ],
+      [
+       "Washers",
+       "0.5 mm"
+      ],
+      [
+       "Two turns of thread",
+       "1 mm"
+      ],
+      [
+       "Lengths from",
+       "the ISO 4762 table"
+      ]
+     ]
+    },
+    {
+     "id": "room",
+     "t": "Which spanner, and how much room?",
+     "in": [
+      {
+       "k": "d",
+       "l": "Size",
+       "opts": [
+        [
+         "M2",
+         "4,4.32"
+        ],
+        [
+         "M2.5",
+         "5,5.45"
+        ],
+        [
+         "M3",
+         "5.5,6.01"
+        ],
+        [
+         "M4",
+         "7,7.66"
+        ],
+        [
+         "M5",
+         "8,8.79"
+        ],
+        [
+         "M6",
+         "10,11.05"
+        ],
+        [
+         "M8",
+         "13,14.38"
+        ]
+       ],
+       "v": "5.5,6.01"
+      }
+     ],
+     "big": "5.5",
+     "unit": "mm spanner",
+     "say": "The nut turns inside a circle of 6.4 mm at most. Leave more for the wall of a socket.",
+     "rows": [
+      [
+       "Across corners",
+       "6.01 mm at least"
+      ]
+     ]
+    }
+   ],
+   "where": "9 in Elin's head, 3.2 g in our model.",
+   "faq": [
+    {
+     "q": "Which spanner fits an M3 nut?",
+     "a": "5.5 mm. An ISO 4032 M3 nut measures 5.5 mm across the flats at most and 2.4 mm high. Turning, it needs a circle of about 6.4 mm."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From fasteners.eu, dimension table according to EN ISO 4032, read on 23 Dec 2026. 10 of the 11 values come from the standard's table; the other one is marked as our design or still to verify."
+    },
+    {
+     "q": "Can I buy the ISO 4032 here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the dimension table is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
+  },
+  {
+   "slug": "dowel-pin-8734",
+   "mpn": "ISO 8734",
+   "maker": "ISO standard",
+   "maker_short": "ISO",
+   "standard": true,
+   "kind": "Dowel pin, hardened steel",
+   "family": "Metric dowel pins",
+   "title": "ISO 8734 dowel pin: 3 m6 x 10 dimensions, material, DIN 6325",
+   "description": "ISO 8734 dowel pin 3 m6 x 10: 3 mm across, 10 mm long, 0.5 mm chamfer, hardened steel 550 to 650 HV30. DIN 6325 equivalent. Six in Elin's head.",
+   "lede": "A hardened steel pin that puts two parts back in the same place every time. Elin's head uses six, 3 mm across and 10 mm long, in its structure.",
+   "kpis": [
+    [
+     "6",
+     "in Elin's head, 3 x 10"
+    ],
+    [
+     "3 mm",
+     "diameter, tolerance class m6"
+    ],
+    [
+     "10 mm",
+     "length, 9.75 to 10.25"
+    ]
+   ],
+   "source_name": "fasteners.eu, dimension table according to ISO 8734",
+   "source_url": "https://www.fasteners.eu/standards/ISO/8734/",
+   "checked": "2026-12-23",
+   "facts": [
+    [
+     "3 m6",
+     "Diameter 3 mm, tolerance class m6; chamfer 0.5 mm (c)",
+     "maker"
+    ],
+    [
+     "Length",
+     "10 mm is a listed length for 3 mm pins: 9.75 to 10.25 mm",
+     "maker"
+    ],
+    [
+     "Material",
+     "steel, 550 to 650 HV30",
+     "maker"
+    ],
+    [
+     "Equivalent norms",
+     "DIN 6325, as the page lists",
+     "maker"
+    ],
+    [
+     "m6 in micrometres",
+     "+2 to +8 µm on 3 mm pins, as McMaster-Carr states for its ISO 8734 pins; ISO 286 itself not read",
+     "verify"
+    ],
+    [
+     "Chamfer on other sizes",
+     "0.35 mm on 2 mm pins, 0.4 on 2.5, 0.63 on 4, 0.8 on 5 and 1.2 on 6",
+     "maker"
+    ],
+    [
+     "Lengths for 3 mm pins",
+     "8 to 30 mm in steps of 2 mm",
+     "maker"
+    ]
+   ],
+   "drawing": {
+    "type": "pin",
+    "w": 3.0,
+    "d": 10.0,
+    "h": null,
+    "len": 10.0,
+    "dia": 3.0,
+    "chamfer": 0.5,
+    "pins": 0,
+    "label": "3 m6 x 10",
+    "w_label": "3 m6",
+    "note": "Both ends drawn with the 0.5 mm chamfer; the end shapes are simplified."
+   },
+   "codes": [
+    [
+     "ISO 8734 3 m6 x 10",
+     "6 in Elin's head"
+    ]
+   ],
+   "used": [
+    [
+     "Elin",
+     "S01.A6",
+     "Locating pins in the structure",
+     6,
+     "/robots/elin/head/#structure"
+    ]
+   ],
+   "job": "Six pins sit in the structure of the head, with the frame plates, shells and face carrier. A pin like this fixes where two parts meet, so they line up the same way each time the head is opened and closed. The 3D model places them; the parts list does not yet say which joint each one serves.",
+   "url": "/parts/dowel-pin-8734/",
+   "short": "ISO 8734",
+   "pic": "dowel-pin-8734.webp",
+   "lit": [
+    "S01.A6"
+   ],
+   "spots": [
+    [
+     "S01.A6",
+     45.7,
+     12.8
+    ],
+    [
+     "S01.A6",
+     29.5,
+     33.5
+    ],
+    [
+     "S01.A6",
+     62.5,
+     13.2
+    ],
+    [
+     "S01.A6",
+     37.3,
+     52.1
+    ],
+    [
+     "S01.A6",
+     61.1,
+     51.5
+    ],
+    [
+     "S01.A6",
+     68.1,
+     33.4
+    ]
+   ],
+   "modelled": 1,
+   "count": 6,
+   "groups": [
+    [
+     "A",
+     "Structure and shells",
+     "structure"
+    ]
+   ],
+   "inside": [
+    [
+     "Body",
+     "Hardened steel, 550 to 650 HV30",
+     "maker"
+    ],
+    [
+     "Diameter",
+     "3 mm, tolerance class m6",
+     "maker"
+    ],
+    [
+     "Ends",
+     "0.5 mm chamfer",
+     "maker"
+    ]
+   ],
+   "calc": [
+    {
+     "id": "fit",
+     "t": "Loose or tight in the hole?",
+     "in": [
+      {
+       "k": "h",
+       "l": "Hole, above 3 mm",
+       "min": 0,
+       "max": 10,
+       "step": 1,
+       "v": 8,
+       "u": "µm"
+      },
+      {
+       "k": "p",
+       "l": "Pin, above 3 mm",
+       "min": 2,
+       "max": 8,
+       "step": 1,
+       "v": 4,
+       "u": "µm"
+      }
+     ],
+     "big": "4",
+     "unit": "µm loose",
+     "say": "The pin slides in by hand, and the parts can shift by this much.",
+     "rows": [
+      [
+       "Range for an m6 pin in an H7 hole",
+       "8 µm tight to 8 µm loose"
+      ],
+      [
+       "Pin limits",
+       "+2 to +8 µm, McMaster-Carr, 3 mm pins"
+      ],
+      [
+       "Hole limits",
+       "0 to +10 µm, H7 up to 3 mm"
+      ]
+     ]
+    },
+    {
+     "id": "turn",
+     "t": "How far can two pins let a part turn?",
+     "in": [
+      {
+       "k": "c",
+       "l": "Gap around each pin",
+       "min": 0,
+       "max": 100,
+       "step": 1,
+       "v": 8,
+       "u": "µm"
+      },
+      {
+       "k": "L",
+       "l": "Distance between the pins",
+       "min": 5,
+       "max": 150,
+       "step": 1,
+       "v": 40,
+       "u": "mm"
+      },
+      {
+       "k": "r",
+       "l": "Distance to the far edge",
+       "min": 10,
+       "max": 300,
+       "step": 5,
+       "v": 100,
+       "u": "mm"
+      }
+     ],
+     "big": "20",
+     "unit": "µm of movement at the far edge",
+     "say": "Put the pins further apart and the same gap matters less.",
+     "rows": [
+      [
+       "The part can turn by",
+       "0.0115°"
+      ],
+      [
+       "Basis",
+       "two pins, each free to move half its gap to either side"
+      ]
+     ]
+    }
+   ],
+   "where": "6 in Elin's head, 3.3 g in our model.",
+   "faq": [
+    {
+     "q": "What does 3 m6 x 10 mean on a dowel pin?",
+     "a": "3 mm in diameter, made to tolerance class m6, and 10 mm long. McMaster-Carr states m6 on its 3 mm pins as 2 to 8 thousandths of a millimetre above 3 mm, so the pin sits snugly in a reamed 3 mm hole."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From fasteners.eu, dimension table according to ISO 8734, read on 23 Dec 2026. 6 of the 7 values come from the standard's table; the other one is marked as our design or still to verify."
+    },
+    {
+     "q": "Can I buy the ISO 8734 here?",
+     "a": "No. RobbottX sells no parts. We map where each part sits in a robot and what it does there. The link to the dimension table is at the top of the page."
+    }
+   ],
+   "rel": null,
+   "urdf": null
   }
  ],
  "robots": [
@@ -7424,7 +9053,7 @@
    ],
    "qty": 6,
    "truth": "maker",
-   "page": "",
+   "page": "dowel-pin-8734",
    "group": "A",
    "anchor": "structure"
   },
@@ -7756,7 +9385,7 @@
    ],
    "qty": 21,
    "truth": "maker",
-   "page": "",
+   "page": "button-screw-7380",
    "group": "M",
    "anchor": "fasteners"
   },
@@ -7768,7 +9397,7 @@
    ],
    "qty": 9,
    "truth": "maker",
-   "page": "",
+   "page": "countersunk-10642",
    "group": "M",
    "anchor": "fasteners"
   },
@@ -7792,7 +9421,7 @@
    ],
    "qty": 20,
    "truth": "maker",
-   "page": "",
+   "page": "washer-7089",
    "group": "M",
    "anchor": "fasteners"
   },
@@ -7804,7 +9433,7 @@
    ],
    "qty": 9,
    "truth": "maker",
-   "page": "",
+   "page": "hex-nut-4032",
    "group": "M",
    "anchor": "fasteners"
   },

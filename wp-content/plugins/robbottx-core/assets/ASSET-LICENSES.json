@@ -1,5 +1,5 @@
 {
-  "version": "0.2.24",
+  "version": "0.2.25",
   "assets": [
     {
       "path": "assets/flagship-concept-v1.png",
@@ -262,8 +262,8 @@
       "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
       "license": "GPL-2.0-or-later",
       "public_revision": "catalog-r2-parts-iso-4762",
-      "bytes": 10462,
-      "sha256": "26b2abcb515e942f1e9c7805818b5a2f7eaf5eb0ad22463a4988428766a57e19"
+      "bytes": 14674,
+      "sha256": "5580da09110f0bd9d30247bb4fd501918dedd0e0fcd6ed21dd47fbdef1f4d2ed"
     },
     {
       "path": "assets/catalog/parts/max98357a.webp",
@@ -1312,6 +1312,46 @@
       "public_revision": "catalog-r2-img-og-watch-tavor-1200",
       "bytes": 74141,
       "sha256": "b761604513f6ba51d20ef21e46365aba91298c253c85960f0b77514dee35dcdc"
+    },
+    {
+      "path": "assets/catalog/parts/button-screw-7380.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-button-screw-7380",
+      "bytes": 16760,
+      "sha256": "2dd4dc732201e28531ddf2221d56014f8fa50ce9e9322d1c3ee96c1137025e61"
+    },
+    {
+      "path": "assets/catalog/parts/countersunk-10642.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-countersunk-10642",
+      "bytes": 17852,
+      "sha256": "b56f75924d23b796514ac102c1050e2b3b469a3299d08373cd118bdfd8c877ab"
+    },
+    {
+      "path": "assets/catalog/parts/dowel-pin-8734.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-dowel-pin-8734",
+      "bytes": 9920,
+      "sha256": "a3316d3c6f396a40a834862c8d4e50135a5712de22b3598af594849a76fa5a86"
+    },
+    {
+      "path": "assets/catalog/parts/hex-nut-4032.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-hex-nut-4032",
+      "bytes": 18436,
+      "sha256": "ae2149dd1d2f4c6b637d1ccf5cdd9197bf808ad6de646f94e7b90228c24b2769"
+    },
+    {
+      "path": "assets/catalog/parts/washer-7089.webp",
+      "source": "Our own render of one part from the RobbottX head model; not a photograph of the maker's product",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-parts-washer-7089",
+      "bytes": 18330,
+      "sha256": "4d92b5c33e6817fe93ee4ece6620c6f5a0d8d4bb96591f4a029db6915a7c4c41"
     }
   ],
   "note": "The interactive system geometry, interface code, catalog pictures and concept artwork are original RobbottX release assets. No third-party robot model, CAD file, external font, or runtime library is included in the package. Catalog pages load IBM Plex fonts from Google Fonts and the three.js library from jsDelivr when they are viewed; the 3D model files are served from the site's uploads folder."

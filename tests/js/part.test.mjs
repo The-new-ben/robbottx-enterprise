@@ -11,7 +11,7 @@ const catalog = await readJson(path.join(pluginRoot, 'resources', 'catalog', 'ca
 const part = (slug) => catalog.parts.find((item) => item.slug === slug);
 
 test('Part pages: each has the robot, its picture, calculators, a source and three answers', async () => {
-  assert.equal(catalog.parts.length, 19);
+  assert.equal(catalog.parts.length, 24);
   for (const item of catalog.parts) {
     assert.ok(item.lit.length > 0, `${item.slug} lights nothing in the head`);
     for (const id of item.lit) {
@@ -59,6 +59,21 @@ test('Part pages: calculator results match the sums worked by hand', () => {
   assert.equal(first('ecoflex-00-30'), Math.round(600 * 0.2 * 1.07));
   // ISO 4762 M3 class 12.9: 0.2 x 0.75 x 970 MPa x 5.03 mm2 x 3 mm
   assert.equal(first('iso-4762'), Number((0.2 * 0.75 * 970 * 5.03 * 3 / 1000).toFixed(1)));
+  // Button head M3: 3 - 1.65 mm lower than a socket head; an M3 x 6 through 2 mm leaves 4 mm, 8 turns of 0.5 mm
+  assert.equal(first('button-screw-7380'), 1.35);
+  assert.equal(first('button-screw-7380', 1), 8);
+  // Countersink for M3, head 0.1 mm under the surface: 6.72 + 2 x 0.1; a DIN 7991 head sits (6.72 - 6) / 2 lower
+  assert.equal(first('countersunk-10642'), 6.92);
+  assert.equal(first('countersunk-10642', 1), 0.36);
+  // Washer M3: 1000 N over a ring of 7 mm with a 3.2 mm hole; twenty at 0.119 g
+  assert.equal(first('washer-7089'), Number((1000 / (Math.PI / 4 * (49 - 10.24))).toFixed(1)));
+  assert.equal(first('washer-7089', 1), 2.38);
+  // Nut M3: 5 + 0.5 + 2.4 + 1 = 8.9 mm, so the next listed length is 10
+  assert.equal(first('hex-nut-4032'), 10);
+  assert.equal(first('hex-nut-4032', 1), 5.5);
+  // Pin: hole +8, pin +4 micrometres; 8 micrometres over 40 mm, 100 mm away
+  assert.equal(first('dowel-pin-8734'), 4);
+  assert.equal(first('dowel-pin-8734', 1), 20);
 });
 
 test('Part pages: no offer markup, no talk of tools or searching, and light pictures', async () => {

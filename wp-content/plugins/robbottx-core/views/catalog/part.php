@@ -132,7 +132,7 @@ $rbtxPicked = (array) ($rbtxPart['groups'] ?? array());
       <?php endforeach; ?>
     </div>
     <?php endif; ?>
-    <p class="rbtx-where"><?php echo View::e((string) ($rbtxPart['where'] ?? '') . (($rbtxPart['spots'] ?? array()) === array() ? '' : (count((array) $rbtxPart['spots']) === 1 ? ' The ring marks its place.' : ' The rings mark their places.'))); ?><span class="rbtx-need-js"> Drag across Elin's face to see the machine inside.</span></p>
+    <p class="rbtx-where"><?php echo View::e((string) ($rbtxPart['where'] ?? '') . (($rbtxPart['spots'] ?? array()) === array() ? '' : (count((array) $rbtxPart['spots']) === 1 ? ' The ring marks its place.' : (count((array) $rbtxPart['spots']) < (int) $rbtxPart['count'] ? ' Each ring marks one or more of them.' : ' The rings mark their places.')))); ?><span class="rbtx-need-js"> Drag across Elin's face to see the machine inside.</span></p>
   </div>
 </section>
 

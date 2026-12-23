@@ -211,6 +211,108 @@
         }
       }
     ],
+    'button-screw-7380': [
+      {
+        id: 'height',
+        t: 'How much height does it save?',
+        in: [O('d', 'Size', [['M3', '3,1.65,5.7,2,5.5,2.5'], ['M4', '4,2.2,7.6,2.5,7,3'], ['M5', '5,2.75,9.5,3,8.5,4'], ['M6', '6,3.3,10.5,4,10,5'], ['M8', '8,4.4,14,5,13,6']], '3,1.65,5.7,2,5.5,2.5')],
+        run: (i) => {
+          const [d, k, dk, s, dk2, s2] = String(i.d).split(',').map(Number);
+          return { big: f(d - k), unit: 'mm lower than a socket head', share: k / d, rule: 1, say: 'The bar is the button head, ' + f(k) + ' mm high, against a socket head of ' + f(d) + ' mm.', rows: [['Head across', f(dk) + ' mm, socket head ' + f(dk2) + ' mm'], ['Hex key', f(s) + ' mm, socket head ' + f(s2) + ' mm']] };
+        }
+      },
+      {
+        id: 'reach',
+        t: 'Does an M3 reach far enough?',
+        in: [O('L', 'Length under the head', [['6 mm', 6], ['8 mm', 8], ['10 mm', 10], ['12 mm', 12], ['16 mm', 16]], 6), R('t', 'Part it passes through', 0.5, 15, 0.1, 2, 'mm'), O('k', 'Thread is in', [['Steel', 1], ['Aluminium', 1.5]], 1)],
+        run: (i) => {
+          const g = i.L - i.t;
+          const need = 3 * i.k;
+          return { big: g > 0 ? f(g / 0.5, 0) : '0', unit: 'turns of thread in the part below', say: g <= 0 ? 'Too short: the screw ends inside the first part.' : g + 1e-9 >= need ? 'Enough by our rule of ' + f(need, 1) + ' mm for this material.' : 'Short of our rule of ' + f(need, 1) + ' mm for this material. Take a longer screw.', rows: [['Reaches in', f(Math.max(0, g), 1) + ' mm'], ['One turn', '0.5 mm'], ['Our rule', '1 x diameter in steel, 1.5 x in aluminium']] };
+        }
+      }
+    ],
+    'countersunk-10642': [
+      {
+        id: 'sink',
+        t: 'How wide do I cut the countersink?',
+        in: [O('d', 'Size', [['M3', '6.72,5.54,1.86'], ['M4', '8.96,7.53,2.48'], ['M5', '11.2,9.43,3.1'], ['M6', '13.44,11.34,3.72'], ['M8', '17.92,15.24,4.96']], '6.72,5.54,1.86'), R('e', 'Head below the surface', 0, 1, 0.1, 0.1, 'mm')],
+        run: (i) => {
+          const [dk, lo, k] = String(i.d).split(',').map(Number);
+          return { big: f(dk + 2 * i.e), unit: 'mm across at the surface', say: 'A 90° cone gets 2 mm wider for every 1 mm of depth.', rows: [['Head, theoretical sharp edge', f(dk) + ' mm max'], ['Head as made', f(lo) + ' mm at least'], ['Depth the head takes', f(k + i.e) + ' mm']] };
+        }
+      },
+      {
+        id: 'din',
+        t: 'What if the screw is a DIN 7991?',
+        in: [O('d', 'Size', [['M3', '6.72,6'], ['M4', '8.96,8'], ['M5', '11.2,10'], ['M6', '13.44,12'], ['M8', '17.92,16']], '6.72,6')],
+        run: (i) => {
+          const [a, b] = String(i.d).split(',').map(Number);
+          return { big: f((a - b) / 2), unit: 'mm below the surface', say: 'The smaller DIN head slides down the 90° cone until it touches, so it ends lower in a hole cut for ISO 10642.', rows: [['ISO 10642 head', f(a) + ' mm, theoretical max'], ['DIN 7991 head', f(b) + ' mm max']] };
+        }
+      }
+    ],
+    'washer-7089': [
+      {
+        id: 'press',
+        t: 'How much does it ease the pressure?',
+        in: [O('d', 'Size', [['M3', '3.2,7,5.5'], ['M4', '4.3,9,7'], ['M5', '5.3,10,8.5'], ['M6', '6.4,12,10']], '3.2,7,5.5'), R('F', 'Clamp force', 100, 4000, 50, 1000, 'N')],
+        run: (i) => {
+          const [h, o, k] = String(i.d).split(',').map(Number);
+          const A = (Math.PI / 4) * (o * o - h * h);
+          const B = (Math.PI / 4) * (k * k - h * h);
+          return { big: f(i.F / A, 1), unit: 'MPa under the washer', share: B / A, rule: 1, say: 'Under the bare head it would be ' + f(i.F / B, 1) + ' MPa. The bar shows how much of the washer the head alone covers.', rows: [['Area with the washer', f(A, 1) + ' mm²'], ['Area under a socket head', f(B, 1) + ' mm²'], ['Assumes', 'the washer stays flat, same hole in both cases']] };
+        }
+      },
+      {
+        id: 'mass',
+        t: 'What do my washers weigh?',
+        in: [O('d', 'Size', [['M2.5', 0.088], ['M3', 0.119], ['M4', 0.308], ['M5', 0.443], ['M6', 1.02], ['M8', 1.83]], 0.119), R('n', 'Washers', 1, 1000, 1, 20, '')],
+        run: (i) => ({ big: f(i.d * i.n), unit: 'g in all', say: 'Elin’s head holds twenty M3 washers, 2.38 g together.', rows: [['One washer', f(i.d * 1, 3) + ' g']] })
+      }
+    ],
+    'hex-nut-4032': [
+      {
+        id: 'len',
+        t: 'How long a screw do I need?',
+        in: [O('d', 'Size', [['M2.5', '2,0.45,0.5'], ['M3', '2.4,0.5,0.5'], ['M4', '3.2,0.7,0.8'], ['M5', '4.7,0.8,1'], ['M6', '5.2,1,1.6']], '2.4,0.5,0.5'), R('t', 'Parts to clamp', 1, 15, 0.5, 5, 'mm'), O('w', 'Washers', [['None', 0], ['One', 1], ['Two', 2]], 1)],
+        run: (i) => {
+          const [m, p, h] = String(i.d).split(',').map(Number);
+          const sum = i.t * 1 + i.w * h + m + 2 * p;
+          const L = [4, 5, 6, 8, 10, 12, 16, 20, 25, 30, 35].find((x) => x + 1e-9 >= sum);
+          return { big: f(L, 0), unit: 'mm, the next listed length', say: 'The stack asks for ' + f(sum, 1) + ' mm, with two turns of thread showing past the nut.', rows: [['Nut', f(m, 1) + ' mm high'], ['Washers', f(i.w * h, 1) + ' mm'], ['Two turns of thread', f(2 * p, 1) + ' mm'], ['Lengths from', 'the ISO 4762 table']] };
+        }
+      },
+      {
+        id: 'room',
+        t: 'Which spanner, and how much room?',
+        in: [O('d', 'Size', [['M2', '4,4.32'], ['M2.5', '5,5.45'], ['M3', '5.5,6.01'], ['M4', '7,7.66'], ['M5', '8,8.79'], ['M6', '10,11.05'], ['M8', '13,14.38']], '5.5,6.01')],
+        run: (i) => {
+          const [s, e] = String(i.d).split(',').map(Number);
+          return { big: f(s, 1), unit: 'mm spanner', say: 'The nut turns inside a circle of ' + f((2 * s) / Math.sqrt(3), 1) + ' mm at most. Leave more for the wall of a socket.', rows: [['Across corners', f(e) + ' mm at least']] };
+        }
+      }
+    ],
+    'dowel-pin-8734': [
+      {
+        id: 'fit',
+        t: 'Loose or tight in the hole?',
+        in: [R('h', 'Hole, above 3 mm', 0, 10, 1, 8, 'µm'), R('p', 'Pin, above 3 mm', 2, 8, 1, 4, 'µm')],
+        run: (i) => {
+          const c = i.h - i.p;
+          return { big: f(Math.abs(c), 0), unit: c > 0 ? 'µm loose' : c < 0 ? 'µm tight' : 'µm: exactly the same size', say: c > 0 ? 'The pin slides in by hand, and the parts can shift by this much.' : 'The pin has to be pressed in. It holds its place.', rows: [['Range for an m6 pin in an H7 hole', '8 µm tight to 8 µm loose'], ['Pin limits', '+2 to +8 µm, McMaster-Carr, 3 mm pins'], ['Hole limits', '0 to +10 µm, H7 up to 3 mm']] };
+        }
+      },
+      {
+        id: 'turn',
+        t: 'How far can two pins let a part turn?',
+        in: [R('c', 'Gap around each pin', 0, 100, 1, 8, 'µm'), R('L', 'Distance between the pins', 5, 150, 1, 40, 'mm'), R('r', 'Distance to the far edge', 10, 300, 5, 100, 'mm')],
+        run: (i) => {
+          const a = i.c / 1000 / i.L;
+          return { big: f(a * i.r * 1000, 0), unit: 'µm of movement at the far edge', say: 'Put the pins further apart and the same gap matters less.', rows: [['The part can turn by', f(a * 57.2958, 4) + '°'], ['Basis', 'two pins, each free to move half its gap to either side']] };
+        }
+      }
+    ],
     'ecoflex-00-30': [
       {
         id: 'batch',
