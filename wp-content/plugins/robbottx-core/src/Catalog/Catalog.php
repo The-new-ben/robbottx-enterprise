@@ -267,8 +267,7 @@ final class Catalog
     public static function meta(): array
     {
         $route = self::$route ?? array('type' => '', 'slug' => '');
-        $og = 'og-elin-head-1200.jpg';
-        $elin = 'og-elin-1200.jpg';
+        $og = 'og-elin-1200.jpg';
 
         switch ($route['type']) {
             case 'gate':
@@ -276,28 +275,28 @@ final class Catalog
                     'title' => 'RobbottX: humanoid robot parts, mapped part by part',
                     'description' => 'RobbottX maps humanoid robot parts one by one: Elin\'s head in 3D, 521 parts with part numbers, sizes, masses and sources, and a spec page for key chips.',
                     'path' => '/',
-                    'image' => $elin,
+                    'image' => $og,
                 );
             case 'robots':
                 return array(
                     'title' => 'RobbottX humanoid robots: Elin, Tavor and Kaia',
                     'description' => 'Our humanoid robots: Elin, the home humanoid with a 521-part head in 3D; Kaia for elderly care and Tavor for factory work, each planned against real robots.',
                     'path' => '/robots/',
-                    'image' => $elin,
+                    'image' => $og,
                 );
             case 'robot':
                 return array(
                     'title' => 'Elin RB-01 humanoid robot: parts list, diagram and bill of materials',
                     'description' => 'Elin RB-01 humanoid robot: a parts list with part numbers, an exploded 3D diagram, mass by group and a bill of materials with a source on each line.',
                     'path' => '/robots/elin/',
-                    'image' => $elin,
+                    'image' => $og,
                 );
             case 'system':
                 return array(
                     'title' => 'Humanoid robot head, part by part: Elin\'s 521 parts in 3D',
                     'description' => 'Elin\'s humanoid robot head in 3D, part by part: 521 objects in 12 groups, 24 motors, 2.31 kg, each part with its number, size, mass and source.',
                     'path' => '/robots/elin/head/',
-                    'image' => $og,
+                    'image' => 'og-head-1200.jpg',
                 );
             case 'concept':
                 $concept = self::concept($route['slug']) ?? array();
@@ -312,7 +311,7 @@ final class Catalog
                     'title' => 'Humanoid robot parts list: specs and where each part is used',
                     'description' => 'Humanoid robot parts list from Elin\'s head: ' . count((array) (self::data()['hub'] ?? array())) . ' part numbers with what each part does, the maker, how many are used and where, and spec pages for key chips.',
                     'path' => '/parts/',
-                    'image' => $og,
+                    'image' => 'og-parts-1200.jpg',
                 );
             case 'part':
                 $part = self::part($route['slug']) ?? array();
@@ -328,7 +327,7 @@ final class Catalog
                     'title' => (string) ($market['title'] ?? ''),
                     'description' => (string) ($market['description'] ?? ''),
                     'path' => (string) ($market['path'] ?? '/humanoid-prices/'),
-                    'image' => $og,
+                    'image' => 'og-prices-1200.jpg',
                 );
         }
 
@@ -520,8 +519,8 @@ final class Catalog
      */
     public static function lastModified(string $path): string
     {
-        // Release 0.2.20: Elin as a person, the numbers row, the XC330 picture.
-        if (in_array($path, array('/', '/robots/elin/', '/robots/tavor/', '/parts/xc330-m288-t/'), true)) {
+        // Releases 0.2.20 and 0.2.21: Elin as a person, the numbers row, the XC330 picture.
+        if (in_array($path, array('/', '/robots/elin/', '/robots/elin/head/', '/robots/tavor/', '/parts/xc330-m288-t/'), true)) {
             return '2026-12-23';
         }
         // Release 0.2.19: the part pages and the pages that show the robots.

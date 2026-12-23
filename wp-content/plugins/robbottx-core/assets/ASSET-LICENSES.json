@@ -1,5 +1,5 @@
 {
-  "version": "0.2.20",
+  "version": "0.2.21",
   "assets": [
     {
       "path": "assets/flagship-concept-v1.png",
@@ -198,8 +198,8 @@
       "source": "RobbottX share picture made from our own render and original character artwork",
       "license": "GPL-2.0-or-later",
       "public_revision": "catalog-r2-img-og-parts-1200",
-      "bytes": 62730,
-      "sha256": "ce67fa1aaf4e1dbb5fe511a0429f17d99931edae3b975679aaed81ea29b6c787"
+      "bytes": 71818,
+      "sha256": "dd2402ab03c2e3d2feb1dbc0e4527ab4c9ee2eb101222cf44f328273dce9cf2b"
     },
     {
       "path": "assets/catalog/parts/61800-2rs1.webp",
@@ -1016,6 +1016,22 @@
       "public_revision": "catalog-r2-img-og-elin-1200",
       "bytes": 60016,
       "sha256": "71f792824140dfa3cee13637ccd012aba568b5b62d909289809115e4498cdef0"
+    },
+    {
+      "path": "assets/catalog/img/og-head-1200.jpg",
+      "source": "RobbottX share picture made from our own render and original character artwork",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-img-og-head-1200",
+      "bytes": 69887,
+      "sha256": "d2162c2fe1b250a102aa0c06f4bf20ba80a460eea966c90f6ae21e9834055db2"
+    },
+    {
+      "path": "assets/catalog/img/og-prices-1200.jpg",
+      "source": "RobbottX share picture made from our own render and original character artwork",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-img-og-prices-1200",
+      "bytes": 69275,
+      "sha256": "95643eda2ad37371cd2a5217d57faf7b5c4574e24ed7fc9f821ea83629397949"
     }
   ],
   "note": "The interactive system geometry, interface code, catalog pictures and concept artwork are original RobbottX release assets. No third-party robot model, CAD file, external font, or runtime library is included in the package. Catalog pages load IBM Plex fonts from Google Fonts and the three.js library from jsDelivr when they are viewed; the 3D model files are served from the site's uploads folder."

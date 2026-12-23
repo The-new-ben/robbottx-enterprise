@@ -79,14 +79,24 @@ test('Part pages: no offer markup, no talk of tools or searching, and light pict
 test('Home page and Elin\'s page: the person first, the machine when she is opened, the 3D model kept', async () => {
   const view = await read('src/Catalog/View.php');
   const robot = await read('views/catalog/robot.php');
-  for (const page of [await read('views/catalog/gate.php'), robot]) {
+  const head = await read('views/catalog/system.php');
+  for (const page of [await read('views/catalog/gate.php'), robot, head]) {
     assert.ok(page.includes('View::elin()'));
     assert.ok(!page.includes("picture('elin-head')"));
   }
   assert.ok(robot.includes("View::viewer('elin-exploded'"));
+  assert.ok(head.includes("View::viewer('elin-exploded'") && !head.includes("picture('elin-xray')"));
+  const viewer = view.slice(view.indexOf('function viewer('), view.indexOf('function lineRecords('));
+  assert.match(viewer, /rbtx-viewer-poster"><img src="' \. esc_url\(Catalog::asset\('robot\/'\) \. 'face\.webp'\)/);
+  assert.match(viewer, /<details class="rbtx-diagram"><summary>/);
   const elin = view.slice(view.indexOf('function elin()'), view.indexOf('function viewer('));
   assert.ok(Number(elin.match(/data-cut type="range" min="0" max="100" value="(\d+)"/)[1]) < 15, 'her face is whole on arrival');
   assert.ok(!elin.includes('data-open'), 'nothing opens her but the reader');
   assert.ok((await read('assets/catalog/catalog.js')).includes('[data-cut]'));
-  assert.ok(await exists('assets/catalog/img/og-elin-1200.jpg'));
+  const catalog = await read('src/Catalog/Catalog.php');
+  assert.ok(!catalog.includes('og-elin-head-1200.jpg'), 'no page shares the old render');
+  for (const name of ['elin', 'head', 'parts', 'prices']) {
+    assert.ok(catalog.includes(`og-${name}-1200.jpg`));
+    assert.ok(await exists(`assets/catalog/img/og-${name}-1200.jpg`));
+  }
 });

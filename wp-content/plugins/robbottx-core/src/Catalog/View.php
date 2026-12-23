@@ -184,7 +184,10 @@ final class View
             . '<span class="rbtx-need-js">Drag across Elin\'s face to see the machine inside.</span></figcaption></figure>';
     }
 
-    public static function viewer(string $posterKey, string $posterAlt, string $label): string
+    /**
+     * The 3D model. Until the reader opens it the picture is Elin as a person; the exploded diagram is one click away.
+     */
+    public static function viewer(string $diagramKey, string $diagramAlt, string $label): string
     {
         $glb = (array) (Catalog::data()['glb'] ?? array());
         $parts = (array) ($glb['parts'] ?? array());
@@ -197,11 +200,12 @@ final class View
             . ' data-parts="' . esc_url(home_url((string) ($parts['url'] ?? ''))) . '"'
             . ' data-face="' . esc_url(home_url((string) ($face['url'] ?? ''))) . '"'
             . ' data-face-hq="' . esc_url(home_url((string) ($faceHq['url'] ?? ''))) . '">'
-            . '<div class="rbtx-viewer-poster">' . self::img(self::picture($posterKey), $posterAlt, '(max-width: 900px) 100vw, 760px') . '</div>'
+            . '<div class="rbtx-viewer-poster"><img src="' . esc_url(Catalog::asset('robot/') . 'face.webp') . '" alt="Elin before the 3D model opens (illustration)" width="860" height="1000" loading="lazy" decoding="async"></div>'
             . '<div class="rbtx-viewer-start"><button type="button" class="rbtx-btn is-dark" data-rbtx-open>' . self::e($label) . '</button>'
             . '<span class="rbtx-mono">' . self::e($megabytes) . ' MB, loads when you press</span></div>'
             . '<script type="application/json" data-rbtx-lines>' . self::lineRecords() . '</script>'
-            . '</div>';
+            . '</div>'
+            . '<details class="rbtx-diagram"><summary>Exploded diagram</summary>' . self::img(self::picture($diagramKey), $diagramAlt, '(max-width: 900px) 100vw, 760px') . '</details>';
     }
 
     /**

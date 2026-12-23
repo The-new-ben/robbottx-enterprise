@@ -65,7 +65,7 @@ body.rbtx-cat{margin:0;background:var(--g);color:var(--ink);font:16px/1.55 var(-
 .rbtx-stage>div:not(.rbtx-bar),.rbtx-stage>div>img{position:absolute;inset:0;width:100%;height:100%}
 .rbtx-face,.rbtx-ghost{clip-path:inset(0 0 0 var(--cut,0%))}
 .rbtx-face{background:var(--g)}
-.rbtx-face img{-webkit-mask-image:linear-gradient(#000 88%,transparent),linear-gradient(90deg,transparent,#000 5%,#000 92%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(#000 88%,transparent),linear-gradient(90deg,transparent,#000 5%,#000 92%,transparent);mask-composite:intersect}
+.rbtx-face img,.rbtx-viewer-poster img{-webkit-mask-image:linear-gradient(#000 88%,transparent),linear-gradient(90deg,transparent,#000 5%,#000 92%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(#000 88%,transparent),linear-gradient(90deg,transparent,#000 5%,#000 92%,transparent);mask-composite:intersect}
 .rbtx-bar{position:absolute;inset-block:0;left:var(--cut,0%);width:2px;background:var(--ink);pointer-events:none}
 .rbtx-bar::after{content:"\2039\00a0\203A";position:absolute;top:68%;left:50%;translate:-50% -50%;width:52px;height:52px;border-radius:50%;background:var(--ink);color:#fff;display:none;place-items:center;font-size:24px;padding-bottom:5px}
 .rbtx-js-on .rbtx-bar::after{display:grid}
@@ -153,7 +153,11 @@ body.rbtx-cat{margin:0;background:var(--g);color:var(--ink);font:16px/1.55 var(-
 
 /* viewer */
 .rbtx-viewer{position:relative;background:var(--p);border:1px solid var(--rule);overflow:hidden;scroll-margin-top:72px}
-.rbtx-viewer-poster img{width:100%;max-height:640px;object-fit:cover;aspect-ratio:16/10}
+.rbtx-viewer-poster{background:var(--g);padding-top:20px}
+.rbtx-viewer-poster img{display:block;width:auto;height:min(620px,120vw);max-width:100%;margin:0 auto;object-fit:contain}
+.rbtx-diagram{margin-top:14px}
+.rbtx-diagram summary{font-weight:600;cursor:pointer;padding:10px 0}
+.rbtx-diagram img{display:block;width:100%;max-width:760px;height:auto;border:1px solid var(--rule)}
 .rbtx-viewer-start{position:absolute;left:20px;bottom:20px;display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:var(--p);border:1px solid var(--rule);padding:12px 14px}
 .rbtx-viewer-start .rbtx-mono{font-size:12.5px;color:var(--q)}
 .rbtx-viewer.is-live{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:640px}
