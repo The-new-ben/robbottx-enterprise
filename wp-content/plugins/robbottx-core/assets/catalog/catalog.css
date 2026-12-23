@@ -400,17 +400,24 @@ body.rbtx-cat{margin:0;background:var(--g);color:var(--ink);font:16px/1.55 var(-
 .rbtx-film-hold[aria-pressed=true]::before{width:0;height:0;border:7px solid transparent;border-left:11px solid var(--ink);border-right:0}
 .rbtx-film-note{font-size:14.5px;line-height:1.5;color:var(--q);margin:0}
 
-.rbtx-film.is-wide{background:var(--ink);color:#fff;padding:44px 0 40px}
+.rbtx-film.is-wide{background:var(--ink);color:#fff;padding:44px 0 40px;scroll-margin-top:40px}
 .rbtx-film.is-wide .rbtx-film-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 48px;margin-bottom:22px}
 .rbtx-film.is-wide h2{font-size:clamp(30px,4vw,52px);line-height:1.04}
 .rbtx-film.is-wide .rbtx-film-head p{margin:0;max-width:44ch;color:#D3DADD;font-size:16px}
-.rbtx-film.is-wide .rbtx-film-body{max-width:min(1240px,calc((100vh - 190px)*1.7778 + 48px));margin:0 auto;padding:0 24px}
+.rbtx-film.is-wide .rbtx-film-body{max-width:min(1240px,max(680px,calc((100vh - 190px)*1.7778 + 48px)));margin:0 auto;padding:0 24px}
 .rbtx-film.is-wide .rbtx-film-note{color:#B9C2C6;margin-top:18px}
 .rbtx-film.is-wide a{color:#fff;text-decoration-color:#7D888D}
 .rbtx-film.is-wide a:hover{color:#7FE0D1;text-decoration-color:#7FE0D1}
 .rbtx-film.is-wide :focus-visible{outline-color:#12B39F}
 .rbtx-cues{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:0 14px}
 .rbtx-cues li{display:flex}
+@media (max-height:760px){
+ .rbtx-cues{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .rbtx-film.is-wide{padding-top:26px;scroll-margin-top:52px}
+ .rbtx-film.is-wide h2{font-size:30px}
+ .rbtx-film.is-wide .rbtx-film-head{margin-bottom:16px}
+ .rbtx-film.is-wide .rbtx-film-head p{max-width:36ch;font-size:15px}
+}
 .rbtx-cues button{display:flex;flex-direction:column;align-items:flex-start;width:100%;min-height:64px;text-align:left;background:none;border:0;border-radius:0;color:#fff;padding:12px 0 6px;cursor:pointer;position:relative;font:600 16px/1.2 var(--disp)}
 .rbtx-cues button::before,.rbtx-cues button::after{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:#59646A}
 .rbtx-cues button::after{background:#12B39F;width:calc(var(--p,0)*100%)}
@@ -434,7 +441,7 @@ body.rbtx-cat{margin:0;background:var(--g);color:var(--ink);font:16px/1.55 var(-
 }
 @media (max-width:700px){
  .rbtx-film{margin-top:44px}
- .rbtx-film.is-wide{padding:30px 0 28px}
+ .rbtx-film.is-wide{padding:30px 0 28px;scroll-margin-top:84px}
  .rbtx-film.is-wide .rbtx-film-body{padding:0 16px}
  .rbtx-film.is-wide .rbtx-film-frame{margin-inline:-16px}
  .rbtx-film.is-wide .rbtx-film-head{margin-bottom:16px}
