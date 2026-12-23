@@ -472,7 +472,8 @@ body.rbtx-cat{margin:0;background:var(--g);color:var(--ink);font:16px/1.55 var(-
 .rbtx-answer{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:24px clamp(28px,5vw,80px);align-items:start}
 .rbtx-answer h2{grid-column:1/-1;font-size:clamp(28px,3.4vw,42px);line-height:1.08}
 .rbtx-answer p{margin:0 0 14px;font-size:clamp(17px,1.5vw,19.5px);line-height:1.5;max-width:58ch}
-.rbtx-answer p:first-child{font-weight:500}
+.rbtx-answer p:first-child,.rbtx-answer h3+p{font-weight:500}
+.rbtx-answer>div h3{font-size:clamp(22px,2.3vw,29px);line-height:1.15;margin:30px 0 12px}
 .rbtx-answer-src{background:var(--p);border-top:3px solid var(--mint);padding:16px 18px 18px;font-size:15px}
 .rbtx-answer-src h3{font-size:17px;margin:0 0 8px}
 .rbtx-answer-src ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}

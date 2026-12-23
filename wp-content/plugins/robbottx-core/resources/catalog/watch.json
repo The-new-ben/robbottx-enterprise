@@ -7,8 +7,8 @@
    "robot_url": "/robots/elin/",
    "film": "elin",
    "crumb": "Household chores",
-   "title": "Robot doing chores: Elin makes the bed (concept film)",
-   "description": "Watch a robot doing household chores: Elin makes the bed, serves breakfast and catches a falling glass. A concept film, with what real home robots do today.",
+   "title": "Robot doing household chores: Elin makes the bed (concept film)",
+   "description": "Watch a robot doing household chores: Elin makes the bed, serves breakfast and catches a falling glass. A concept film, with what real home robots do and cost today.",
    "h1": "A robot doing household chores",
    "lede": "Elin makes the bed, serves breakfast and catches a falling glass.",
    "note": "An illustration made with AI video. Elin is a design concept and is not built yet.",
@@ -18,6 +18,15 @@
     "For some chores, yes. In May 2026 Figure showed two of its robots tidying a bedroom and making the bed in under two minutes.",
     "1X takes orders for NEO, a robot for the home. Its maker says that NEO works alone by default, and that a person at 1X can guide it through a chore it does not know.",
     "Elin, the robot in this film, is our own concept. So far only her head is modelled, part by part."
+   ],
+   "more": [
+    {
+     "ask": "Can I buy a robot to do my housework?",
+     "answer": [
+      "You can order one. 1X sells NEO for $20,000, or rents it out for $499 a month. The deposit is $200 and refundable, and 1X writes that deliveries in the United States start in 2026.",
+      "You cannot buy Elin. She is a concept."
+     ]
+    }
    ],
    "sources": [
     [
@@ -29,6 +38,12 @@
     [
      "1X, NEO Home Robot",
      "https://www.1x.tech/neo",
+     "",
+     "2026-12-23"
+    ],
+    [
+     "1X, Order NEO",
+     "https://www.1x.tech/order",
      "",
      "2026-12-23"
     ]
@@ -115,17 +130,25 @@
    "robot_url": "/robots/tavor/",
    "film": "tavor",
    "crumb": "Plumbing",
-   "title": "Robot doing plumbing: Tavor repairs a burst pipe (concept film)",
-   "description": "Watch a robot doing plumbing: Tavor stops a leak under a kitchen sink and repairs the pipe. A concept film, with what robots can and cannot do in plumbing today.",
-   "h1": "A robot doing plumbing",
+   "title": "Plumbing robot: humanoid Tavor fixes a burst pipe (concept film)",
+   "description": "Watch a humanoid plumbing robot at work: Tavor stops a leak under a kitchen sink and repairs the pipe. A concept film, with what robots can and cannot do in plumbing.",
+   "h1": "A plumbing robot repairs a burst pipe",
    "lede": "Tavor learns to lift beside a person, stops a leak and repairs the pipe.",
    "note": "An illustration made with AI video. Tavor is a design concept and is not built yet.",
    "card": "Tavor repairs a burst pipe",
    "ask": "Is there a robot that can do plumbing?",
    "answer": [
-    "Not the repair in this film. Anthropic's study of 30 September 2026 scored 24 physical plumbing tasks. Only one can be done by a robot on its own at the site: marking the layout.",
-    "Robots can inspect a pipe while a person controls them, and build pipe in a factory. They cannot join pipe in place or install fixtures.",
+    "Not the repair in this film. Robots can inspect a pipe while a person controls them, and build pipe in a factory. They cannot join pipe in place or install fixtures.",
     "Tavor, the robot in this film, is our own concept for warehouse, factory and repair work."
+   ],
+   "more": [
+    {
+     "ask": "Can a robot replace a plumber?",
+     "answer": [
+      "Not today. Anthropic's study of 30 September 2026 scored 24 physical plumbing tasks. Only one can be done by a robot on its own at the site: marking the layout.",
+      "Plumbers' work is being recorded to train robots. In October 2026 the data company HUMXN offered free plumbing in Minneapolis, Chicago and Miami, with recording equipment worn by the technician."
+     ]
+    }
    ],
    "sources": [
     [
@@ -138,6 +161,12 @@
      "Anthropic, What work can robots do?",
      "https://www.anthropic.com/research/what-work-can-robots-do",
      "2026-09-30",
+     "2026-12-23"
+    ],
+    [
+     "Gadget Review on HUMXN",
+     "https://tech.yahoo.com/home/articles/humxn-recording-plumbers-build-robotics-143502116.html",
+     "2026-10-20",
      "2026-12-23"
     ]
    ],
@@ -187,7 +216,7 @@
    "robot_url": "/robots/kaia/",
    "film": "kaia",
    "crumb": "Helping elderly people",
-   "title": "Robot helping an elderly person stand up: Kaia (concept film)",
+   "title": "Robot helping elderly people stand up: Kaia (concept film)",
    "description": "Watch a robot helping an elderly person: Kaia helps a man out of his armchair and walks one hand away from him. A concept film, with a real robot that does it today.",
    "h1": "A robot helping an elderly person stand up",
    "lede": "Kaia gives him two hands to rise, then walks one hand away from him.",

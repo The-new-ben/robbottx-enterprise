@@ -36,6 +36,12 @@ echo View::film($rbtxPath); // phpcs:ignore WordPress.Security.EscapeOutput
 <?php foreach ((array) $rbtxOwn['answer'] as $rbtxLine) : ?>
     <p><?php echo View::e($rbtxLine); ?></p>
 <?php endforeach; ?>
+<?php foreach ((array) ($rbtxOwn['more'] ?? array()) as $rbtxNext) : ?>
+    <h3><?php echo View::e($rbtxNext['ask']); ?></h3>
+<?php foreach ((array) $rbtxNext['answer'] as $rbtxLine) : ?>
+    <p><?php echo View::e($rbtxLine); ?></p>
+<?php endforeach; ?>
+<?php endforeach; ?>
   </div>
   <aside class="rbtx-answer-src" aria-labelledby="rbtx-src">
     <h3 id="rbtx-src">Sources</h3>

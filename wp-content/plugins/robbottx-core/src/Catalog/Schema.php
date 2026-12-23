@@ -136,7 +136,8 @@ final class Schema
         }
         if ($route['type'] === 'watch') {
             $own = (array) (Catalog::watch()['pages'][$meta['path']] ?? array());
-            $graph[] = self::faq(array('faq' => array(array('q' => $own['ask'], 'a' => implode(' ', (array) $own['answer'])))), $canonical);
+            $faq = array_map(static fn (array $row): array => array('q' => $row['ask'], 'a' => implode(' ', (array) $row['answer'])), array($own, ...(array) ($own['more'] ?? array())));
+            $graph[] = self::faq(array('faq' => $faq), $canonical);
         }
         if ($route['type'] === 'part') {
             $graph[] = self::faq(Catalog::part($route['slug']) ?? array(), $canonical);
