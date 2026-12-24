@@ -20,7 +20,7 @@ final class Catalog
     private const REAL_DIR = 'resources/robots/real/';
 
     /** Pages of robots that other companies sell, and of the companies: path => record. A company's page goes live with its first robot. */
-    private const REAL = array('robots/unitree/r1/' => 'unitree-r1');
+    private const REAL = array('robots/unitree/r1/' => 'unitree-r1', 'robots/unitree/g1/' => 'unitree-g1');
     private const MAKERS = array('robots/unitree/' => 'unitree');
     private const QUERY_VAR = 'rbtx_route';
 
@@ -739,10 +739,14 @@ final class Catalog
     {
         $real = self::REAL[ltrim($path, '/')] ?? self::MAKERS[ltrim($path, '/')] ?? '';
         if ($real !== '') {
-            return (string) (self::real($real)['read'] ?? '2026-12-24');
+            return (string) (self::real($real)['changed'] ?? self::real($real)['read'] ?? '2026-12-24');
         }
         if (isset(self::watch()['pages'][$path])) {
             return (string) (self::watch()['updated'] ?? '2026-12-23');
+        }
+        // The list of robots and the price guide change with every new robot page.
+        if (in_array($path, array('/robots/', (string) (self::market()['path'] ?? '/humanoid-prices/')), true)) {
+            return (string) (self::market()['updated'] ?? self::market()['read'] ?? '2026-12-24');
         }
         // Release 0.2.22: a film on every page.
         if (self::pageFilm($path) !== null) {

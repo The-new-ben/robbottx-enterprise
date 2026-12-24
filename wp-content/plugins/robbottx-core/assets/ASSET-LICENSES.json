@@ -1,5 +1,5 @@
 {
-  "version": "0.2.27",
+  "version": "0.2.28",
   "assets": [
     {
       "path": "assets/flagship-concept-v1.png",
@@ -1414,9 +1414,25 @@
       "source": "Our own drawing; joint positions of the R1 come from Unitree's public joint file (unitree_ros, BSD-3-Clause, licence text in resources/robots/real/LICENSE-unitree_ros.txt)",
       "license": "GPL-2.0-or-later",
       "public_revision": "catalog-r2-img-unitree-robots-height",
-      "bytes": 46360,
-      "sha256": "883eda60f4b099a99dd20595213f597dd144d24deea103beb039a4b5b6b6d626"
+      "bytes": 82432,
+      "sha256": "64e36a052872827792f4b1e24a6b73cfc38ce72aeddc44881b0c24078d657999"
+    },
+    {
+      "path": "assets/catalog/img/og-unitree-g1-1200.jpg",
+      "source": "Our own drawing; joint positions of the R1 and G1 come from Unitree's public joint file (unitree_ros, BSD-3-Clause, licence text in resources/robots/real/LICENSE-unitree_ros.txt)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-img-og-unitree-g1-1200",
+      "bytes": 55515,
+      "sha256": "8cdf134e76978bd972974829af5f596c7b0a14549011371f1028c9875fcc0a20"
+    },
+    {
+      "path": "assets/catalog/img/unitree-g1-figure.svg",
+      "source": "Our own drawing; joint positions of the R1 and G1 come from Unitree's public joint file (unitree_ros, BSD-3-Clause, licence text in resources/robots/real/LICENSE-unitree_ros.txt)",
+      "license": "GPL-2.0-or-later",
+      "public_revision": "catalog-r2-img-unitree-g1-figure",
+      "bytes": 40341,
+      "sha256": "e07a9b8a6d2894ad3a419153fe4621c9fda537a5e48cbd511ec1018b82c37565"
     }
   ],
-  "note": "The interactive system geometry, interface code, catalog pictures and concept artwork are original RobbottX release assets. The figure of the Unitree R1 is our own drawing; its joint positions, limits and masses come from Unitree's public joint file (github.com/unitreerobotics/unitree_ros, BSD-3-Clause), whose licence text is in resources/robots/real/LICENSE-unitree_ros.txt. No third-party mesh, CAD file, external font, or runtime library is included in the package. Catalog pages load IBM Plex fonts from Google Fonts and the three.js library from jsDelivr when they are viewed; the 3D model files are served from the site's uploads folder. Films of real robots are the makers' own: the still picture comes from YouTube with the page, the film only when the reader presses play."
+  "note": "The interactive system geometry, interface code, catalog pictures and concept artwork are original RobbottX release assets. The figures of the Unitree R1 and G1 are our own drawings; their joint positions, limits and masses come from Unitree's public joint files (github.com/unitreerobotics/unitree_ros, BSD-3-Clause), whose licence text is in resources/robots/real/LICENSE-unitree_ros.txt. No third-party mesh, CAD file, external font, or runtime library is included in the package. Catalog pages load IBM Plex fonts from Google Fonts and the three.js library from jsDelivr when they are viewed; the 3D model files are served from the site's uploads folder. Films of real robots are the makers' own: the still picture comes from YouTube with the page, the film only when the reader presses play."
 }

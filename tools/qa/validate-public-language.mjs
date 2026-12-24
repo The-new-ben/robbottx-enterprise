@@ -32,6 +32,7 @@ const publicFiles = [
   'wp-content/plugins/robbottx-core/assets/catalog/robot/lines.json',
   'wp-content/plugins/robbottx-core/assets/catalog/viewer.js',
   'wp-content/plugins/robbottx-core/resources/catalog/catalog.json',
+  'wp-content/plugins/robbottx-core/resources/robots/real/unitree-g1.json',
   'wp-content/plugins/robbottx-core/resources/robots/real/unitree.json',
   'wp-content/plugins/robbottx-core/resources/robots/real/unitree-r1.json',
   'wp-content/plugins/robbottx-core/resources/catalog/films.json',

@@ -19,6 +19,7 @@ const near = (a, b, tolerance, label) => assert.ok(Math.abs(a - b) <= tolerance,
 
 test('the page of a robot on sale and the page of its maker agree with the price guide', async () => {
   const r1 = await record('unitree-r1');
+  const g1 = await record('unitree-g1');
   const maker = await record('unitree');
   const market = await readJson(path.join(pluginRoot, 'resources', 'market', 'humanoid-prices.json'));
   const line = Object.fromEntries(maker.line.map((row) => [row.k, row]));
@@ -32,6 +33,10 @@ test('the page of a robot on sale and the page of its maker agree with the price
   assert.equal(line.g1.price, guide['unitree-g1'].maker_prices[0].usd);
   assert.equal(line.h2.price, guide['unitree-h2'].maker_prices[0].usd);
   assert.deepEqual(r1.landed.versions.map((row) => row[2]), [4900, 5900, 10500]);
+  assert.equal(g1.path, '/robots/unitree/g1/');
+  assert.equal(g1.maker_path, maker.path);
+  assert.equal(g1.landed.versions[0][2], guide['unitree-g1'].maker_prices[0].usd);
+  assert.equal(g1.size.cm, line.g1.h);
   assert.equal(maker.models.rows.length, maker.line.length);
   maker.line.forEach((row, index) => {
     const cells = maker.models.rows[index];
@@ -39,7 +44,7 @@ test('the page of a robot on sale and the page of its maker agree with the price
     assert.equal(cells[1], row.price === null ? 'by quote' : `$${row.price.toLocaleString('en-US')}`, row.name);
     assert.equal(cells[2], `${row.h} cm`, row.name);
   });
-  for (const page of [r1, maker]) {
+  for (const page of [r1, g1, maker]) {
     assert.match(page.read, /^\d{4}-\d{2}-\d{2}$/);
     assert.ok(page.title.length <= 62, page.title);
     assert.ok(page.description.length >= 110 && page.description.length <= 165, String(page.description.length));
@@ -54,17 +59,19 @@ test('the page of a robot on sale and the page of its maker agree with the price
     assert.ok(!/\b(?:our tools?|calculators?)\b/i.test(text), 'the interactive parts are not named');
     assert.ok(!/israel|hebrew/i.test(text));
   }
-  const questions = [...r1.faq, ...maker.faq].map((row) => row.q);
-  assert.equal(new Set(questions).size, questions.length, 'no question stands on both pages');
+  const questions = [...r1.faq, ...g1.faq, ...maker.faq].map((row) => row.q);
+  assert.equal(new Set(questions).size, questions.length, 'no question stands on two pages');
 });
 
 test('the figure is worked out from every joint of the joint file', async () => {
   const lib = await api();
-  const { rig, figure } = await record('unitree-r1');
-  assert.ok(Object.keys(rig.poses).length > 3);
-  assert.ok(figure.rows.length >= 13, 'each kind of joint has its row');
-  const drawn = lib.markup(lib.draw(rig, rig.poses.Stand, { yaw: 28, pitch: 9, x: 300, y: 608, s: 440 }), 'f', '', null);
-  assert.ok(drawn.length > 8000 && !/NaN|undefined/.test(drawn));
+  for (const id of ['unitree-r1', 'unitree-g1']) {
+    const { rig, figure } = await record(id);
+    assert.ok(Object.keys(rig.poses).length > 3);
+    assert.ok(figure.rows.length >= 13, 'each kind of joint has its row');
+    const drawn = lib.markup(lib.draw(rig, rig.poses.Stand, { yaw: 28, pitch: 9, x: 300, y: 608, s: 440 }), 'f', '', null);
+    assert.ok(drawn.length > 8000 && !/NaN|undefined/.test(drawn), id);
+  }
 });
 
 test('sums: price at the door, version, faults, gestures and a walk', async () => {
@@ -73,8 +80,8 @@ test('sums: price at the door, version, faults, gestures and a walk', async () =
   assert.equal(lib.landed({ robot: 4900, ship: 0, duty: 0, tax: 0, fees: 0, packs: 0, pack: 500 }).total, 4900);
   const door = lib.landed({ robot: 5900, ship: 600, duty: 5, tax: 20, fees: 0, packs: 1, pack: 500 });
   near(door.total, 7000 * 1.05 * 1.2, 1, 'landed');
-  assert.ok(lib.choose({})[0].includes('AIR'));
-  assert.ok(r1.choose.needs.some((need) => lib.choose({ [need[0]]: true })[0].includes('EDU')), 'some need asks for the EDU');
+  assert.ok(lib.choose({}, r1.choose.rules)[0].includes('AIR'));
+  assert.ok(r1.choose.needs.some((need) => lib.choose({ [need[0]]: true }, r1.choose.rules)[0].includes('EDU')), 'some need asks for the EDU');
   const first = r1.gestures.items[0];
   const run = lib.routine([first[0]], r1.gestures.items);
   near(run.secs, first[2], 0.06, 'one gesture');
@@ -140,4 +147,30 @@ test('pages of robots on sale are routed, listed, linked and never marked up as 
   assert.ok(!views.includes('<iframe'), 'the film loads only when the reader asks');
   assert.ok((await read('assets/catalog/real.js')).includes('youtube-nocookie.com/embed/'));
   assert.ok(!/\u2014/u.test(views));
+});
+
+test('the G1 page: version, rent or buy, lifting and gestures without a length', async () => {
+  const lib = await api();
+  const g1 = await record('unitree-g1');
+  const rules = g1.choose.rules;
+  const wide = g1.versions.head.length;
+  assert.ok([...g1.versions.rows, ...Object.values(g1.choose.marks).map((row) => ['', ...row])].every((row) => row.length === wide), 'each row has a cell for each version');
+  assert.equal(lib.choose({ walk: true }, rules)[0], 'G1');
+  assert.equal(lib.choose({ walk: true, head: true }, rules)[0], 'G1+');
+  assert.equal(lib.choose({ walk: true, show: true }, rules)[0], 'G1 Pro');
+  assert.ok(lib.choose({ code: true, hands: true }, rules)[0].includes('hands'));
+  assert.equal(lib.choose({ code: true, stairs: true }, rules)[0], 'No G1');
+  const start = g1.rent.start;
+  const paid = lib.rent({ robot: g1.rent.versions[0][1], days: start.days, rate: start.rate, years: start.years, care: start.care });
+  assert.equal(paid.rent, 10000);
+  assert.equal(paid.own, 16200);
+  assert.equal(g1.rent.first[2], '$10,000');
+  assert.equal(g1.rent.first[3], '$16,200');
+  assert.equal(Math.ceil(paid.even), 2);
+  const held = plain(lib.lift(g1.rig, 1, g1.rig.joints.filter((joint) => !joint.air).map((joint) => joint.n)));
+  assert.equal(held.length, 3);
+  near(held[0][2], 10.4, 0.4, 'arm straight ahead with one litre of water');
+  assert.ok(held[0][3] > held[1][3] && held[1][3] > held[2][3], 'an arm straight ahead is the hardest');
+  const run = lib.routine([27, 25], g1.gestures.items);
+  assert.ok(!/NaN/.test(JSON.stringify(plain(run))));
 });

@@ -304,28 +304,50 @@
     return { robot: o.robot, ship: o.ship + o.fees, duty: duty, tax: tax, packs: packs, total: o.robot + packs + o.ship + duty + tax + o.fees };
   }
 
-  /* The cheapest Unitree robot that does what was ticked. */
-  function choose(n) {
-    if (n.stairs) {
-      return ['No R1', 'at any price', 'Unitree has not released stair climbing for the R1, and it asks owners not to try.'];
-    }
-    if (n.long) {
-      return n.code || n.hands
-        ? ['Unitree G1 EDU', 'price by quote', 'Every R1 stops after about an hour. The G1 runs about two, and its EDU version takes your code and can have hands.']
-        : ['Unitree G1', '$13,500 in Unitree\'s store', 'Every R1 stops after about an hour. The G1 runs about two. With one swap of the battery an R1 also does two hours, for $500.'];
-    }
-    if (n.hands) {
-      return ['R1 EDU with hands', 'from $19,800 at RobotLAB', 'Only the EDU takes grippers or hands with fingers, and you write the program that makes them hold something.'];
-    }
-    if (n.code) {
-      return !n.walk && !n.look
-        ? ['R1-A5, arms on a table', '$4,290 in Unitree\'s store', 'It has no legs and needs a power cable, but it takes your code, and it costs less than half of an EDU.']
-        : ['R1 EDU', '$10,500 in Unitree\'s store', 'The AIR and the R1 do not run your programs. The EDU does, and it has the longest warranty.'];
-    }
-    if (n.look || n.depth) {
-      return ['R1', '$5,900 in Unitree\'s store', n.look ? 'The AIR has a fixed head and a fixed waist. The R1 turns its waist; two dealers say its head stays fixed, so ask before you pay.' : 'The AIR has one camera. The R1 has two, so it can judge distance.'];
-    }
-    return ['R1 AIR', '$4,900 in Unitree\'s store', 'The AIR walks, waves and talks like the others. It is the cheapest.'];
+  /* Renting against owning over some years, and the number of days a year at which both cost the same. */
+  function rent(o) {
+    var own = o.robot + (o.robot * o.care * o.years) / 100;
+    return { rent: o.days * o.years * o.rate, own: own, even: o.rate > 0 ? own / (o.years * o.rate) : Infinity };
+  }
+
+  /* How hard the arm works with `kg` in its fist: for each named pose, the joint that is nearest to its limit. */
+  var REACH = [
+    ['Arm straight ahead', { shoulder_pitch: -90, elbow: 90 }],
+    ['Elbow bent, load in front', { shoulder_pitch: 0, elbow: 0 }],
+    ['Arm hanging down', { shoulder_pitch: 0, elbow: 90 }]
+  ];
+  function lift(rig, kg, skip) {
+    return REACH.map(function (p) {
+      var q = {};
+      Object.keys(p[1]).forEach(function (n) {
+        q['left_' + n] = p[1][n];
+      });
+      var at = place(rig, q);
+      var worst = ['', 0, 0];
+      rig.joints.forEach(function (j, i) {
+        if (/^left_(shoulder|elbow|wrist)/.test(j.n) && skip.indexOf(j.n) === -1) {
+          var nm = hold(rig, at, i, kg).nm;
+          if (nm / j.nm > worst[2]) {
+            worst = [j.n, nm, nm / j.nm];
+          }
+        }
+      });
+      return [p[0]].concat(worst);
+    });
+  }
+
+  /* The first rule that fits what was ticked: [any of these, none of these, name, price, reason, column].
+     A list inside the first list means all of them together. The last rule fits everything. */
+  function choose(n, rules) {
+    return rules.filter(function (r) {
+      return (!r[0].length || r[0].some(function (k) {
+        return Array.isArray(k) ? k.every(function (x) {
+          return n[x];
+        }) : n[k];
+      })) && !r[1].some(function (k) {
+        return n[k];
+      });
+    })[0].slice(2);
   }
 
   /* Packs needed so the robot never waits for a charge, and what each pack does through the day (minutes). */
@@ -387,14 +409,16 @@
         var hit = bits.filter(function (x) {
           return x[0] === b;
         })[0];
-        out.push(['0x' + Math.pow(2, b).toString(16).toUpperCase(), hit ? hit[1] : 'Not in Unitree\'s list for the R1']);
+        out.push(['0x' + Math.pow(2, b).toString(16).toUpperCase(), hit ? hit[1] : 'Not in Unitree\'s list']);
       }
     }
     return out;
   }
 
   /* A row of gestures: total time, and the program that plays it. A held pose is let go (99) before the next one. */
-  function routine(ids, list) {
+  function routine(ids, list, robot) {
+    var low = (robot || 'R1').toLowerCase();
+    var client = low.toUpperCase() + 'ArmActionClient';
     var secs = 0;
     var steps = [];
     ids.forEach(function (id, i) {
@@ -404,16 +428,16 @@
       if (!g) {
         return;
       }
-      secs += g[2];
+      secs = secs === null || g[2] === null ? null : secs + g[2];
       steps.push([g[0], g[1]]);
       if (g[3] && ids[i + 1] !== id) {
         steps.push([99, 'Let the arms down']);
       }
     });
-    var code = '// R1ArmActionClient comes from\n// r1_arm_action_example.cpp\nChannelFactory::Instance()->Init(0, "eth0");\nauto client = \n    std::make_shared<R1ArmActionClient>();\nclient->Init();\nclient->SetTimeout(10.f);\n' + (steps.length ? steps.map(function (s) {
+    var code = (low === 'g1' ? '#include "unitree/robot/g1/arm/g1_arm_action_client.hpp"\nusing namespace unitree::robot;\nusing namespace unitree::robot::g1;\n\n' : '// ' + client + ' comes from\n// ' + low + '_arm_action_example.cpp\n') + 'ChannelFactory::Instance()->Init(0, "eth0");\nauto client = \n    std::make_shared<' + client + '>();\nclient->Init();\nclient->SetTimeout(10.f);\n' + (steps.length ? steps.map(function (s) {
       return 'client->ExecuteAction(' + s[0] + ');' + (s[0] < 100 && s[0] > 9 ? '  ' : '   ') + '// ' + s[1].toLowerCase();
     }).join('\n') : '// tap a gesture');
-    return { secs: Math.round(secs * 10) / 10, steps: steps, code: code };
+    return { secs: secs === null ? null : Math.round(secs * 10) / 10, steps: steps, code: code };
   }
 
   /* A steady walk seen from above: where the robot is after each tenth of a second (metres, degrees). */
@@ -433,16 +457,17 @@
     }
     return { path: P, x: x, y: y, turn: a, far: Math.hypot(x, y), long: Math.hypot(o.vx, o.vy) * o.secs };
   }
-  function walkCode(o, lang) {
+  function walkCode(o, lang, robot) {
+    var low = (robot || 'R1').toLowerCase();
     var n = function (v) {
       return (Math.round(v * 1000) / 1000).toFixed(v % 1 ? 3 : 1).replace(/(\.\d*?[1-9])0+$/, '$1');
     };
     var a = [n(o.vx), n(o.vy), n(o.w * RAD)];
     return lang === 'cpp'
-      ? '#include <unitree/robot/r1/loco/r1_loco_client.hpp>\n\nint main() {\n  // the network port the robot is on\n  unitree::robot::ChannelFactory::Instance()->Init(0, "eth0");\n\n  unitree::robot::r1::LocoClient client;\n  client.Init();\n  client.SetTimeout(10.f);\n\n  // forward m/s, left m/s, turn rad/s, seconds\n  client.SetVelocity(' + a.map(function (v) {
+      ? '#include <unitree/robot/' + low + '/loco/' + low + '_loco_client.hpp>\n\nint main() {\n  // the network port the robot is on\n  unitree::robot::ChannelFactory::Instance()->Init(0, "eth0");\n\n  unitree::robot::' + low + '::LocoClient client;\n  client.Init();\n  client.SetTimeout(10.f);\n\n  // forward m/s, left m/s, turn rad/s, seconds\n  client.SetVelocity(' + a.map(function (v) {
         return v + 'f';
       }).join(', ') + ', ' + o.secs + '.f);\n}'
-      : 'from unitree_sdk2py.core.channel import ChannelFactoryInitialize\nfrom unitree_sdk2py.r1.loco.r1_loco_client import LocoClient\n\nChannelFactoryInitialize(0, "eth0")  # the network port the robot is on\n\nrobot = LocoClient()\nrobot.SetTimeout(10.0)\nrobot.Init()\n\n# forward m/s, left m/s, turn rad/s, seconds\nrobot.SetVelocity(' + a.join(', ') + ', ' + o.secs + ')';
+      : 'from unitree_sdk2py.core.channel import ChannelFactoryInitialize\nfrom unitree_sdk2py.' + low + '.loco.' + low + '_loco_client import LocoClient\n\nChannelFactoryInitialize(0, "eth0")  # the network port the robot is on\n\nrobot = LocoClient()\nrobot.SetTimeout(10.0)\nrobot.Init()\n\n# forward m/s, left m/s, turn rad/s, seconds\nrobot.SetVelocity(' + a.join(', ') + ', ' + o.secs + ')';
   }
   /* What a sum buys: the price that is left once the extras are paid, every model at or under it, and the next step up. */
   function spend(list, sum, extra) {
@@ -478,7 +503,7 @@
     return r >= 1.02 ? 'above your head' : r > 0.97 ? 'level with the top of your head' : r > 0.9 ? 'level with your eyes' : r > 0.84 ? 'level with your chin' : r > 0.78 ? 'level with your shoulders' : r > 0.68 ? 'level with your chest' : r > 0.6 ? 'level with your elbows' : 'level with your waist';
   }
 
-  var api = { place: place, hold: hold, stance: stance, strain: strain, draw: draw, markup: markup, landed: landed, choose: choose, packs: packs, decode: decode, routine: routine, walk: walk, walkCode: walkCode, reaches: reaches, spend: spend, rank: rank };
+  var api = { place: place, hold: hold, stance: stance, strain: strain, draw: draw, markup: markup, landed: landed, choose: choose, rent: rent, lift: lift, packs: packs, decode: decode, routine: routine, walk: walk, walkCode: walkCode, reaches: reaches, spend: spend, rank: rank };
   root.RobbottXFigure = api;
   if (typeof module !== 'undefined' && module.exports) {
     module.exports = api;
@@ -562,7 +587,7 @@
   /* price at the door */
   block('[data-landed]', function (box) {
     var V = D.landed.versions;
-    var pick = V[1];
+    var pick = V[D.landed.at === undefined ? 1 : D.landed.at];
     var go = function () {
       var o = { robot: pick[2], ship: num(box, 'ship'), duty: num(box, 'duty'), tax: num(box, 'tax'), fees: num(box, 'fees'), packs: num(box, 'packs'), pack: D.landed.pack };
       var r = landed(o);
@@ -579,7 +604,7 @@
       say(box, 'tax2', usd(r.tax));
       say(box, 'packs2', usd(r.packs));
       var gap = pick[3] - (r.total - r.packs);
-      say(box, 'against', D.landed.dealer + ' asks ' + usd(pick[3]) + ' for the ' + pick[1] + ' before tax and freight, ' + (gap > 0 ? usd(gap) + ' more than this' : gap < 0 ? usd(-gap) + ' less than this' : 'the same as this') + (r.packs ? ' without the batteries.' : '.'));
+      say(box, 'against', !pick[3] ? 'We found no dealer in the United States that lists the ' + pick[1] + '.' : D.landed.dealer + ' asks ' + usd(pick[3]) + ' for the ' + pick[1] + ' before tax and freight, ' + (gap > 0 ? usd(gap) + ' more than this' : gap < 0 ? usd(-gap) + ' less than this' : 'the same as this') + (r.packs ? ' without the batteries.' : '.'));
       box.querySelector('[data-stack]').innerHTML = [['a', r.robot], ['b', r.packs], ['c', r.ship], ['d', r.duty], ['e', r.tax]].map(function (s) {
         return s[1] ? '<i class="is-' + s[0] + '" style="flex:' + s[1] + ' 0 0"></i>' : '';
       }).join('');
@@ -598,6 +623,101 @@
     go();
   });
 
+  /* rent or own */
+  block('[data-rent]', function (box) {
+    var V = D.rent.versions;
+    var pick = V[0];
+    var go = function () {
+      var o = { robot: pick[1], days: num(box, 'days'), rate: num(box, 'rate'), years: num(box, 'years'), care: num(box, 'care') };
+      var r = rent(o);
+      show(box, 'days', f(o.days));
+      show(box, 'rate', usd(o.rate));
+      show(box, 'years', f(o.years));
+      show(box, 'care', o.care + '%');
+      var gap = Math.abs(r.rent - r.own);
+      say(box, 'verdict', r.rent < r.own ? 'Rent it' : 'Own it');
+      say(box, 'why', usd(gap) + ' cheaper over ' + o.years + (o.years === 1 ? ' year' : ' years'));
+      say(box, 'renting', usd(r.rent));
+      say(box, 'owning', usd(r.own));
+      say(box, 'even', isFinite(r.even) ? (r.even > 365 ? 'never within a year' : f(Math.ceil(r.even)) + ' days a year') : 'never, at no rent');
+      var W = 460;
+      // the axis ends a little after the point where both cost the same, so the crossing is easy to read
+      var end = Math.min(60, Math.max(5, Math.ceil(Math.max(isFinite(r.even) ? r.even * 2.5 : 60, o.days * 1.15) / 5) * 5));
+      var top = Math.max(r.own, end * o.rate * o.years, r.rent) * 1.08;
+      var X = function (d) {
+        return 10 + (d / end) * W;
+      };
+      var Y = function (v) {
+        return 180 - (v / top) * 165;
+      };
+      var cross = r.even <= end ? '<path class="r" d="M' + X(r.even) + ' ' + Y(r.own) + 'V180"/><circle cx="' + X(r.even) + '" cy="' + Y(r.own) + '" r="6"/><text x="' + Math.max(70, X(r.even) - 10) + '" y="' + (Y(r.own) - 12) + '" text-anchor="end">' + f(Math.ceil(r.even)) + ' days</text>' : '';
+      box.querySelector('[data-chart]').innerHTML = '<path class="r" d="M10 180H' + (W + 10) + '"/><path class="own" d="M10 ' + Y(r.own) + 'H' + (W + 10) + '"/><path class="hire" d="M10 180L' + X(end) + ' ' + Y(end * o.rate * o.years) + '"/>' + cross + '<path class="now" d="M' + X(o.days) + ' 180V' + Y(r.rent) + '"/><text x="10" y="198">0</text><text x="' + (W + 10) + '" y="198" text-anchor="end">' + end + ' days a year</text>';
+    };
+    box.addEventListener('input', go);
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-pick]');
+      if (b) {
+        pick = V[Number(b.getAttribute('data-pick'))];
+        press(box, '[data-pick]', b);
+        go();
+      }
+    });
+    go();
+  });
+
+  /* what the arm holds */
+  block('[data-lift]', function (box) {
+    var J = {};
+    D.rig.joints.forEach(function (j) {
+      J[j.n] = j;
+    });
+    var go = function () {
+      var kg = num(box, 'kg');
+      show(box, 'kg', f(kg, 2) + ' kg');
+      each(box, '[data-thing]', function (b) {
+        b.setAttribute('aria-pressed', Number(b.getAttribute('data-thing')) === kg ? 'true' : 'false');
+      });
+      var ok = D.lift.filter(function (m) {
+        return kg <= m[1];
+      })[0];
+      say(box, 'verdict', ok ? ok[2] : 'Too heavy');
+      say(box, 'why', D.lift.map(function (m) {
+        return m[0] + ': about ' + m[1] + ' kg on an arm';
+      }).join('. ') + '.');
+      box.querySelector('[data-arms]').innerHTML = lift(D.rig, kg, D.rig.joints.filter(function (j) {
+        return !j.air;
+      }).map(function (j) {
+        return j.n;
+      })).map(function (r) {
+        var share = Math.round(r[3] * 100);
+        return '<li><b>' + esc(r[0]) + '</b><span>' + f(r[2], 1) + ' of ' + f(J[r[1]].nm) + ' N\u00B7m at the ' + esc((D.labels[r[1].replace('left_', '')] || r[1]).toLowerCase()) + '</span><i aria-hidden="true"><i class="' + (share > 100 ? 'is-over' : '') + '" style="width:' + Math.min(100, share) + '%"></i></i><em>' + share + '%</em></li>';
+      }).join('');
+    };
+    box.addEventListener('input', go);
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-thing]');
+      if (b) {
+        box.querySelector('[data-i="kg"]').value = b.getAttribute('data-thing');
+        go();
+      }
+    });
+    go();
+  });
+
+  /* one item out of a list, shown in full: hands, machine types */
+  each(page, '[data-one]', function (box) {
+    box.classList.add('is-on');
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-show]');
+      if (b) {
+        press(box, '[data-show]', b);
+        each(box, '[data-card]', function (c) {
+          c.classList.toggle('is-shown', c.getAttribute('data-card') === b.getAttribute('data-show'));
+        });
+      }
+    });
+  });
+
   /* which version */
   block('[data-choose]', function (box) {
     var go = function () {
@@ -605,15 +725,15 @@
       each(box, 'input', function (i) {
         n[i.value] = i.checked;
       });
-      var r = choose(n);
+      var r = choose(n, D.rules);
       say(box, 'pick', r[0]);
       say(box, 'cost', r[1]);
       say(box, 'why', r[2]);
-      var col = ['R1 AIR', 'R1', 'R1 EDU'].indexOf(r[0].replace(' with hands', ''));
+      var col = r[3];
       each(box, '[data-marks] tr', function (tr) {
         tr.classList.toggle('is-on', !!n[tr.getAttribute('data-need')]);
-        for (var c = 1; c < 4; c += 1) {
-          tr.children[c].classList.toggle('is-pick', c === col + 1);
+        for (var c = 1; c < tr.children.length; c += 1) {
+          tr.children[c].classList.toggle('is-pick', c === col);
         }
       });
     };
@@ -657,7 +777,7 @@
       sel.value = hot;
     };
     var paint = function () {
-      var o = draw(rig, q, { yaw: Number(yaw.value), pitch: 9, x: 300, y: 608, s: 440 });
+      var o = draw(rig, q, { yaw: Number(yaw.value), pitch: 9, x: 300, y: 608, s: rig.scale || 440 });
       svg.innerHTML = '<path class="floor" d="M40 608H560"/>' + markup(o, 'rf', hot, air ? off : null);
       var J = rig.joints[byName[hot]];
       var load = num(box, 'load');
@@ -812,7 +932,7 @@
       var you = num(box, 'me');
       show(box, 'me', you + ' cm');
       var o = draw(D.rig, D.rig.poses[pose], { yaw: 24, pitch: 0, x: 520, y: Y, s: K * 100 });
-      var top = Math.max(123, o.hand[0] * 100 + 6);
+      var top = Math.max(D.cm, o.hand[0] * 100 + 6);
       var ruler = '';
       for (var c = 0; c <= 200; c += 50) {
         ruler += '<path class="r" d="M30 ' + (Y - c * K) + 'H1130"/><text class="m" x="30" y="' + (Y - c * K - 5) + '">' + (c ? c + ' cm' : '') + '</text>';
@@ -822,8 +942,8 @@
         + man(201, you, 'you') + '<text x="201" y="' + (Y - you * K * 0.6) + '" class="n is-in">You</text>'
         + '<path class="top" d="M640 ' + (Y - 90 * K) + 'h' + 120 * K + 'v9H640z"/><path class="unit" d="M646 ' + (Y - 90 * K + 9) + 'h' + (120 * K - 12) + 'V' + Y + 'H646z"/><path class="unit" d="M' + (640 + 60 * K) + ' ' + (Y - 90 * K + 9) + 'V' + Y + '"/><text class="s" x="' + (640 + 60 * K) + '" y="' + (Y - 90 * K + 40) + '">worktop, 90 cm</text>'
         + man(1030, other[2], 'other') + tag(1030, other[2], other[1], other[2] + ' cm')
-        + markup(o, 'rs', '', null) + tag(520, top, 'Unitree R1', '123 cm') + '<path class="floor" d="M30 ' + Y + 'H1130"/>';
-      say(box, 'size', 'The top of the R1 is ' + reaches(123, you) + '. ' + (pose === 'Stand' ? 'It sees over a 90 cm worktop, but its fists hang at ' + f(o.hand[0] * 100) + ' cm.' : pose === 'Reach up' ? 'With both arms up its fists come to ' + f(o.hand[0] * 100) + ' cm. A wall cupboard usually starts at about 140 cm.' : 'It holds things at ' + f(o.hand[0] * 100) + ' cm, just under a 90 cm worktop.') + ' The ' + other[1] + ' is ' + (other[2] > 123 ? f(other[2] - 123) + ' cm taller.' : f(123 - other[2]) + ' cm shorter.'));
+        + markup(o, 'rs', '', null) + tag(520, top, D.name, D.cm + ' cm') + '<path class="floor" d="M30 ' + Y + 'H1130"/>';
+      say(box, 'size', 'The top of the ' + D.short + ' is ' + reaches(D.cm, you) + '. ' + (pose === 'Stand' ? 'It sees over a 90 cm worktop, but its fists hang at ' + f(o.hand[0] * 100) + ' cm.' : pose === 'Reach up' ? 'With both arms up its fists come to ' + f(o.hand[0] * 100) + ' cm. A wall cupboard usually starts at about 140 cm.' : 'It holds things at ' + f(o.hand[0] * 100) + ' cm, just ' + (o.hand[0] < 0.9 ? 'under' : 'over') + ' a 90 cm worktop.') + ' The ' + other[1] + ' is ' + (other[2] > D.cm ? f(other[2] - D.cm) + ' cm taller.' : f(D.cm - other[2]) + ' cm shorter.'));
     };
     box.addEventListener('input', go);
     box.addEventListener('click', function (e) {
@@ -907,9 +1027,9 @@
   block('[data-gest]', function (box) {
     var ids = [27, 25];
     var go = function () {
-      var r = routine(ids, D.gestures);
-      say(box, 'secs', f(r.secs, 1) + ' s');
-      say(box, 'row', ids.length ? ids.length + (ids.length === 1 ? ' gesture' : ' gestures') + ', plus the time the arms take to come down' : 'Tap a gesture to begin.');
+      var r = routine(ids, D.gestures, D.short);
+      say(box, 'secs', r.secs === null ? r.steps.length + ' commands' : f(r.secs, 1) + ' s');
+      say(box, 'row', !ids.length ? 'Tap a gesture to begin.' : ids.length + (ids.length === 1 ? ' gesture' : ' gestures') + (r.secs === null ? ', with the arms let down in between' : ', plus the time the arms take to come down'));
       say(box, 'gcode', r.code);
       box.querySelector('[data-list]').innerHTML = r.steps.map(function (s) {
         return '<li' + (s[0] === 99 ? ' class="is-rest"' : '') + '>' + esc(s[1]) + ' <small>' + s[0] + '</small></li>';
@@ -974,7 +1094,7 @@
         }).join(' ');
       }).join('L') + '"/>' + bot([0, 0], 0, 'from') + bot(end, r.turn, 'to') + '<text x="12" y="288">one square is 1 m</text>';
       say(box, 'path', 'It covers ' + f(r.long, 1) + ' m and ends ' + f(r.far, 1) + ' m from where it began, turned by ' + f(Math.abs(r.turn)) + '°.');
-      say(box, 'mcode', walkCode(o, lang));
+      say(box, 'mcode', walkCode(o, lang, D.short));
     };
     box.addEventListener('input', go);
     box.addEventListener('click', function (e) {
