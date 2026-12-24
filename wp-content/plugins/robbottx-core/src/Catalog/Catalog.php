@@ -17,6 +17,11 @@ final class Catalog
     private const FILMS_FILE = 'resources/catalog/films.json';
     private const WATCH_FILE = 'resources/catalog/watch.json';
     private const CONCEPT_DIR = 'resources/robots/';
+    private const REAL_DIR = 'resources/robots/real/';
+
+    /** Pages of robots that other companies sell, and of the companies: path => record. A company's page goes live with its first robot. */
+    private const REAL = array('robots/unitree/r1/' => 'unitree-r1');
+    private const MAKERS = array('robots/unitree/' => 'unitree');
     private const QUERY_VAR = 'rbtx_route';
 
     /** @var array<string, mixed>|null */
@@ -27,6 +32,9 @@ final class Catalog
 
     /** @var array<string, array<string, mixed>> */
     private static array $concepts = array();
+
+    /** @var array<string, array<string, mixed>> */
+    private static array $reals = array();
 
     /** @var array<string, mixed>|null */
     private static ?array $films = null;
@@ -203,6 +211,70 @@ final class Catalog
         return self::$concepts[$slug] !== array() ? self::$concepts[$slug] : null;
     }
 
+    /**
+     * A robot on sale, or the page of its maker, from its own record.
+     *
+     * @return array<string, mixed>|null
+     */
+    public static function real(string $id): ?array
+    {
+        if (! in_array($id, array_merge(array_values(self::REAL), array_values(self::MAKERS)), true)) {
+            return null;
+        }
+        if (! array_key_exists($id, self::$reals)) {
+            $file = ROBBOTTX_CORE_DIR . self::REAL_DIR . $id . '.json';
+            $raw = is_readable($file) ? file_get_contents($file) : false;
+            $decoded = is_string($raw) ? json_decode($raw, true) : null;
+            self::$reals[$id] = is_array($decoded) ? $decoded : array();
+        }
+
+        return self::$reals[$id] !== array() ? self::$reals[$id] : null;
+    }
+
+    /**
+     * Records of the robots on sale that have a page of their own.
+     *
+     * @return list<array<string, mixed>>
+     */
+    public static function reals(): array
+    {
+        return array_values(array_filter(array_map(array(self::class, 'real'), array_values(self::REAL))));
+    }
+
+    /**
+     * Makers that have a page of their own.
+     *
+     * @return list<array<string, mixed>>
+     */
+    public static function makers(): array
+    {
+        return array_values(array_filter(array_map(array(self::class, 'real'), array_values(self::MAKERS))));
+    }
+
+    /**
+     * The page of a maker by the name in the price guide, or an empty string for a maker without one.
+     */
+    public static function makerPath(string $name): string
+    {
+        foreach (self::makers() as $maker) {
+            if ($maker['maker'] === $name) {
+                return (string) $maker['path'];
+            }
+        }
+
+        return '';
+    }
+
+    /**
+     * The page of a robot in the price guide, or an empty string for a robot without one.
+     */
+    public static function realPath(string $id): string
+    {
+        $path = array_search($id, self::REAL, true);
+
+        return $path !== false ? '/' . $path : '';
+    }
+
     public static function handles(): bool
     {
         return self::$route !== null;
@@ -264,6 +336,13 @@ final class Catalog
 
         if (isset($map[$path])) {
             return $map[$path];
+        }
+
+        if (isset(self::REAL[$path])) {
+            return array('type' => 'real', 'slug' => self::REAL[$path]);
+        }
+        if (isset(self::MAKERS[$path])) {
+            return array('type' => 'maker', 'slug' => self::MAKERS[$path]);
         }
 
         if (isset(self::watch()['pages']['/' . $path])) {
@@ -412,6 +491,15 @@ final class Catalog
                     'description' => (string) ($own['description'] ?? ''),
                     'path' => $path,
                     'image' => (string) ($own['og'] ?? $og),
+                );
+            case 'real':
+            case 'maker':
+                $real = self::real($route['slug']) ?? array();
+                return array(
+                    'title' => (string) ($real['title'] ?? ''),
+                    'description' => (string) ($real['description'] ?? ''),
+                    'path' => (string) ($real['path'] ?? '/robots/'),
+                    'image' => (string) ($real['og'] ?? $og),
                 );
             case 'parts':
                 return array(
@@ -575,6 +663,17 @@ final class Catalog
             );
         }
 
+        if (in_array(self::$route['type'], array('real', 'maker'), true)) {
+            wp_enqueue_style('robbottx-real', self::asset('real.css'), array('robbottx-catalog'), ROBBOTTX_CORE_VERSION);
+            wp_enqueue_script(
+                'robbottx-real',
+                self::asset('real.js'),
+                array(),
+                ROBBOTTX_CORE_VERSION,
+                array('strategy' => 'defer', 'in_footer' => true)
+            );
+        }
+
         remove_action('wp_head', 'print_emoji_detection_script', 7);
         remove_action('wp_print_styles', 'print_emoji_styles');
         remove_action('wp_enqueue_scripts', 'wp_enqueue_emoji_styles');
@@ -620,6 +719,9 @@ final class Catalog
     {
         $paths = array('/robots/', '/robots/elin/', '/robots/elin/head/', '/robots/kaia/', '/robots/tavor/', '/parts/');
         array_splice($paths, 5, 0, array_keys((array) (self::watch()['pages'] ?? array())));
+        foreach (array_merge(array_keys(self::MAKERS), array_keys(self::REAL)) as $path) {
+            $paths[] = '/' . $path;
+        }
         foreach ((array) (self::data()['parts'] ?? array()) as $part) {
             if (is_array($part) && isset($part['url'])) {
                 $paths[] = (string) $part['url'];
@@ -635,6 +737,10 @@ final class Catalog
      */
     public static function lastModified(string $path): string
     {
+        $real = self::REAL[ltrim($path, '/')] ?? self::MAKERS[ltrim($path, '/')] ?? '';
+        if ($real !== '') {
+            return (string) (self::real($real)['read'] ?? '2026-12-24');
+        }
         if (isset(self::watch()['pages'][$path])) {
             return (string) (self::watch()['updated'] ?? '2026-12-23');
         }
@@ -651,7 +757,7 @@ final class Catalog
         }
         $market = self::market();
         if ($path === ($market['path'] ?? '') && isset($market['read'])) {
-            return (string) $market['read'];
+            return (string) ($market['updated'] ?? $market['read']);
         }
 
         return '2026-12-09';
@@ -662,7 +768,7 @@ final class Catalog
         $lines = array(
             '# RobbottX',
             '',
-            '> Humanoid robot parts, mapped part by part. Each robot is a tree of parts; each part carries its maker\'s part number, size, mass and the source of each number, with one of three labels: manufacturer specification, our design, or illustration.',
+            '> Humanoid robots, part by part: our own designs, and robots that are on sale, with their prices, sizes and joints. Each of our robots is a tree of parts; each part carries its maker\'s part number, size, mass and the source of each number, with one of three labels: manufacturer specification, our design, or illustration.',
             '',
             '## Pages',
             '',
@@ -681,6 +787,9 @@ final class Catalog
         }
         $market = self::market();
         $lines[] = '- [Humanoid robot prices 2026](' . home_url((string) ($market['path'] ?? '/humanoid-prices/')) . '): ' . count((array) ($market['robots'] ?? array())) . ' humanoid robots by other makers, grouped by purpose. Only a price read on the maker\'s own page is shown as a price, with its source and date; press and reseller figures are labelled as not verified. RobbottX does not sell robots.';
+        foreach (array_merge(self::makers(), self::reals()) as $real) {
+            $lines[] = '- [' . $real['name'] . '](' . home_url((string) $real['path']) . '): ' . $real['description'];
+        }
         $lines[] = '';
         $lines[] = '## Films';
         $lines[] = '';
@@ -691,7 +800,7 @@ final class Catalog
             }
         }
         $lines[] = '';
-        $lines[] = 'Elin, Tavor and Kaia are original designs and characters, not products of another company. Real parts and the robots in the price guide belong to their makers; numbers are copied from the makers\' own pages with the date they were read.';
+        $lines[] = 'Elin, Tavor and Kaia are original designs and characters, not products of another company. Real parts, the robots in the price guide and the robots with pages of their own belong to their makers, and RobbottX is not connected to them; numbers are copied from the makers\' own pages with the date they were read.';
 
         status_header(200);
         header('Content-Type: text/plain; charset=utf-8');

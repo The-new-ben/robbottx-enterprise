@@ -42,6 +42,18 @@ final class View
         return esc_html((string) $value);
     }
 
+    /**
+     * Text from a record with links written as [label](address): escaped, then linked. Only https and own paths are linked.
+     */
+    public static function rich(string $text): string
+    {
+        return (string) preg_replace_callback(
+            '#\[([^\]]+)\]\((https://[^)\s]+|/[^)\s]*)\)#',
+            static fn (array $m): string => '<a href="' . esc_url($m[2][0] === '/' ? home_url(html_entity_decode($m[2], ENT_QUOTES)) : html_entity_decode($m[2], ENT_QUOTES)) . '">' . $m[1] . '</a>',
+            self::e($text)
+        );
+    }
+
     public static function a(mixed $value): string
     {
         return esc_attr((string) $value);

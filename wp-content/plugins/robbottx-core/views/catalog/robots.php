@@ -53,8 +53,20 @@ $rbtxSum = (array) ($rbtxData['summary'] ?? array());
   </ul>
 </section>
 
+<section class="rbtx-wrap rbtx-block" id="real" aria-labelledby="rbtx-buyable-h">
+  <h2 id="rbtx-buyable-h">Robots you can buy today</h2>
+  <p class="rbtx-sub">Made by other companies and on sale: the price, the versions, the size and what each one can really do, with the day we read it. The <a href="<?php echo esc_url(home_url('/humanoid-prices/')); ?>">price guide</a> covers <?php echo count((array) (Catalog::market()['robots'] ?? array())); ?> robots.</p>
+  <ul class="rbtx-buy">
+    <?php foreach (array_merge(Catalog::makers(), Catalog::reals()) as $rbtxReal) : ?>
+      <li><a href="<?php echo esc_url(home_url((string) $rbtxReal['path'])); ?>">
+        <span class="rbtx-buy-pic"><img src="<?php echo esc_url(Catalog::asset('img/' . $rbtxReal['card_pic'][0])); ?>" width="<?php echo (int) $rbtxReal['card_pic'][1]; ?>" height="<?php echo (int) $rbtxReal['card_pic'][2]; ?>" alt="<?php echo esc_attr((string) $rbtxReal['card_pic'][3]); ?>" loading="lazy" decoding="async"></span>
+        <b><?php echo View::e($rbtxReal['name']); ?></b><span><?php echo View::e($rbtxReal['card']); ?></span></a></li>
+    <?php endforeach; ?>
+  </ul>
+</section>
+
 <section class="rbtx-wrap rbtx-block rbtx-note">
   <h2>What these robots are</h2>
-  <p>The robots on RobbottX are our own designs and characters. They are not the robots of another company and they do not portray real people. Real parts inside them, such as motors, chips and bearings, belong to their makers, and each one links to a page with the maker's numbers and the day we read them.</p>
-  <p>Robots made by other companies appear only in our price guide, <a href="<?php echo esc_url(home_url('/humanoid-prices/')); ?>">humanoid robot prices 2026</a>, with the maker's own price where one is published.</p>
+  <p>Elin, Tavor and Kaia are our own designs and characters. They are not the robots of another company and they do not portray real people. Real parts inside them, such as motors, chips and bearings, belong to their makers, and each one links to a page with the maker's numbers and the day we read them.</p>
+  <p>Robots made by other companies have pages of their own, under the name of their maker, and a row in our <a href="<?php echo esc_url(home_url('/humanoid-prices/')); ?>">humanoid robot prices 2026</a>. RobbottX does not sell them and is not connected to their makers.</p>
 </section>

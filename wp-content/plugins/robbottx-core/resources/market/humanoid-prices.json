@@ -2,6 +2,7 @@
  "schema": "robbottx-market/1",
  "path": "/humanoid-prices/",
  "read": "2026-12-21",
+ "updated": "2026-12-25",
  "title": "Humanoid robot prices 2026: 23 robots by purpose, maker prices only",
  "description": "The cheapest maker price is USD 4,900 for the Unitree R1 AIR, tax and shipping excluded. Most makers publish no price: only 4 of the 23 robots have one on the maker's own page.",
  "lede": "The cheapest maker price is USD 4,900 for the Unitree R1 AIR, tax and shipping excluded (unitree.com, read 21 Dec 2026). Most makers publish no price: only 4 of the 23 robots below have one on the maker's own page.",
@@ -65,13 +66,13 @@
    "maker_prices": [
     {"label": "Unitree G1", "usd": 13500, "monthly_usd": 0, "note": "tax and shipping excluded", "source": "https://www.unitree.com/g1", "source_label": "unitree.com/g1", "read": "2026-12-21", "side": "down", "align": "start"}
    ],
-   "status": ["On sale", "· price and store link on the maker page"],
+   "status": ["On sale", "· in the maker's store, 7 to 15 days after dispatch; a G1 Pro stands there at USD 21,500"],
    "sources": [
     {"label": "unitree.com/g1", "url": "https://www.unitree.com/g1"}
    ],
    "source_note": "",
    "tags": [["M", "maker page"]],
-   "read": "2026-12-21"
+   "read": "2026-12-24"
   },
   {
    "id": "unitree-h2",
@@ -95,14 +96,14 @@
    "maker_prices": [
     {"label": "Unitree H2", "usd": 29900, "monthly_usd": 0, "note": "tax and shipping excluded", "source": "https://www.unitree.com/H2", "source_label": "unitree.com/h2", "read": "2026-12-21", "side": "up", "align": "end"}
    ],
-   "status": ["On sale", "· reseller says phased deliveries from Q3 2026"],
+   "status": ["On sale", "· marked sold out in the maker's own store on 24 Dec 2026"],
    "sources": [
     {"label": "unitree.com/h2", "url": "https://www.unitree.com/H2"},
     {"label": "robotshop.com", "url": "https://www.robotshop.com/products/unitree-h2-humanoid-robot"}
    ],
    "source_note": "",
    "tags": [["M", "specs, price"], ["P", "reseller price"]],
-   "read": "2026-12-21"
+   "read": "2026-12-24"
   },
   {
    "id": "unitree-r1",
@@ -121,19 +122,19 @@
    "price_conflict": false,
    "price": "USD 4,900 AIR · USD 5,900 R1",
    "price_2": "",
-   "price_detail": "EDU: not published · tax and shipping excluded",
+   "price_detail": "EDU USD 10,500 in the maker's store · tax and shipping excluded",
    "press": "",
    "maker_prices": [
     {"label": "Unitree R1 AIR", "usd": 4900, "monthly_usd": 0, "note": "tax and shipping excluded", "source": "https://www.unitree.com/R1", "source_label": "unitree.com/r1", "read": "2026-12-21", "side": "up", "align": "start"},
     {"label": "Unitree R1", "usd": 5900, "monthly_usd": 0, "note": "tax and shipping excluded", "source": "https://www.unitree.com/R1", "source_label": "unitree.com/r1", "read": "2026-12-21", "side": "down", "align": "start"}
    ],
-   "status": ["On sale", "· AIR and R1 priced; EDU: contact sales"],
+   "status": ["On sale", "· all three in the maker's store, 7 to 15 days after dispatch"],
    "sources": [
     {"label": "unitree.com/r1", "url": "https://www.unitree.com/R1"}
    ],
    "source_note": "",
    "tags": [["M", "maker page"]],
-   "read": "2026-12-21"
+   "read": "2026-12-24"
   },
   {
    "id": "booster-t1",

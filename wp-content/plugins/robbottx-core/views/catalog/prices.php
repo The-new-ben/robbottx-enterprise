@@ -196,8 +196,8 @@ $rbtxTag = array(
         <?php foreach ($rbtxRows as $rbtxRobot) : ?>
           <?php $rbtxConflict = (array) $rbtxRobot['conflict']; ?>
           <tr id="<?php echo esc_attr((string) $rbtxRobot['id']); ?>">
-            <th scope="row"><?php echo View::e($rbtxRobot['model']); ?><?php if ((string) $rbtxRobot['model_note'] !== '') : ?> <small><?php echo View::e($rbtxRobot['model_note']); ?></small><?php endif; ?></th>
-            <td><?php echo View::e($rbtxRobot['maker']); ?></td>
+            <th scope="row"><?php $rbtxOwn = Catalog::realPath((string) $rbtxRobot['id']); if ($rbtxOwn !== '') : ?><a href="<?php echo esc_url(home_url($rbtxOwn)); ?>"><?php echo View::e($rbtxRobot['model']); ?></a><?php else : ?><?php echo View::e($rbtxRobot['model']); ?><?php endif; ?><?php if ((string) $rbtxRobot['model_note'] !== '') : ?> <small><?php echo View::e($rbtxRobot['model_note']); ?></small><?php endif; ?></th>
+            <td><?php $rbtxOwn = Catalog::makerPath((string) $rbtxRobot['maker']); if ($rbtxOwn !== '') : ?><a href="<?php echo esc_url(home_url($rbtxOwn)); ?>"><?php echo View::e($rbtxRobot['maker']); ?></a><?php else : ?><?php echo View::e($rbtxRobot['maker']); ?><?php endif; ?></td>
             <td class="rbtx-mono"><?php echo View::e($rbtxRobot['country']); ?></td>
             <td class="rbtx-mono"><?php echo $rbtxCell((array) $rbtxRobot['height_cm'], in_array('height_cm', $rbtxConflict, true)); // phpcs:ignore ?></td>
             <td class="rbtx-mono"><?php echo $rbtxCell((array) $rbtxRobot['weight_kg'], in_array('weight_kg', $rbtxConflict, true)); // phpcs:ignore ?></td>

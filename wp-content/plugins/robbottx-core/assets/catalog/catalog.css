@@ -512,3 +512,17 @@ body.rbtx-cat{margin:0;background:var(--g);color:var(--ink);font:16px/1.55 var(-
  .rbtx-scenes .rbtx-scene-fact{padding:8px 16px 22px}
  .rbtx-more{grid-template-columns:minmax(0,1fr);gap:26px}
 }
+
+/* robots on sale, on the robots page */
+.rbtx-buy{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:3fr 2fr;gap:20px}
+.rbtx-buy a{display:flex;flex-direction:column;gap:6px;height:100%;color:var(--ink);text-decoration:none}
+.rbtx-buy-pic{display:block;height:330px;background:var(--fog);overflow:hidden;margin-bottom:10px}
+.rbtx-buy-pic img{display:block;width:100%;height:100%;object-fit:contain;object-position:50% 100%}
+.rbtx-buy b{font:700 28px/1.1 var(--disp)}
+.rbtx-buy a:hover b{color:var(--mint-t);text-decoration:underline;text-underline-offset:4px}
+.rbtx-buy a>span:last-child{font-size:16px;line-height:1.5;color:var(--q);max-width:56ch}
+@media (max-width:700px){
+ .rbtx-buy{grid-template-columns:minmax(0,1fr);gap:28px}
+ .rbtx-buy-pic{height:auto;aspect-ratio:1160/560;margin-inline:-16px}
+ .rbtx-buy li:nth-child(even) .rbtx-buy-pic{aspect-ratio:1/1}
+}

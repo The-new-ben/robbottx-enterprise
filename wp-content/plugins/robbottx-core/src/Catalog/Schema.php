@@ -26,7 +26,7 @@ final class Schema
                 '@id' => $home . '#organization',
                 'name' => 'RobbottX',
                 'url' => $home,
-                'description' => 'A catalogue of original humanoid robot designs, broken down part by part with the source of each number.',
+                'description' => 'Humanoid robots, part by part: original designs taken apart down to the screws, and robots that are on sale, with their prices, sizes and joints and the source of each number.',
             ),
             array(
                 '@type' => 'WebSite',
@@ -39,7 +39,7 @@ final class Schema
         );
 
         $page = array(
-            '@type' => in_array($route['type'], array('robots', 'parts', 'prices'), true) ? 'CollectionPage' : 'WebPage',
+            '@type' => in_array($route['type'], array('robots', 'maker', 'parts', 'prices'), true) ? 'CollectionPage' : 'WebPage',
             '@id' => $canonical . '#webpage',
             'url' => $canonical,
             'name' => $meta['title'],
@@ -80,6 +80,38 @@ final class Schema
                 $concept = Catalog::concept($route['slug']) ?? array();
                 $crumbs[] = array('Robots', home_url('/robots/'));
                 $crumbs[] = array((string) ($concept['name'] ?? ''), $canonical);
+                break;
+            case 'maker':
+                $real = Catalog::real($route['slug']) ?? array();
+                $crumbs[] = array('Robots', home_url('/robots/'));
+                $crumbs[] = array((string) ($real['maker'] ?? ''), $canonical);
+                $items = array();
+                foreach ((array) ($real['robots'] ?? array()) as $index => $robot) {
+                    $items[] = array('@type' => 'ListItem', 'position' => $index + 1, 'item' => array_filter(array(
+                        '@type' => 'Thing',
+                        'additionalType' => 'https://schema.org/Product',
+                        'name' => (string) $robot['name'],
+                        'url' => Catalog::realPath((string) ($robot['id'] ?? '')) !== '' ? home_url(Catalog::realPath((string) $robot['id'])) : (string) $robot['url'],
+                    )));
+                }
+                $page['mainEntity'] = array('@type' => 'ItemList', 'name' => (string) ($real['h1'] ?? ''), 'numberOfItems' => count($items), 'itemListElement' => $items);
+                break;
+            case 'real':
+                $real = Catalog::real($route['slug']) ?? array();
+                $crumbs[] = array('Robots', home_url('/robots/'));
+                $crumbs[] = array((string) ($real['maker'] ?? ''), home_url((string) ($real['maker_path'] ?? '/robots/')));
+                $crumbs[] = array((string) ($real['short'] ?? ''), $canonical);
+                $page['about'] = array(
+                    '@type' => 'Thing',
+                    '@id' => $canonical . '#robot',
+                    'additionalType' => 'https://schema.org/Product',
+                    'name' => (string) ($real['name'] ?? ''),
+                    'description' => (string) ($real['lede'] ?? ''),
+                    'url' => $canonical,
+                    'sameAs' => (string) ($real['sources'][0][1] ?? ''),
+                    'subjectOf' => array('@id' => $canonical . '#film'),
+                );
+                $page['citation'] = array_map(static fn (array $source): array => array('@type' => 'CreativeWork', 'name' => (string) $source[0], 'url' => (string) $source[1]), (array) ($real['sources'] ?? array()));
                 break;
             case 'watch':
                 $own = (array) (Catalog::watch()['pages'][$meta['path']] ?? array());
@@ -138,6 +170,15 @@ final class Schema
             $own = (array) (Catalog::watch()['pages'][$meta['path']] ?? array());
             $faq = array_map(static fn (array $row): array => array('q' => $row['ask'], 'a' => implode(' ', (array) $row['answer'])), array($own, ...(array) ($own['more'] ?? array())));
             $graph[] = self::faq(array('faq' => $faq), $canonical);
+        }
+        if (in_array($route['type'], array('real', 'maker'), true)) {
+            $real = Catalog::real($route['slug']) ?? array();
+            $graph[] = self::faq($real, $canonical);
+            foreach (array('film', 'film2') as $key) {
+                if (isset($real[$key])) {
+                    $graph[] = self::makerFilm((array) $real[$key], $canonical . '#' . $key);
+                }
+            }
         }
         if ($route['type'] === 'part') {
             $graph[] = self::faq(Catalog::part($route['slug']) ?? array(), $canonical);
@@ -203,6 +244,27 @@ final class Schema
         }
 
         return $nodes;
+    }
+
+    /**
+     * A film of the maker's own, on the maker's channel.
+     *
+     * @param array<string, mixed> $film
+     * @return array<string, mixed>
+     */
+    private static function makerFilm(array $film, string $id): array
+    {
+        return array(
+            '@type' => 'VideoObject',
+            '@id' => $id,
+            'name' => (string) $film['name'],
+            'description' => (string) $film['description'],
+            'thumbnailUrl' => array('https://i.ytimg.com/vi/' . $film['id'] . '/maxresdefault.jpg'),
+            'uploadDate' => (string) $film['uploaded'],
+            'duration' => 'PT' . (int) $film['seconds'] . 'S',
+            'embedUrl' => 'https://www.youtube-nocookie.com/embed/' . $film['id'],
+            'creator' => array('@type' => 'Organization', 'name' => (string) $film['by']),
+        );
     }
 
     /**

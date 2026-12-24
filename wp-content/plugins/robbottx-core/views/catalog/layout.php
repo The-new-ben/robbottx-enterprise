@@ -15,7 +15,7 @@ if (! defined('ABSPATH')) {
 }
 
 $rbtxRoute = Catalog::route() ?? array('type' => 'gate', 'slug' => '');
-$rbtxSection = in_array($rbtxRoute['type'], array('robots', 'robot', 'system', 'concept', 'watch'), true)
+$rbtxSection = in_array($rbtxRoute['type'], array('robots', 'robot', 'system', 'concept', 'watch', 'real', 'maker'), true)
     ? 'robots'
     : (in_array($rbtxRoute['type'], array('parts', 'part'), true) ? 'parts' : '');
 ?><!DOCTYPE html>
@@ -53,11 +53,14 @@ if (is_readable($rbtxView)) {
 <footer class="rbtx-foot">
   <div class="rbtx-foot-in">
     <p class="rbtx-word">ROBBOTTX</p>
-    <p>A catalogue of original humanoid robot designs, broken down part by part. Real parts belong to their makers; the robots and characters are ours. Numbers come from the makers' own pages, with the date we read them.</p>
+    <p>Humanoid robots, part by part: our own designs, taken apart down to the screws, and robots you can buy, with their prices and numbers. Real robots and parts belong to their makers; Elin, Kaia, Tavor and their looks are ours. Numbers come from the makers' own pages, with the date we read them.</p>
     <nav aria-label="Footer">
       <a href="<?php echo esc_url(home_url('/robots/')); ?>">Robots</a>
       <a href="<?php echo esc_url(home_url('/robots/elin/')); ?>">Elin RB-01</a>
       <a href="<?php echo esc_url(home_url('/robots/elin/head/')); ?>">Elin's head in 3D</a>
+      <a href="<?php echo esc_url(home_url('/robots/unitree/')); ?>">Unitree robots</a>
+      <a href="<?php echo esc_url(home_url('/robots/unitree/r1/')); ?>">Unitree R1</a>
+      <a href="<?php echo esc_url(home_url('/humanoid-prices/')); ?>">Prices</a>
       <a href="<?php echo esc_url(home_url('/parts/')); ?>">Parts list</a>
       <a href="<?php echo esc_url(home_url('/#method')); ?>">How to read a number</a>
     </nav>
